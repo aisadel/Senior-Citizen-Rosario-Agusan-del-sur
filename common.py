@@ -262,7 +262,7 @@ def fairness_table(df_hold: pd.DataFrame, y_hold: pd.Series, pred: np.ndarray) -
                 rec = f"{pred[m & (y_hold.to_numpy() == 1)].mean():.2f}"
             else:
                 rec = "masked"
-            rows.append({"Group": col, "Value": str(val), "Positives": rules.mask_count(pos), "Recall": rec})
+            rows.append({"Group": col, "Value": str(val), "Positives": str(rules.mask_count(pos)), "Recall": rec})
     return pd.DataFrame(rows)
 
 

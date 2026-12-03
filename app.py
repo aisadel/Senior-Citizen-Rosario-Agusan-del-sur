@@ -352,7 +352,7 @@ with tabs[2]:
         top = (active[active["tier"] == "High"].groupby("barangay").size()
                .reindex(sel_brgy).fillna(0).astype(int).sort_values(ascending=False).reset_index())
         top.columns = ["barangay", "High-tier beneficiaries"]
-        top["High-tier beneficiaries"] = top["High-tier beneficiaries"].map(rules.mask_count)
+        top["High-tier beneficiaries"] = top["High-tier beneficiaries"].map(rules.mask_count).astype(str)
         c2.write("Barangays with the most High-tier beneficiaries")
         c2.dataframe(top)
 
@@ -447,8 +447,9 @@ with tabs[4]:
         n_top = st.slider("Rows to show", 5, 50, 8)
         top = active.sort_values("priority", ascending=False).head(n_top).copy()
         top["suggested_action"] = [rules.suggest_action(r, t) for r, t in zip(top.to_dict("records"), top["tier"])]
-        out = top.rename(columns={"risk": "risk", "priority": "priority_score"})[
-            ["pseudo_id", "barangay", "age_group", "risk", "tier", "priority_score", "suggested_action"]].round(2)
+        top["priority_score"] = top["priority"]   # overwrites the file's own priority_score column
+        out = top[["pseudo_id", "barangay", "age_group", "risk", "tier", "priority_score",
+                   "suggested_action"]].round(2)
         if authorized:
             st.dataframe(out)
         else:
@@ -484,14 +485,14 @@ with tabs[5]:
     else:
         ex = active.sort_values("priority", ascending=False).copy()
         ex["suggested_action"] = [rules.suggest_action(r, t) for r, t in zip(ex.to_dict("records"), ex["tier"])]
-        ex = ex.rename(columns={"risk": "risk", "priority": "priority_score"})
-        ex["risk"], ex["priority_score"] = ex["risk"].round(2), ex["priority_score"].round(2)
+        ex["priority_score"] = ex["priority"].round(2)   # overwrites the file's own priority_score column
+        ex["risk"] = ex["risk"].round(2)
         outreach = ex[rules.OUTREACH_EXPORT_COLUMNS]
 
         area = (active.groupby(["barangay", "tier"]).size().unstack(fill_value=0)
                 .reindex(columns=TIER_ORDER, fill_value=0).reset_index())
         for t in TIER_ORDER:
-            area[t] = area[t].map(rules.mask_count)
+            area[t] = area[t].map(rules.mask_count).astype(str)
 
         lines = [
             f"Period: {cur_period}. Screening aid only; not a determination of eligibility.",
