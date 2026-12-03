@@ -1,0 +1,1051 @@
+record_id,pseudo_id,period,cycle_index,barangay,purok,age,age_group,sex,tenure_months,living_arrangement,mobility_limited,authorized_rep_on_file,travel_time_cat,payouts_missed_prior4,months_since_last_validation,validation_overdue,payout_status,discontinuation_type,discontinuation_reason,discontinuation_date,replacement_date,admin_discont_next2,predicted_risk,priority_score
+R-0001,S-0001,2024-Q4,1,Brgy F,P6,74,70-74,Female,88,With children or relatives,1,1,Near,0,6,0,Claimed,None,,,,0,0.317,0.39
+R-0002,S-0002,2024-Q4,1,Brgy F,P3,84,80+,Female,14,With children or relatives,0,1,Near,0,21,1,Claimed,None,,,,0,0.469,0.481
+R-0003,S-0003,2024-Q4,1,Brgy G,P1,91,80+,Female,73,With spouse only,0,0,Mid,1,17,0,Claimed,None,,,,0,0.226,0.136
+R-0004,S-0004,2024-Q4,1,Brgy B,P2,85,80+,Male,68,Alone,0,1,Mid,0,9,0,Claimed,None,,,,0,0.274,0.164
+R-0005,S-0005,2024-Q4,1,Brgy C,P1,77,75-79,Female,11,With spouse only,0,1,Mid,1,15,0,Claimed by representative,None,,,,0,0.437,0.262
+R-0006,S-0006,2024-Q4,1,Brgy C,P2,76,75-79,Male,72,With children or relatives,0,0,Mid,0,28,1,Claimed,None,,,,0,0.452,0.471
+R-0007,S-0007,2024-Q4,1,Brgy I,P3,90,80+,Male,8,With children or relatives,1,0,Near,0,20,1,Claimed,None,,,,0,0.636,0.782
+R-0008,S-0008,2024-Q4,1,Brgy G,P3,79,75-79,Female,72,With children or relatives,1,0,Near,0,9,0,Claimed,None,,,,0,0.373,0.424
+R-0009,S-0009,2024-Q4,1,Brgy K,P6,73,70-74,Male,66,With children or relatives,0,1,Mid,0,22,1,Claimed,None,,,,0,0.388,0.433
+R-0010,S-0010,2024-Q4,1,Brgy E,P3,73,70-74,Female,70,Alone,1,1,Near,0,8,0,Claimed,None,,,,0,0.582,0.549
+R-0011,S-0011,2024-Q4,1,Brgy I,P2,80,80+,Female,19,With children or relatives,1,0,Near,0,7,0,Claimed,None,,,,0,0.478,0.487
+R-0012,S-0012,2024-Q4,1,Brgy F,P3,80,80+,Female,53,With children or relatives,1,0,Far,0,2,0,Claimed,None,,,,0,0.244,0.346
+R-0013,S-0013,2024-Q4,1,Brgy J,P1,85,80+,Female,25,With children or relatives,0,0,Near,0,20,1,Claimed,None,,,,0,0.424,0.454
+R-0014,S-0014,2024-Q4,1,Brgy F,P3,81,80+,Female,67,With spouse only,0,1,Mid,0,20,1,Claimed,None,,,,0,0.343,0.406
+R-0015,S-0015,2024-Q4,1,Brgy J,P2,66,65-69,Female,65,With children or relatives,0,1,Near,0,0,0,Claimed,None,,,,0,0.186,0.112
+R-0016,S-0016,2024-Q4,1,Brgy F,P1,72,70-74,Female,14,With spouse only,0,1,Mid,1,30,1,Claimed,None,,,,0,0.7,0.62
+R-0017,S-0017,2024-Q4,1,Brgy F,P4,72,70-74,Female,57,With children or relatives,0,0,Near,0,24,1,Claimed,None,,,,0,0.503,0.502
+R-0018,S-0018,2024-Q4,1,Brgy B,P6,75,75-79,Female,6,With children or relatives,0,1,Near,0,28,1,Claimed,None,,,,0,0.67,0.602
+R-0019,S-0019,2024-Q4,1,Brgy K,P6,68,65-69,Female,72,With children or relatives,0,0,Near,1,15,0,Claimed,None,,,,0,0.344,0.206
+R-0020,S-0020,2024-Q4,1,Brgy H,P1,82,80+,Male,84,Alone,0,1,Near,0,12,0,Claimed,None,,,,0,0.334,0.2
+R-0021,S-0021,2024-Q4,1,Brgy H,P2,77,75-79,Female,33,With children or relatives,0,0,Near,0,28,1,Claimed,None,,,,0,0.594,0.556
+R-0022,S-0022,2024-Q4,1,Brgy H,P6,76,75-79,Female,30,Alone,0,0,Near,0,9,0,Claimed,None,,,,0,0.486,0.292
+R-0023,S-0023,2024-Q4,1,Brgy F,P3,71,70-74,Male,52,Alone,0,0,Mid,0,3,0,Claimed,None,,,,0,0.332,0.199
+R-0024,S-0024,2024-Q4,1,Brgy I,P3,88,80+,Female,74,With children or relatives,0,0,Near,0,27,1,Claimed,None,,,,0,0.378,0.427
+R-0025,S-0025,2024-Q4,1,Brgy K,P6,82,80+,Male,26,With children or relatives,0,1,Mid,0,22,1,Claimed,None,,,,0,0.426,0.456
+R-0026,S-0026,2024-Q4,1,Brgy H,P1,79,75-79,Female,35,Alone,1,0,Near,0,14,0,Claimed,None,,,,0,0.722,0.633
+R-0027,S-0027,2024-Q4,1,Brgy K,P4,74,70-74,Male,80,Alone,0,0,Near,0,11,0,Claimed,None,,,,0,0.397,0.238
+R-0028,S-0028,2024-Q4,1,Brgy E,P5,78,75-79,Male,16,Alone,0,0,Mid,0,1,0,Claimed,None,,,,0,0.343,0.206
+R-0029,S-0029,2024-Q4,1,Brgy I,P1,70,70-74,Male,17,With spouse only,1,0,Mid,0,8,0,Claimed,None,,,,0,0.588,0.553
+R-0030,S-0030,2024-Q4,1,Brgy A,P4,76,75-79,Male,34,With spouse only,0,0,Near,0,22,1,Claimed,None,,,,0,0.553,0.532
+R-0031,S-0031,2024-Q4,1,Brgy I,P6,74,70-74,Female,76,With children or relatives,1,1,Mid,0,19,1,Claimed by representative,None,,,,0,0.511,0.707
+R-0032,S-0032,2024-Q4,1,Brgy J,P5,69,65-69,Female,32,Alone,0,0,Near,0,4,0,Not applicable,Eligibility-related,Regular income or family support,2024-11-29,2025-02-26,0,0.456,0.274
+R-0033,S-0033,2024-Q4,1,Brgy I,P1,71,70-74,Female,90,Alone,0,0,Near,0,18,1,Claimed,None,,,,0,0.505,0.503
+R-0034,S-0034,2024-Q4,1,Brgy C,P4,79,75-79,Male,45,Alone,1,1,Far,0,17,0,Claimed,None,,,,0,0.66,0.596
+R-0035,S-0035,2024-Q4,1,Brgy A,P1,72,70-74,Female,81,With children or relatives,0,1,Far,0,10,0,Claimed,None,,,,0,0.177,0.106
+R-0036,S-0036,2024-Q4,1,Brgy E,P1,72,70-74,Female,26,Alone,1,0,Near,0,15,0,Claimed,None,,,,1,0.793,0.676
+R-0037,S-0037,2024-Q4,1,Brgy I,P1,77,75-79,Male,44,With spouse only,0,1,Near,0,27,1,Claimed,None,,,,0,0.589,0.553
+R-0038,S-0038,2024-Q4,1,Brgy B,P4,79,75-79,Male,30,With spouse only,0,0,Far,0,6,0,Claimed,None,,,,0,0.229,0.137
+R-0039,S-0039,2024-Q4,1,Brgy H,P5,81,80+,Male,43,With children or relatives,1,1,Mid,0,29,1,Claimed,None,,,,0,0.698,0.819
+R-0040,S-0040,2024-Q4,1,Brgy I,P1,91,80+,Female,42,Alone,0,0,Mid,0,17,0,Claimed,None,,,,0,0.42,0.252
+R-0041,S-0041,2024-Q4,1,Brgy E,P6,80,80+,Male,89,With children or relatives,1,1,Mid,0,26,1,Claimed by representative,None,,,,0,0.54,0.724
+R-0042,S-0042,2024-Q4,1,Brgy J,P4,76,75-79,Female,12,With children or relatives,0,0,Mid,0,30,1,Claimed,None,,,,0,0.647,0.588
+R-0043,S-0043,2024-Q4,1,Brgy G,P4,63,60-64,Female,52,With spouse only,0,1,Near,1,21,1,Claimed,None,,,,0,0.574,0.544
+R-0044,S-0044,2024-Q4,1,Brgy C,P4,79,75-79,Female,33,With spouse only,0,0,Mid,0,30,1,Not applicable,Eligibility-related,Regular income or family support,2024-12-10,2025-02-05,0,0.618,0.571
+R-0045,S-0045,2024-Q4,1,Brgy A,P5,77,75-79,Male,23,With spouse only,0,0,Far,0,15,0,Claimed,None,,,,0,0.381,0.229
+R-0046,S-0046,2024-Q4,1,Brgy I,P3,77,75-79,Male,35,With children or relatives,1,1,Mid,0,8,0,Claimed by representative,None,,,,0,0.423,0.454
+R-0047,S-0047,2024-Q4,1,Brgy H,P2,82,80+,Male,15,With children or relatives,0,1,Near,0,18,1,Claimed,None,,,,0,0.434,0.46
+R-0048,S-0048,2024-Q4,1,Brgy C,P3,67,65-69,Male,49,With spouse only,0,1,Near,0,6,0,Claimed,None,,,,0,0.323,0.194
+R-0049,S-0049,2024-Q4,1,Brgy K,P3,77,75-79,Female,89,With children or relatives,0,1,Far,0,28,1,Claimed,None,,,,0,0.35,0.41
+R-0050,S-0050,2024-Q4,1,Brgy K,P6,74,70-74,Female,77,With children or relatives,0,0,Near,0,30,1,Claimed,None,,,,0,0.528,0.517
+R-0051,S-0051,2024-Q4,1,Brgy E,P5,75,75-79,Female,61,With spouse only,0,0,Mid,0,18,1,Claimed,None,,,,0,0.381,0.429
+R-0052,S-0052,2024-Q4,1,Brgy B,P3,66,65-69,Male,23,With spouse only,0,0,Far,0,23,1,Claimed,None,,,,0,0.595,0.557
+R-0053,S-0053,2024-Q4,1,Brgy F,P5,74,70-74,Female,43,With spouse only,0,0,Mid,1,11,0,Claimed,None,,,,0,0.323,0.194
+R-0054,S-0054,2024-Q4,1,Brgy I,P1,78,75-79,Male,14,Alone,0,0,Mid,0,29,1,Claimed,None,,,,0,0.767,0.66
+R-0055,S-0055,2024-Q4,1,Brgy F,P5,83,80+,Male,64,With children or relatives,0,1,Near,0,12,0,Claimed,None,,,,0,0.225,0.135
+R-0056,S-0001,2025-Q1,2,Brgy F,P6,74,70-74,Female,91,With children or relatives,1,1,Near,0,9,0,Claimed by representative,None,,,,0,0.353,0.412
+R-0057,S-0002,2025-Q1,2,Brgy F,P3,85,80+,Female,17,With children or relatives,0,1,Near,0,24,1,Claimed,None,,,,0,0.501,0.501
+R-0058,S-0003,2025-Q1,2,Brgy G,P1,91,80+,Female,76,With spouse only,0,0,Mid,1,20,1,Claimed,None,,,,0,0.255,0.353
+R-0059,S-0004,2025-Q1,2,Brgy B,P2,86,80+,Male,71,Alone,0,1,Mid,0,12,0,Unclaimed,None,,,,0,0.301,0.181
+R-0060,S-0005,2025-Q1,2,Brgy C,P1,78,75-79,Female,14,With spouse only,0,1,Mid,1,18,1,Claimed,None,,,,0,0.469,0.481
+R-0061,S-0006,2025-Q1,2,Brgy C,P2,77,75-79,Male,75,With children or relatives,0,0,Mid,0,31,1,Claimed,None,,,,0,0.484,0.49
+R-0062,S-0007,2025-Q1,2,Brgy I,P3,90,80+,Male,11,With children or relatives,1,0,Near,0,23,1,Claimed,None,,,,0,0.672,0.803
+R-0063,S-0008,2025-Q1,2,Brgy G,P3,79,75-79,Female,75,With children or relatives,1,0,Near,0,12,0,Claimed,None,,,,0,0.412,0.447
+R-0064,S-0009,2025-Q1,2,Brgy K,P6,73,70-74,Male,69,With children or relatives,0,1,Mid,0,0,0,Claimed,None,,,,0,0.128,0.077
+R-0065,S-0010,2025-Q1,2,Brgy E,P3,74,70-74,Female,73,Alone,1,1,Near,0,11,0,Claimed,None,,,,0,0.613,0.568
+R-0066,S-0011,2025-Q1,2,Brgy I,P2,80,80+,Female,22,With children or relatives,1,0,Near,0,10,0,Claimed,None,,,,0,0.519,0.511
+R-0067,S-0012,2025-Q1,2,Brgy F,P3,80,80+,Female,56,With children or relatives,1,0,Far,0,5,0,Claimed,None,,,,0,0.275,0.365
+R-0068,S-0013,2025-Q1,2,Brgy J,P1,86,80+,Female,28,With children or relatives,0,0,Near,0,23,1,Claimed,None,,,,0,0.455,0.473
+R-0069,S-0014,2025-Q1,2,Brgy F,P3,82,80+,Female,70,With spouse only,0,1,Mid,0,23,1,Claimed,None,,,,0,0.373,0.424
+R-0070,S-0015,2025-Q1,2,Brgy J,P2,67,65-69,Female,68,With children or relatives,0,1,Near,0,3,0,Claimed,None,,,,0,0.206,0.124
+R-0071,S-0016,2025-Q1,2,Brgy F,P1,72,70-74,Female,17,With spouse only,0,1,Mid,1,33,1,Claimed,None,,,,0,0.733,0.64
+R-0072,S-0017,2025-Q1,2,Brgy F,P4,72,70-74,Female,60,With children or relatives,0,0,Near,0,27,1,Claimed,None,,,,0,0.543,0.526
+R-0073,S-0018,2025-Q1,2,Brgy B,P6,75,75-79,Female,9,With children or relatives,0,1,Near,0,31,1,Claimed,None,,,,0,0.705,0.623
+R-0074,S-0019,2025-Q1,2,Brgy K,P6,68,65-69,Female,75,With children or relatives,0,0,Near,0,18,1,Claimed,None,,,,0,0.389,0.433
+R-0075,S-0020,2025-Q1,2,Brgy H,P1,82,80+,Male,87,Alone,0,1,Near,0,15,0,Claimed,None,,,,0,0.37,0.222
+R-0076,S-0021,2025-Q1,2,Brgy H,P2,78,75-79,Female,36,With children or relatives,0,0,Near,0,31,1,Claimed,None,,,,0,0.624,0.574
+R-0077,S-0022,2025-Q1,2,Brgy H,P6,76,75-79,Female,33,Alone,0,0,Near,0,12,0,Claimed,None,,,,0,0.527,0.316
+R-0078,S-0023,2025-Q1,2,Brgy F,P3,72,70-74,Male,55,Alone,0,0,Mid,0,6,0,Claimed,None,,,,0,0.361,0.217
+R-0079,S-0024,2025-Q1,2,Brgy I,P3,88,80+,Female,77,With children or relatives,0,0,Near,0,0,0,Claimed,None,,,,0,0.092,0.055
+R-0080,S-0025,2025-Q1,2,Brgy K,P6,83,80+,Male,29,With children or relatives,0,1,Mid,0,25,1,Claimed,None,,,,0,0.458,0.475
+R-0081,S-0026,2025-Q1,2,Brgy H,P1,79,75-79,Female,38,Alone,1,0,Near,0,17,0,Claimed,None,,,,0,0.753,0.652
+R-0082,S-0027,2025-Q1,2,Brgy K,P4,74,70-74,Male,83,Alone,0,0,Near,0,14,0,Claimed,None,,,,0,0.436,0.262
+R-0083,S-0028,2025-Q1,2,Brgy E,P5,78,75-79,Male,19,Alone,0,0,Mid,0,4,0,Claimed,None,,,,0,0.38,0.228
+R-0084,S-0029,2025-Q1,2,Brgy I,P1,70,70-74,Male,20,With spouse only,1,0,Mid,0,11,0,Claimed,None,,,,0,0.627,0.576
+R-0085,S-0030,2025-Q1,2,Brgy A,P4,76,75-79,Male,37,With spouse only,0,0,Near,0,25,1,Claimed,None,,,,0,0.593,0.556
+R-0086,S-0031,2025-Q1,2,Brgy I,P6,74,70-74,Female,79,With children or relatives,1,1,Mid,0,22,1,Claimed by representative,None,,,,0,0.551,0.731
+R-0087,S-0033,2025-Q1,2,Brgy I,P1,71,70-74,Female,93,Alone,0,0,Near,0,21,1,Claimed,None,,,,0,0.545,0.527
+R-0088,S-0034,2025-Q1,2,Brgy C,P4,80,80+,Male,48,Alone,1,1,Far,0,20,1,Claimed by representative,None,,,,0,0.689,0.813
+R-0089,S-0035,2025-Q1,2,Brgy A,P1,72,70-74,Female,84,With children or relatives,0,1,Far,0,0,0,Claimed,None,,,,0,0.098,0.059
+R-0090,S-0036,2025-Q1,2,Brgy E,P1,72,70-74,Female,29,Alone,1,0,Near,0,18,1,Claimed,None,,,,1,0.819,0.891
+R-0091,S-0037,2025-Q1,2,Brgy I,P1,78,75-79,Male,47,With spouse only,0,1,Near,0,30,1,Claimed,None,,,,0,0.62,0.572
+R-0092,S-0038,2025-Q1,2,Brgy B,P4,79,75-79,Male,33,With spouse only,0,0,Far,0,9,0,Claimed,None,,,,0,0.259,0.155
+R-0093,S-0039,2025-Q1,2,Brgy H,P5,82,80+,Male,46,With children or relatives,1,1,Mid,0,32,1,Claimed,None,,,,0,0.724,0.834
+R-0094,S-0040,2025-Q1,2,Brgy I,P1,91,80+,Female,45,Alone,0,0,Mid,0,20,1,Claimed,None,,,,0,0.46,0.476
+R-0095,S-0041,2025-Q1,2,Brgy E,P6,80,80+,Male,92,With children or relatives,1,1,Mid,0,29,1,Claimed by representative,None,,,,0,0.58,0.748
+R-0096,S-0042,2025-Q1,2,Brgy J,P4,76,75-79,Female,15,With children or relatives,0,0,Mid,0,33,1,Claimed,None,,,,0,0.683,0.61
+R-0097,S-0043,2025-Q1,2,Brgy G,P4,63,60-64,Female,55,With spouse only,0,1,Near,1,24,1,Claimed,None,,,,0,0.613,0.568
+R-0098,S-0045,2025-Q1,2,Brgy A,P5,77,75-79,Male,26,With spouse only,0,0,Far,0,18,1,Claimed,None,,,,0,0.419,0.451
+R-0099,S-0046,2025-Q1,2,Brgy I,P3,77,75-79,Male,38,With children or relatives,1,1,Mid,0,11,0,Claimed by representative,None,,,,0,0.463,0.478
+R-0100,S-0047,2025-Q1,2,Brgy H,P2,82,80+,Male,18,With children or relatives,0,1,Near,0,21,1,Claimed,None,,,,0,0.474,0.484
+R-0101,S-0048,2025-Q1,2,Brgy C,P3,67,65-69,Male,52,With spouse only,0,1,Near,0,9,0,Claimed,None,,,,0,0.36,0.216
+R-0102,S-0049,2025-Q1,2,Brgy K,P3,77,75-79,Female,92,With children or relatives,0,1,Far,0,31,1,Claimed,None,,,,0,0.387,0.432
+R-0103,S-0050,2025-Q1,2,Brgy K,P6,74,70-74,Female,80,With children or relatives,0,0,Near,0,33,1,Claimed,None,,,,0,0.568,0.541
+R-0104,S-0051,2025-Q1,2,Brgy E,P5,75,75-79,Female,64,With spouse only,0,0,Mid,0,21,1,Claimed,None,,,,0,0.42,0.452
+R-0105,S-0052,2025-Q1,2,Brgy B,P3,66,65-69,Male,26,With spouse only,0,0,Far,0,26,1,Claimed,None,,,,0,0.634,0.58
+R-0106,S-0053,2025-Q1,2,Brgy F,P5,74,70-74,Female,46,With spouse only,0,0,Mid,1,14,0,Claimed,None,,,,0,0.36,0.216
+R-0107,S-0054,2025-Q1,2,Brgy I,P1,78,75-79,Male,17,Alone,0,0,Mid,0,32,1,Claimed,None,,,,0,0.794,0.676
+R-0108,S-0055,2025-Q1,2,Brgy F,P5,83,80+,Male,67,With children or relatives,0,1,Near,0,15,0,Claimed,None,,,,0,0.255,0.153
+R-0109,S-0056,2025-Q1,2,Brgy J,P4,71,70-74,Male,2,With spouse only,1,1,Far,0,9,0,Claimed by representative,None,,,,1,0.587,0.552
+R-0110,S-0057,2025-Q1,2,Brgy B,P4,86,80+,Male,0,With spouse only,0,1,Mid,0,2,0,Claimed,None,,,,0,0.226,0.136
+R-0111,S-0058,2025-Q1,2,Brgy H,P4,78,75-79,Male,0,With spouse only,1,1,Mid,0,9,0,Unclaimed,None,,,,0,0.579,0.547
+R-0112,S-0059,2025-Q1,2,Brgy A,P1,84,80+,Female,0,Alone,1,0,Near,0,4,0,Claimed,None,,,,0,0.631,0.579
+R-0113,S-0060,2025-Q1,2,Brgy G,P5,75,75-79,Female,1,With children or relatives,1,0,Near,0,2,0,Claimed,None,,,,0,0.488,0.493
+R-0114,S-0061,2025-Q1,2,Brgy A,P5,75,75-79,Male,2,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.391,0.235
+R-0115,S-0062,2025-Q1,2,Brgy I,P6,77,75-79,Female,2,With children or relatives,0,1,Far,0,3,0,Claimed,None,,,,0,0.219,0.131
+R-0116,S-0063,2025-Q1,2,Brgy J,P1,72,70-74,Male,2,Alone,0,1,Mid,0,1,0,Claimed,None,,,,0,0.416,0.25
+R-0117,S-0064,2025-Q1,2,Brgy H,P4,71,70-74,Male,2,With children or relatives,0,0,Near,0,6,0,Claimed,None,,,,0,0.375,0.225
+R-0118,S-0065,2025-Q1,2,Brgy F,P4,76,75-79,Female,0,With children or relatives,1,0,Mid,0,1,0,Claimed,None,,,,0,0.424,0.454
+R-0119,S-0066,2025-Q1,2,Brgy I,P3,66,65-69,Male,0,With spouse only,1,1,Far,0,3,0,Unclaimed,None,,,,0,0.536,0.522
+R-0120,S-0067,2025-Q1,2,Brgy A,P1,79,75-79,Male,1,With spouse only,0,0,Near,0,5,0,Claimed,None,,,,0,0.35,0.21
+R-0121,S-0068,2025-Q1,2,Brgy G,P2,91,80+,Male,2,With children or relatives,1,1,Mid,0,0,0,Claimed,None,,,,0,0.287,0.372
+R-0122,S-0069,2025-Q1,2,Brgy I,P6,80,80+,Female,0,With children or relatives,0,1,Far,0,5,0,Claimed,None,,,,0,0.229,0.137
+R-0123,S-0070,2025-Q1,2,Brgy J,P2,79,75-79,Male,1,Alone,0,0,Far,0,0,0,Unclaimed,None,,,,0,0.321,0.193
+R-0124,S-0071,2025-Q1,2,Brgy G,P2,64,60-64,Female,0,With children or relatives,0,0,Near,0,4,0,Claimed,None,,,,0,0.403,0.242
+R-0125,S-0072,2025-Q1,2,Brgy H,P5,87,80+,Male,0,With children or relatives,0,1,Near,0,0,0,Claimed,None,,,,0,0.193,0.116
+R-0126,S-0073,2025-Q1,2,Brgy J,P1,82,80+,Male,0,With spouse only,1,1,Near,0,0,0,Claimed,None,,,,0,0.444,0.466
+R-0127,S-0074,2025-Q1,2,Brgy K,P4,82,80+,Female,2,Alone,1,1,Mid,0,3,0,Claimed by representative,None,,,,0,0.576,0.546
+R-0128,S-0075,2025-Q1,2,Brgy I,P2,75,75-79,Female,1,With spouse only,1,1,Near,0,3,0,Claimed,None,,,,0,0.546,0.528
+R-0129,S-0076,2025-Q1,2,Brgy I,P4,68,65-69,Female,2,With children or relatives,1,1,Far,0,7,0,Claimed,None,,,,0,0.529,0.517
+R-0130,S-0077,2025-Q1,2,Brgy C,P3,78,75-79,Female,2,With children or relatives,0,0,Mid,0,6,0,Claimed,None,,,,0,0.288,0.173
+R-0131,S-0078,2025-Q1,2,Brgy C,P5,67,65-69,Female,2,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.454,0.272
+R-0132,S-0079,2025-Q1,2,Brgy B,P3,70,70-74,Male,0,With children or relatives,1,1,Far,0,9,0,Claimed,None,,,,0,0.551,0.531
+R-0133,S-0080,2025-Q1,2,Brgy K,P4,68,65-69,Male,1,With children or relatives,0,0,Near,0,2,0,Claimed,None,,,,0,0.34,0.204
+R-0134,S-0081,2025-Q1,2,Brgy C,P6,77,75-79,Male,1,With spouse only,0,0,Near,0,7,0,Claimed,None,,,,0,0.396,0.238
+R-0135,S-0082,2025-Q1,2,Brgy H,P3,84,80+,Male,2,Alone,0,1,Mid,0,0,0,Claimed,None,,,,0,0.313,0.188
+R-0136,S-0083,2025-Q1,2,Brgy C,P1,83,80+,Female,2,Alone,1,0,Near,0,9,0,Claimed,None,,,,0,0.705,0.623
+R-0137,S-0084,2025-Q1,2,Brgy F,P4,68,65-69,Male,0,With spouse only,0,0,Near,0,7,0,Claimed,None,,,,0,0.469,0.281
+R-0138,S-0085,2025-Q1,2,Brgy D,P6,80,80+,Male,0,With spouse only,1,1,Mid,0,3,0,Claimed,None,,,,0,0.466,0.48
+R-0139,S-0086,2025-Q1,2,Brgy H,P3,84,80+,Female,1,With spouse only,0,0,Near,0,1,0,Claimed,None,,,,0,0.262,0.157
+R-0140,S-0087,2025-Q1,2,Brgy D,P3,69,65-69,Female,2,With spouse only,0,0,Far,0,6,0,Claimed,None,,,,0,0.359,0.215
+R-0141,S-0088,2025-Q1,2,Brgy A,P6,79,75-79,Female,1,With children or relatives,0,0,Far,0,5,0,Claimed,None,,,,0,0.239,0.143
+R-0142,S-0089,2025-Q1,2,Brgy D,P1,82,80+,Female,1,With children or relatives,1,1,Near,0,8,0,Claimed,None,,,,1,0.52,0.512
+R-0143,S-0090,2025-Q1,2,Brgy F,P6,75,75-79,Male,0,Alone,0,0,Near,0,5,0,Claimed,None,,,,0,0.513,0.308
+R-0144,S-0091,2025-Q1,2,Brgy I,P4,90,80+,Female,0,With spouse only,1,1,Mid,0,5,0,Claimed by representative,None,,,,0,0.419,0.451
+R-0145,S-0092,2025-Q1,2,Brgy J,P1,78,75-79,Male,0,With children or relatives,0,0,Near,0,3,0,Claimed,None,,,,0,0.287,0.172
+R-0146,S-0093,2025-Q1,2,Brgy C,P2,84,80+,Male,1,Alone,0,0,Mid,0,3,0,Claimed,None,,,,0,0.367,0.22
+R-0147,S-0094,2025-Q1,2,Brgy K,P4,78,75-79,Female,2,With spouse only,0,1,Near,0,8,0,Claimed,None,,,,0,0.392,0.235
+R-0148,S-0001,2025-Q2,3,Brgy F,P6,74,70-74,Female,94,With children or relatives,1,1,Near,0,12,0,Claimed by representative,None,,,,0,0.391,0.435
+R-0149,S-0002,2025-Q2,3,Brgy F,P3,85,80+,Female,20,With children or relatives,0,1,Near,0,27,1,Claimed,None,,,,0,0.541,0.525
+R-0150,S-0003,2025-Q2,3,Brgy G,P1,91,80+,Female,79,With spouse only,0,0,Mid,0,23,1,Claimed,None,,,,0,0.294,0.376
+R-0151,S-0004,2025-Q2,3,Brgy B,P2,86,80+,Male,74,Alone,0,1,Mid,1,15,0,Claimed,None,,,,0,0.328,0.197
+R-0152,S-0005,2025-Q2,3,Brgy C,P1,78,75-79,Female,17,With spouse only,0,1,Mid,0,21,1,Claimed,None,,,,0,0.518,0.511
+R-0153,S-0006,2025-Q2,3,Brgy C,P2,77,75-79,Male,78,With children or relatives,0,0,Mid,0,34,1,Claimed,None,,,,1,0.524,0.514
+R-0154,S-0007,2025-Q2,3,Brgy I,P3,90,80+,Male,14,With children or relatives,1,0,Near,0,26,1,Claimed,None,,,,0,0.707,0.824
+R-0155,S-0008,2025-Q2,3,Brgy G,P3,79,75-79,Female,78,With children or relatives,1,0,Near,0,15,0,Claimed,None,,,,0,0.451,0.471
+R-0156,S-0009,2025-Q2,3,Brgy K,P6,74,70-74,Male,72,With children or relatives,0,1,Mid,0,3,0,Claimed,None,,,,0,0.143,0.086
+R-0157,S-0010,2025-Q2,3,Brgy E,P3,74,70-74,Female,76,Alone,1,1,Near,0,14,0,Unclaimed,None,,,,1,0.651,0.591
+R-0158,S-0011,2025-Q2,3,Brgy I,P2,80,80+,Female,25,With children or relatives,1,0,Near,0,13,0,Claimed,None,,,,0,0.559,0.535
+R-0159,S-0012,2025-Q2,3,Brgy F,P3,80,80+,Female,59,With children or relatives,1,0,Far,0,8,0,Not applicable,Death,Death,2025-06-15,2025-08-19,0,0.309,0.385
+R-0160,S-0013,2025-Q2,3,Brgy J,P1,86,80+,Female,31,With children or relatives,0,0,Near,0,26,1,Claimed,None,,,,0,0.495,0.497
+R-0161,S-0014,2025-Q2,3,Brgy F,P3,82,80+,Female,73,With spouse only,0,1,Mid,0,26,1,Claimed,None,,,,0,0.411,0.447
+R-0162,S-0015,2025-Q2,3,Brgy J,P2,67,65-69,Female,71,With children or relatives,0,1,Near,0,6,0,Claimed,None,,,,1,0.234,0.14
+R-0163,S-0016,2025-Q2,3,Brgy F,P1,73,70-74,Female,20,With spouse only,0,1,Mid,1,36,1,Claimed by representative,None,,,,0,0.757,0.654
+R-0164,S-0017,2025-Q2,3,Brgy F,P4,72,70-74,Female,63,With children or relatives,0,0,Near,0,30,1,Claimed,None,,,,0,0.583,0.55
+R-0165,S-0018,2025-Q2,3,Brgy B,P6,75,75-79,Female,12,With children or relatives,0,1,Near,0,34,1,Claimed,None,,,,0,0.737,0.642
+R-0166,S-0019,2025-Q2,3,Brgy K,P6,69,65-69,Female,78,With children or relatives,0,0,Near,0,21,1,Claimed,None,,,,0,0.42,0.452
+R-0167,S-0020,2025-Q2,3,Brgy H,P1,82,80+,Male,90,Alone,0,1,Near,0,18,1,Claimed,None,,,,0,0.409,0.445
+R-0168,S-0021,2025-Q2,3,Brgy H,P2,78,75-79,Female,39,With children or relatives,0,0,Near,0,34,1,Claimed,None,,,,0,0.661,0.597
+R-0169,S-0022,2025-Q2,3,Brgy H,P6,77,75-79,Female,36,Alone,0,0,Near,0,15,0,Claimed,None,,,,0,0.559,0.335
+R-0170,S-0023,2025-Q2,3,Brgy F,P3,72,70-74,Male,58,Alone,0,0,Mid,0,0,0,Claimed,None,,,,0,0.27,0.162
+R-0171,S-0024,2025-Q2,3,Brgy I,P3,88,80+,Female,80,With children or relatives,0,0,Near,0,3,0,Claimed,None,,,,0,0.107,0.064
+R-0172,S-0025,2025-Q2,3,Brgy K,P6,83,80+,Male,32,With children or relatives,0,1,Mid,0,28,1,Claimed,None,,,,0,0.498,0.499
+R-0173,S-0026,2025-Q2,3,Brgy H,P1,79,75-79,Female,41,Alone,1,0,Near,0,20,1,Claimed,None,,,,0,0.782,0.869
+R-0174,S-0027,2025-Q2,3,Brgy K,P4,74,70-74,Male,86,Alone,0,0,Near,0,17,0,Claimed,None,,,,0,0.476,0.286
+R-0175,S-0028,2025-Q2,3,Brgy E,P5,78,75-79,Male,22,Alone,0,0,Mid,0,7,0,Claimed,None,,,,0,0.419,0.251
+R-0176,S-0029,2025-Q2,3,Brgy I,P1,70,70-74,Male,23,With spouse only,1,0,Mid,0,14,0,Claimed,None,,,,0,0.664,0.598
+R-0177,S-0030,2025-Q2,3,Brgy A,P4,76,75-79,Male,40,With spouse only,0,0,Near,0,28,1,Claimed,None,,,,0,0.631,0.579
+R-0178,S-0031,2025-Q2,3,Brgy I,P6,75,75-79,Female,82,With children or relatives,1,1,Mid,0,25,1,Claimed,None,,,,0,0.583,0.75
+R-0179,S-0033,2025-Q2,3,Brgy I,P1,71,70-74,Female,96,Alone,0,0,Near,0,24,1,Claimed,None,,,,0,0.585,0.551
+R-0180,S-0034,2025-Q2,3,Brgy C,P4,80,80+,Male,51,Alone,1,1,Far,0,23,1,Claimed,None,,,,0,0.722,0.833
+R-0181,S-0035,2025-Q2,3,Brgy A,P1,72,70-74,Female,87,With children or relatives,0,1,Far,0,3,0,Claimed,None,,,,0,0.113,0.068
+R-0182,S-0036,2025-Q2,3,Brgy E,P1,72,70-74,Female,32,Alone,1,0,Near,0,21,1,Not applicable,Administrative,Cannot be located at last known address,2025-04-30,2025-09-10,0,0.841,0.905
+R-0183,S-0037,2025-Q2,3,Brgy I,P1,78,75-79,Male,50,With spouse only,0,1,Near,0,0,0,Claimed,None,,,,0,0.183,0.11
+R-0184,S-0038,2025-Q2,3,Brgy B,P4,79,75-79,Male,36,With spouse only,0,0,Far,0,12,0,Claimed,None,,,,0,0.291,0.175
+R-0185,S-0039,2025-Q2,3,Brgy H,P5,82,80+,Male,49,With children or relatives,1,1,Mid,0,35,1,Claimed,None,,,,0,0.755,0.853
+R-0186,S-0040,2025-Q2,3,Brgy I,P1,91,80+,Female,48,Alone,0,0,Mid,0,23,1,Claimed,None,,,,0,0.5,0.5
+R-0187,S-0041,2025-Q2,3,Brgy E,P6,81,80+,Male,95,With children or relatives,1,1,Mid,0,32,1,Claimed,None,,,,0,0.611,0.767
+R-0188,S-0042,2025-Q2,3,Brgy J,P4,76,75-79,Female,18,With children or relatives,0,0,Mid,0,36,1,Claimed,None,,,,0,0.717,0.63
+R-0189,S-0043,2025-Q2,3,Brgy G,P4,63,60-64,Female,58,With spouse only,0,1,Near,0,27,1,Claimed,None,,,,0,0.658,0.595
+R-0190,S-0045,2025-Q2,3,Brgy A,P5,78,75-79,Male,29,With spouse only,0,0,Far,0,21,1,Claimed,None,,,,1,0.451,0.471
+R-0191,S-0046,2025-Q2,3,Brgy I,P3,78,75-79,Male,41,With children or relatives,1,1,Mid,0,14,0,Claimed,None,,,,0,0.495,0.497
+R-0192,S-0047,2025-Q2,3,Brgy H,P2,82,80+,Male,21,With children or relatives,0,1,Near,0,24,1,Claimed,None,,,,0,0.514,0.508
+R-0193,S-0048,2025-Q2,3,Brgy C,P3,67,65-69,Male,55,With spouse only,0,1,Near,0,0,0,Claimed,None,,,,0,0.232,0.139
+R-0194,S-0049,2025-Q2,3,Brgy K,P3,78,75-79,Female,95,With children or relatives,0,1,Far,0,34,1,Claimed,None,,,,0,0.418,0.451
+R-0195,S-0050,2025-Q2,3,Brgy K,P6,74,70-74,Female,83,With children or relatives,0,0,Near,0,36,1,Claimed,None,,,,0,0.607,0.564
+R-0196,S-0051,2025-Q2,3,Brgy E,P5,75,75-79,Female,67,With spouse only,0,0,Mid,0,24,1,Claimed,None,,,,0,0.46,0.476
+R-0197,S-0052,2025-Q2,3,Brgy B,P3,67,65-69,Male,29,With spouse only,0,0,Far,0,29,1,Claimed,None,,,,0,0.663,0.598
+R-0198,S-0053,2025-Q2,3,Brgy F,P5,74,70-74,Female,49,With spouse only,0,0,Mid,1,17,0,Claimed,None,,,,0,0.397,0.238
+R-0199,S-0054,2025-Q2,3,Brgy I,P1,79,75-79,Male,20,Alone,0,0,Mid,0,0,0,Claimed,None,,,,0,0.312,0.187
+R-0200,S-0055,2025-Q2,3,Brgy F,P5,84,80+,Male,70,With children or relatives,0,1,Near,0,18,1,Claimed,None,,,,0,0.28,0.368
+R-0201,S-0056,2025-Q2,3,Brgy J,P4,72,70-74,Male,5,With spouse only,1,1,Far,0,12,0,Claimed by representative,None,,,,1,0.618,0.571
+R-0202,S-0057,2025-Q2,3,Brgy B,P4,86,80+,Male,3,With spouse only,0,1,Mid,0,0,0,Claimed,None,,,,0,0.199,0.119
+R-0203,S-0058,2025-Q2,3,Brgy H,P4,78,75-79,Male,3,With spouse only,1,1,Mid,1,12,0,Claimed by representative,None,,,,0,0.61,0.566
+R-0204,S-0059,2025-Q2,3,Brgy A,P1,84,80+,Female,3,Alone,1,0,Near,0,7,0,Claimed,None,,,,0,0.668,0.601
+R-0205,S-0060,2025-Q2,3,Brgy G,P5,75,75-79,Female,4,With children or relatives,1,0,Near,0,5,0,Claimed,None,,,,0,0.528,0.517
+R-0206,S-0061,2025-Q2,3,Brgy A,P5,75,75-79,Male,5,With children or relatives,0,0,Near,0,12,0,Claimed,None,,,,0,0.43,0.258
+R-0207,S-0062,2025-Q2,3,Brgy I,P6,77,75-79,Female,5,With children or relatives,0,1,Far,0,6,0,Claimed,None,,,,0,0.248,0.149
+R-0208,S-0063,2025-Q2,3,Brgy J,P1,73,70-74,Male,5,Alone,0,1,Mid,0,4,0,Claimed,None,,,,0,0.448,0.269
+R-0209,S-0064,2025-Q2,3,Brgy H,P4,71,70-74,Male,5,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.414,0.248
+R-0210,S-0065,2025-Q2,3,Brgy F,P4,76,75-79,Female,3,With children or relatives,1,0,Mid,0,4,0,Claimed,None,,,,0,0.464,0.478
+R-0211,S-0066,2025-Q2,3,Brgy I,P3,66,65-69,Male,3,With spouse only,1,1,Far,1,6,0,Claimed by representative,None,,,,0,0.568,0.541
+R-0212,S-0067,2025-Q2,3,Brgy A,P1,80,80+,Male,4,With spouse only,0,0,Near,0,8,0,Claimed,None,,,,0,0.38,0.228
+R-0213,S-0068,2025-Q2,3,Brgy G,P2,91,80+,Male,5,With children or relatives,1,1,Mid,0,3,0,Claimed,None,,,,0,0.321,0.393
+R-0214,S-0069,2025-Q2,3,Brgy I,P6,80,80+,Female,3,With children or relatives,0,1,Far,0,8,0,Claimed,None,,,,0,0.258,0.155
+R-0215,S-0070,2025-Q2,3,Brgy J,P2,79,75-79,Male,4,Alone,0,0,Far,1,3,0,Claimed,None,,,,0,0.349,0.209
+R-0216,S-0071,2025-Q2,3,Brgy G,P2,64,60-64,Female,3,With children or relatives,0,0,Near,0,7,0,Claimed,None,,,,0,0.442,0.265
+R-0217,S-0072,2025-Q2,3,Brgy H,P5,87,80+,Male,3,With children or relatives,0,1,Near,0,3,0,Unclaimed,None,,,,0,0.22,0.132
+R-0218,S-0073,2025-Q2,3,Brgy J,P1,82,80+,Male,3,With spouse only,1,1,Near,0,3,0,Claimed,None,,,,0,0.484,0.49
+R-0219,S-0074,2025-Q2,3,Brgy K,P4,82,80+,Female,5,Alone,1,1,Mid,0,0,0,Claimed,None,,,,0,0.52,0.512
+R-0220,S-0075,2025-Q2,3,Brgy I,P2,75,75-79,Female,4,With spouse only,1,1,Near,0,6,0,Claimed by representative,None,,,,0,0.585,0.551
+R-0221,S-0076,2025-Q2,3,Brgy I,P4,68,65-69,Female,5,With children or relatives,1,1,Far,0,10,0,Claimed,None,,,,0,0.569,0.541
+R-0222,S-0077,2025-Q2,3,Brgy C,P3,79,75-79,Female,5,With children or relatives,0,0,Mid,0,9,0,Claimed,None,,,,0,0.315,0.189
+R-0223,S-0078,2025-Q2,3,Brgy C,P5,67,65-69,Female,5,With children or relatives,0,0,Near,0,12,0,Claimed,None,,,,0,0.494,0.296
+R-0224,S-0079,2025-Q2,3,Brgy B,P3,70,70-74,Male,3,With children or relatives,1,1,Far,0,12,0,Claimed by representative,None,,,,1,0.59,0.554
+R-0225,S-0080,2025-Q2,3,Brgy K,P4,68,65-69,Male,4,With children or relatives,0,0,Near,0,5,0,Claimed,None,,,,0,0.377,0.226
+R-0226,S-0081,2025-Q2,3,Brgy C,P6,78,75-79,Male,4,With spouse only,0,0,Near,0,0,0,Claimed,None,,,,0,0.28,0.168
+R-0227,S-0082,2025-Q2,3,Brgy H,P3,84,80+,Male,5,Alone,0,1,Mid,0,3,0,Claimed,None,,,,0,0.348,0.209
+R-0228,S-0083,2025-Q2,3,Brgy C,P1,83,80+,Female,5,Alone,1,0,Near,0,12,0,Claimed,None,,,,0,0.737,0.642
+R-0229,S-0084,2025-Q2,3,Brgy F,P4,69,65-69,Male,3,With spouse only,0,0,Near,0,10,0,Claimed,None,,,,0,0.502,0.301
+R-0230,S-0085,2025-Q2,3,Brgy D,P6,80,80+,Male,3,With spouse only,1,1,Mid,0,6,0,Claimed,None,,,,0,0.506,0.504
+R-0231,S-0086,2025-Q2,3,Brgy H,P3,84,80+,Female,4,With spouse only,0,0,Near,0,4,0,Claimed,None,,,,0,0.294,0.176
+R-0232,S-0087,2025-Q2,3,Brgy D,P3,69,65-69,Female,5,With spouse only,0,0,Far,0,0,0,Claimed,None,,,,0,0.268,0.161
+R-0233,S-0088,2025-Q2,3,Brgy A,P6,80,80+,Female,4,With children or relatives,0,0,Far,0,8,0,Claimed,None,,,,0,0.263,0.158
+R-0234,S-0089,2025-Q2,3,Brgy D,P1,82,80+,Female,4,With children or relatives,1,1,Near,0,11,0,Claimed by representative,None,,,,1,0.56,0.536
+R-0235,S-0090,2025-Q2,3,Brgy F,P6,76,75-79,Male,3,Alone,0,0,Near,0,8,0,Claimed,None,,,,1,0.545,0.327
+R-0236,S-0091,2025-Q2,3,Brgy I,P4,90,80+,Female,3,With spouse only,1,1,Mid,0,8,0,Not applicable,Death,Death,2025-05-08,,0,0.459,0.475
+R-0237,S-0092,2025-Q2,3,Brgy J,P1,78,75-79,Male,3,With children or relatives,0,0,Near,0,6,0,Claimed,None,,,,0,0.322,0.193
+R-0238,S-0093,2025-Q2,3,Brgy C,P2,84,80+,Male,4,Alone,0,0,Mid,0,6,0,Claimed,None,,,,0,0.405,0.243
+R-0239,S-0094,2025-Q2,3,Brgy K,P4,79,75-79,Female,5,With spouse only,0,1,Near,0,11,0,Claimed,None,,,,0,0.424,0.254
+R-0240,S-0095,2025-Q2,3,Brgy G,P1,87,80+,Female,0,With children or relatives,1,1,Mid,0,9,0,Claimed,None,,,,0,0.456,0.474
+R-0241,S-0096,2025-Q2,3,Brgy H,P5,83,80+,Male,2,Alone,0,1,Near,0,6,0,Claimed,None,,,,0,0.451,0.271
+R-0242,S-0097,2025-Q2,3,Brgy B,P5,77,75-79,Female,1,With spouse only,0,0,Mid,0,4,0,Claimed,None,,,,0,0.313,0.188
+R-0243,S-0098,2025-Q2,3,Brgy J,P1,86,80+,Male,1,Alone,0,1,Mid,0,7,0,Claimed,None,,,,0,0.404,0.242
+R-0244,S-0099,2025-Q2,3,Brgy K,P4,83,80+,Male,1,With spouse only,1,0,Near,0,7,0,Claimed,None,,,,0,0.555,0.533
+R-0245,S-0100,2025-Q2,3,Brgy E,P5,88,80+,Male,1,With children or relatives,0,1,Mid,0,9,0,Claimed,None,,,,0,0.258,0.155
+R-0246,S-0101,2025-Q2,3,Brgy K,P3,77,75-79,Female,2,With children or relatives,0,0,Near,0,5,0,Claimed,None,,,,0,0.317,0.19
+R-0247,S-0102,2025-Q2,3,Brgy D,P3,87,80+,Female,2,Alone,0,1,Near,0,7,0,Not applicable,Death,Death,2025-04-08,2025-09-27,0,0.435,0.261
+R-0248,S-0103,2025-Q2,3,Brgy J,P4,79,75-79,Female,1,With children or relatives,1,1,Near,0,7,0,Unclaimed,None,,,,0,0.528,0.517
+R-0249,S-0104,2025-Q2,3,Brgy F,P5,71,70-74,Female,1,With children or relatives,0,0,Far,0,1,0,Claimed,None,,,,0,0.238,0.143
+R-0250,S-0105,2025-Q2,3,Brgy K,P6,80,80+,Female,0,With spouse only,1,0,Mid,0,0,0,Claimed,None,,,,0,0.427,0.456
+R-0251,S-0106,2025-Q2,3,Brgy F,P4,81,80+,Female,0,With spouse only,0,1,Mid,0,8,0,Claimed,None,,,,0,0.336,0.202
+R-0252,S-0107,2025-Q2,3,Brgy E,P1,71,70-74,Male,2,Alone,0,1,Far,0,4,0,Claimed,None,,,,0,0.431,0.259
+R-0253,S-0108,2025-Q2,3,Brgy D,P1,81,80+,Male,0,With children or relatives,1,1,Near,0,3,0,Claimed by representative,None,,,,0,0.45,0.47
+R-0254,S-0109,2025-Q2,3,Brgy C,P6,79,75-79,Female,1,With children or relatives,1,1,Near,0,7,0,Claimed by representative,None,,,,0,0.528,0.517
+R-0255,S-0110,2025-Q2,3,Brgy F,P2,79,75-79,Male,1,With spouse only,0,0,Near,0,5,0,Claimed,None,,,,0,0.35,0.21
+R-0256,S-0111,2025-Q2,3,Brgy F,P4,92,80+,Female,0,With children or relatives,1,0,Mid,0,5,0,Claimed,None,,,,0,0.364,0.418
+R-0257,S-0112,2025-Q2,3,Brgy J,P1,86,80+,Male,1,With spouse only,1,1,Mid,0,5,0,Claimed by representative,None,,,,0,0.448,0.469
+R-0258,S-0113,2025-Q2,3,Brgy H,P4,72,70-74,Female,1,Alone,0,0,Near,0,6,0,Unclaimed,None,,,,0,0.551,0.331
+R-0259,S-0114,2025-Q2,3,Brgy C,P5,78,75-79,Male,2,With children or relatives,0,0,Mid,0,0,0,Claimed,None,,,,0,0.215,0.129
+R-0260,S-0115,2025-Q2,3,Brgy H,P2,71,70-74,Female,0,Alone,0,0,Near,0,9,0,Claimed,None,,,,0,0.609,0.365
+R-0261,S-0116,2025-Q2,3,Brgy I,P3,84,80+,Female,2,With spouse only,1,1,Far,0,8,0,Claimed,None,,,,1,0.467,0.48
+R-0262,S-0117,2025-Q2,3,Brgy I,P4,76,75-79,Female,0,Alone,0,0,Mid,0,1,0,Claimed,None,,,,0,0.399,0.239
+R-0263,S-0118,2025-Q2,3,Brgy G,P5,85,80+,Male,0,With children or relatives,1,0,Near,0,1,0,Claimed,None,,,,0,0.395,0.437
+R-0264,S-0119,2025-Q2,3,Brgy C,P2,79,75-79,Male,2,With children or relatives,0,0,Near,0,2,0,Claimed,None,,,,0,0.264,0.158
+R-0265,S-0120,2025-Q2,3,Brgy D,P5,65,65-69,Male,2,With children or relatives,0,0,Mid,0,2,0,Claimed,None,,,,0,0.322,0.193
+R-0266,S-0121,2025-Q2,3,Brgy C,P2,86,80+,Male,2,With spouse only,0,0,Near,0,5,0,Claimed,None,,,,0,0.299,0.179
+R-0267,S-0122,2025-Q2,3,Brgy K,P1,76,75-79,Male,2,With children or relatives,1,1,Mid,0,2,0,Claimed,None,,,,0,0.426,0.456
+R-0268,S-0123,2025-Q2,3,Brgy D,P3,72,70-74,Female,2,Alone,0,0,Mid,0,3,0,Claimed,None,,,,0,0.457,0.274
+R-0269,S-0124,2025-Q2,3,Brgy D,P5,81,80+,Female,1,Alone,1,1,Mid,0,4,0,Claimed by representative,None,,,,0,0.603,0.562
+R-0270,S-0125,2025-Q2,3,Brgy E,P1,84,80+,Female,0,With children or relatives,0,1,Mid,0,8,0,Claimed,None,,,,0,0.273,0.164
+R-0271,S-0126,2025-Q2,3,Brgy H,P4,80,80+,Male,0,Alone,1,0,Near,0,0,0,Claimed,None,,,,0,0.6,0.56
+R-0272,S-0127,2025-Q2,3,Brgy I,P4,74,70-74,Female,0,With spouse only,0,0,Mid,0,0,0,Claimed,None,,,,0,0.281,0.169
+R-0273,S-0128,2025-Q2,3,Brgy J,P6,66,65-69,Female,0,With children or relatives,0,0,Mid,0,0,0,Claimed,None,,,,0,0.292,0.175
+R-0274,S-0129,2025-Q2,3,Brgy A,P1,68,65-69,Male,1,With spouse only,0,0,Mid,0,0,0,Claimed,None,,,,0,0.319,0.191
+R-0275,S-0001,2025-Q3,4,Brgy F,P6,75,75-79,Female,97,With children or relatives,1,1,Near,0,15,0,Claimed by representative,None,,,,0,0.422,0.453
+R-0276,S-0002,2025-Q3,4,Brgy F,P3,85,80+,Female,23,With children or relatives,0,1,Near,0,0,0,Claimed,None,,,,0,0.165,0.099
+R-0277,S-0003,2025-Q3,4,Brgy G,P1,92,80+,Female,82,With spouse only,0,0,Mid,0,26,1,Claimed,None,,,,0,0.322,0.393
+R-0278,S-0004,2025-Q3,4,Brgy B,P2,86,80+,Male,77,Alone,0,1,Mid,1,18,1,Claimed,None,,,,0,0.365,0.419
+R-0279,S-0005,2025-Q3,4,Brgy C,P1,78,75-79,Female,20,With spouse only,0,1,Mid,0,24,1,Claimed,None,,,,1,0.558,0.535
+R-0280,S-0006,2025-Q3,4,Brgy C,P2,77,75-79,Male,81,With children or relatives,0,0,Mid,0,36,1,Unclaimed,None,,,,1,0.548,0.529
+R-0281,S-0007,2025-Q3,4,Brgy I,P3,90,80+,Male,17,With children or relatives,1,0,Near,0,29,1,Claimed,None,,,,0,0.739,0.843
+R-0282,S-0008,2025-Q3,4,Brgy G,P3,79,75-79,Female,81,With children or relatives,1,0,Near,0,18,1,Claimed,None,,,,0,0.492,0.695
+R-0283,S-0009,2025-Q3,4,Brgy K,P6,74,70-74,Male,75,With children or relatives,0,1,Mid,0,6,0,Claimed,None,,,,0,0.164,0.098
+R-0284,S-0010,2025-Q3,4,Brgy E,P3,74,70-74,Female,79,Alone,1,1,Near,1,17,0,Claimed,None,,,,1,0.679,0.607
+R-0285,S-0011,2025-Q3,4,Brgy I,P2,81,80+,Female,28,With children or relatives,1,0,Near,0,16,0,Claimed,None,,,,0,0.59,0.554
+R-0286,S-0013,2025-Q3,4,Brgy J,P1,86,80+,Female,34,With children or relatives,0,0,Near,0,29,1,Claimed,None,,,,0,0.536,0.522
+R-0287,S-0014,2025-Q3,4,Brgy F,P3,82,80+,Female,76,With spouse only,0,1,Mid,0,29,1,Claimed,None,,,,0,0.451,0.471
+R-0288,S-0015,2025-Q3,4,Brgy J,P2,67,65-69,Female,74,With children or relatives,0,1,Near,0,9,0,Claimed,None,,,,1,0.264,0.158
+R-0289,S-0016,2025-Q3,4,Brgy F,P1,73,70-74,Female,23,With spouse only,0,1,Mid,0,36,1,Claimed by representative,None,,,,0,0.757,0.654
+R-0290,S-0017,2025-Q3,4,Brgy F,P4,73,70-74,Female,66,With children or relatives,0,0,Near,0,33,1,Claimed,None,,,,0,0.614,0.568
+R-0291,S-0018,2025-Q3,4,Brgy B,P6,75,75-79,Female,15,With children or relatives,0,1,Near,0,36,1,Claimed,None,,,,0,0.756,0.654
+R-0292,S-0019,2025-Q3,4,Brgy K,P6,69,65-69,Female,81,With children or relatives,0,0,Near,0,24,1,Claimed,None,,,,0,0.46,0.476
+R-0293,S-0020,2025-Q3,4,Brgy H,P1,83,80+,Male,93,Alone,0,1,Near,0,21,1,Claimed,None,,,,0,0.44,0.464
+R-0294,S-0021,2025-Q3,4,Brgy H,P2,78,75-79,Female,42,With children or relatives,0,0,Near,0,36,1,Claimed,None,,,,0,0.683,0.61
+R-0295,S-0022,2025-Q3,4,Brgy H,P6,77,75-79,Female,39,Alone,0,0,Near,0,18,1,Claimed,None,,,,0,0.598,0.559
+R-0296,S-0023,2025-Q3,4,Brgy F,P3,72,70-74,Male,61,Alone,0,0,Mid,0,3,0,Claimed,None,,,,0,0.303,0.182
+R-0297,S-0024,2025-Q3,4,Brgy I,P3,89,80+,Female,83,With children or relatives,0,0,Near,0,6,0,Claimed,None,,,,0,0.12,0.072
+R-0298,S-0025,2025-Q3,4,Brgy K,P6,83,80+,Male,35,With children or relatives,0,1,Mid,0,31,1,Claimed,None,,,,0,0.538,0.523
+R-0299,S-0026,2025-Q3,4,Brgy H,P1,79,75-79,Female,44,Alone,1,0,Near,0,23,1,Unclaimed,None,,,,0,0.808,0.885
+R-0300,S-0027,2025-Q3,4,Brgy K,P4,75,75-79,Male,89,Alone,0,0,Near,0,20,1,Claimed,None,,,,0,0.508,0.505
+R-0301,S-0028,2025-Q3,4,Brgy E,P5,78,75-79,Male,25,Alone,0,0,Mid,0,0,0,Claimed,None,,,,0,0.307,0.184
+R-0302,S-0029,2025-Q3,4,Brgy I,P1,71,70-74,Male,26,With spouse only,1,0,Mid,0,17,0,Claimed,None,,,,0,0.692,0.615
+R-0303,S-0030,2025-Q3,4,Brgy A,P4,76,75-79,Male,43,With spouse only,0,0,Near,0,31,1,Claimed,None,,,,0,0.668,0.601
+R-0304,S-0031,2025-Q3,4,Brgy I,P6,75,75-79,Female,85,With children or relatives,1,1,Mid,0,28,1,Claimed by representative,None,,,,0,0.621,0.773
+R-0305,S-0033,2025-Q3,4,Brgy I,P1,72,70-74,Female,99,Alone,0,0,Near,0,27,1,Claimed,None,,,,0,0.616,0.57
+R-0306,S-0034,2025-Q3,4,Brgy C,P4,80,80+,Male,54,Alone,1,1,Far,0,26,1,Claimed by representative,None,,,,0,0.753,0.852
+R-0307,S-0035,2025-Q3,4,Brgy A,P1,73,70-74,Female,90,With children or relatives,0,1,Far,0,6,0,Claimed,None,,,,0,0.127,0.076
+R-0308,S-0037,2025-Q3,4,Brgy I,P1,78,75-79,Male,53,With spouse only,0,1,Near,0,3,0,Claimed,None,,,,0,0.209,0.125
+R-0309,S-0038,2025-Q3,4,Brgy B,P4,80,80+,Male,39,With spouse only,0,0,Far,0,15,0,Claimed,None,,,,0,0.318,0.191
+R-0310,S-0039,2025-Q3,4,Brgy H,P5,82,80+,Male,52,With children or relatives,1,1,Mid,0,36,1,Claimed by representative,None,,,,0,0.761,0.857
+R-0311,S-0040,2025-Q3,4,Brgy I,P1,91,80+,Female,51,Alone,0,0,Mid,0,26,1,Claimed,None,,,,0,0.541,0.525
+R-0312,S-0041,2025-Q3,4,Brgy E,P6,81,80+,Male,98,With children or relatives,1,1,Mid,0,35,1,Claimed by representative,None,,,,0,0.648,0.789
+R-0313,S-0042,2025-Q3,4,Brgy J,P4,77,75-79,Female,21,With children or relatives,0,0,Mid,0,36,1,Claimed,None,,,,0,0.703,0.622
+R-0314,S-0043,2025-Q3,4,Brgy G,P4,64,60-64,Female,61,With spouse only,0,1,Near,0,30,1,Claimed,None,,,,0,0.686,0.612
+R-0315,S-0045,2025-Q3,4,Brgy A,P5,78,75-79,Male,32,With spouse only,0,0,Far,0,24,1,Claimed,None,,,,1,0.491,0.495
+R-0316,S-0046,2025-Q3,4,Brgy I,P3,78,75-79,Male,44,With children or relatives,1,1,Mid,0,17,0,Claimed,None,,,,0,0.536,0.522
+R-0317,S-0047,2025-Q3,4,Brgy H,P2,83,80+,Male,24,With children or relatives,0,1,Near,0,27,1,Claimed by representative,None,,,,0,0.546,0.528
+R-0318,S-0048,2025-Q3,4,Brgy C,P3,68,65-69,Male,58,With spouse only,0,1,Near,0,3,0,Claimed,None,,,,0,0.256,0.154
+R-0319,S-0049,2025-Q3,4,Brgy K,P3,78,75-79,Female,98,With children or relatives,0,1,Far,0,36,1,Claimed,None,,,,0,0.442,0.465
+R-0320,S-0050,2025-Q3,4,Brgy K,P6,74,70-74,Female,86,With children or relatives,0,0,Near,0,36,1,Unclaimed,None,,,,0,0.599,0.559
+R-0321,S-0051,2025-Q3,4,Brgy E,P5,75,75-79,Female,70,With spouse only,0,0,Mid,0,27,1,Claimed,None,,,,0,0.5,0.5
+R-0322,S-0052,2025-Q3,4,Brgy B,P3,67,65-69,Male,32,With spouse only,0,0,Far,0,32,1,Claimed,None,,,,0,0.698,0.619
+R-0323,S-0053,2025-Q3,4,Brgy F,P5,75,75-79,Female,52,With spouse only,0,0,Mid,0,20,1,Claimed,None,,,,0,0.437,0.462
+R-0324,S-0054,2025-Q3,4,Brgy I,P1,79,75-79,Male,23,Alone,0,0,Mid,0,3,0,Claimed,None,,,,1,0.347,0.208
+R-0325,S-0055,2025-Q3,4,Brgy F,P5,84,80+,Male,73,With children or relatives,0,1,Near,0,21,1,Claimed,None,,,,0,0.314,0.388
+R-0326,S-0056,2025-Q3,4,Brgy J,P4,72,70-74,Male,8,With spouse only,1,1,Far,0,15,0,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2025-08-04,2025-12-16,0,0.655,0.593
+R-0327,S-0057,2025-Q3,4,Brgy B,P4,87,80+,Male,6,With spouse only,0,1,Mid,0,3,0,Claimed,None,,,,0,0.22,0.132
+R-0328,S-0058,2025-Q3,4,Brgy H,P4,79,75-79,Male,6,With spouse only,1,1,Mid,1,15,0,Claimed by representative,None,,,,0,0.64,0.584
+R-0329,S-0059,2025-Q3,4,Brgy A,P1,84,80+,Female,6,Alone,1,0,Near,0,10,0,Claimed,None,,,,0,0.702,0.621
+R-0330,S-0060,2025-Q3,4,Brgy G,P5,76,75-79,Female,7,With children or relatives,1,0,Near,0,8,0,Claimed,None,,,,0,0.56,0.536
+R-0331,S-0061,2025-Q3,4,Brgy A,P5,75,75-79,Male,8,With children or relatives,0,0,Near,0,15,0,Claimed,None,,,,0,0.47,0.282
+R-0332,S-0062,2025-Q3,4,Brgy I,P6,77,75-79,Female,8,With children or relatives,0,1,Far,0,0,0,Claimed,None,,,,0,0.178,0.107
+R-0333,S-0063,2025-Q3,4,Brgy J,P1,73,70-74,Male,8,Alone,0,1,Mid,0,7,0,Claimed,None,,,,0,0.488,0.293
+R-0334,S-0064,2025-Q3,4,Brgy H,P4,72,70-74,Male,8,With children or relatives,0,0,Near,0,12,0,Claimed,None,,,,0,0.445,0.267
+R-0335,S-0065,2025-Q3,4,Brgy F,P4,76,75-79,Female,6,With children or relatives,1,0,Mid,0,7,0,Claimed,None,,,,0,0.505,0.503
+R-0336,S-0066,2025-Q3,4,Brgy I,P3,66,65-69,Male,6,With spouse only,1,1,Far,1,9,0,Claimed,None,,,,0,0.607,0.564
+R-0337,S-0067,2025-Q3,4,Brgy A,P1,80,80+,Male,7,With spouse only,0,0,Near,0,11,0,Claimed,None,,,,0,0.419,0.251
+R-0338,S-0068,2025-Q3,4,Brgy G,P2,91,80+,Male,8,With children or relatives,1,1,Mid,0,6,0,Claimed by representative,None,,,,0,0.357,0.414
+R-0339,S-0069,2025-Q3,4,Brgy I,P6,80,80+,Female,6,With children or relatives,0,1,Far,0,11,0,Claimed,None,,,,0,0.29,0.174
+R-0340,S-0070,2025-Q3,4,Brgy J,P2,80,80+,Male,7,Alone,0,0,Far,1,6,0,Claimed,None,,,,0,0.379,0.227
+R-0341,S-0071,2025-Q3,4,Brgy G,P2,65,65-69,Female,6,With children or relatives,0,0,Near,0,10,0,Claimed,None,,,,0,0.475,0.285
+R-0342,S-0072,2025-Q3,4,Brgy H,P5,87,80+,Male,6,With children or relatives,0,1,Near,1,6,0,Claimed,None,,,,0,0.243,0.146
+R-0343,S-0073,2025-Q3,4,Brgy J,P1,82,80+,Male,6,With spouse only,1,1,Near,0,6,0,Claimed,None,,,,0,0.524,0.514
+R-0344,S-0074,2025-Q3,4,Brgy K,P4,83,80+,Female,8,Alone,1,1,Mid,0,3,0,Claimed by representative,None,,,,0,0.552,0.531
+R-0345,S-0075,2025-Q3,4,Brgy I,P2,75,75-79,Female,7,With spouse only,1,1,Near,0,0,0,Claimed,None,,,,0,0.48,0.488
+R-0346,S-0076,2025-Q3,4,Brgy I,P4,68,65-69,Female,8,With children or relatives,1,1,Far,0,13,0,Claimed,None,,,,0,0.608,0.565
+R-0347,S-0077,2025-Q3,4,Brgy C,P3,79,75-79,Female,8,With children or relatives,0,0,Mid,0,12,0,Claimed,None,,,,0,0.351,0.211
+R-0348,S-0078,2025-Q3,4,Brgy C,P5,68,65-69,Female,8,With children or relatives,0,0,Near,0,0,0,Claimed,None,,,,0,0.295,0.177
+R-0349,S-0079,2025-Q3,4,Brgy B,P3,71,70-74,Male,6,With children or relatives,1,1,Far,0,15,0,Claimed,None,,,,1,0.621,0.573
+R-0350,S-0080,2025-Q3,4,Brgy K,P4,68,65-69,Male,7,With children or relatives,0,0,Near,0,8,0,Claimed,None,,,,0,0.416,0.25
+R-0351,S-0081,2025-Q3,4,Brgy C,P6,78,75-79,Male,7,With spouse only,0,0,Near,0,3,0,Claimed,None,,,,0,0.314,0.188
+R-0352,S-0082,2025-Q3,4,Brgy H,P3,84,80+,Male,8,Alone,0,1,Mid,0,6,0,Claimed,None,,,,0,0.386,0.232
+R-0353,S-0083,2025-Q3,4,Brgy C,P1,83,80+,Female,8,Alone,1,0,Near,0,15,0,Claimed,None,,,,1,0.767,0.66
+R-0354,S-0084,2025-Q3,4,Brgy F,P4,69,65-69,Male,6,With spouse only,0,0,Near,0,13,0,Claimed,None,,,,0,0.542,0.325
+R-0355,S-0085,2025-Q3,4,Brgy D,P6,80,80+,Male,6,With spouse only,1,1,Mid,0,9,0,Claimed,None,,,,0,0.547,0.528
+R-0356,S-0086,2025-Q3,4,Brgy H,P3,84,80+,Female,7,With spouse only,0,0,Near,0,7,0,Claimed,None,,,,0,0.328,0.197
+R-0357,S-0087,2025-Q3,4,Brgy D,P3,69,65-69,Female,8,With spouse only,0,0,Far,0,3,0,Claimed,None,,,,0,0.301,0.181
+R-0358,S-0088,2025-Q3,4,Brgy A,P6,80,80+,Female,7,With children or relatives,0,0,Far,0,11,0,Claimed,None,,,,0,0.296,0.178
+R-0359,S-0089,2025-Q3,4,Brgy D,P1,82,80+,Female,7,With children or relatives,1,1,Near,0,14,0,Not applicable,Administrative,Transfer of residence,2025-07-23,2025-12-11,0,0.599,0.559
+R-0360,S-0090,2025-Q3,4,Brgy F,P6,76,75-79,Male,6,Alone,0,0,Near,0,11,0,Claimed,None,,,,1,0.585,0.351
+R-0361,S-0092,2025-Q3,4,Brgy J,P1,79,75-79,Male,6,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.35,0.21
+R-0362,S-0093,2025-Q3,4,Brgy C,P2,84,80+,Male,7,Alone,0,0,Mid,0,9,0,Unclaimed,None,,,,0,0.444,0.266
+R-0363,S-0094,2025-Q3,4,Brgy K,P4,79,75-79,Female,8,With spouse only,0,1,Near,0,14,0,Claimed,None,,,,1,0.463,0.278
+R-0364,S-0095,2025-Q3,4,Brgy G,P1,88,80+,Female,3,With children or relatives,1,1,Mid,0,12,0,Claimed by representative,None,,,,0,0.489,0.493
+R-0365,S-0096,2025-Q3,4,Brgy H,P5,84,80+,Male,5,Alone,0,1,Near,0,9,0,Claimed,None,,,,0,0.483,0.29
+R-0366,S-0097,2025-Q3,4,Brgy B,P5,77,75-79,Female,4,With spouse only,0,0,Mid,0,7,0,Claimed,None,,,,0,0.349,0.209
+R-0367,S-0098,2025-Q3,4,Brgy J,P1,86,80+,Male,4,Alone,0,1,Mid,0,10,0,Claimed,None,,,,0,0.444,0.266
+R-0368,S-0099,2025-Q3,4,Brgy K,P4,83,80+,Male,4,With spouse only,1,0,Near,0,10,0,Claimed,None,,,,0,0.594,0.556
+R-0369,S-0100,2025-Q3,4,Brgy E,P5,88,80+,Male,4,With children or relatives,0,1,Mid,0,0,0,Claimed,None,,,,0,0.158,0.095
+R-0370,S-0101,2025-Q3,4,Brgy K,P3,77,75-79,Female,5,With children or relatives,0,0,Near,0,8,0,Unclaimed,None,,,,0,0.353,0.212
+R-0371,S-0103,2025-Q3,4,Brgy J,P4,80,80+,Female,4,With children or relatives,1,1,Near,1,10,0,Claimed,None,,,,0,0.551,0.531
+R-0372,S-0104,2025-Q3,4,Brgy F,P5,71,70-74,Female,4,With children or relatives,0,0,Far,0,4,0,Claimed,None,,,,0,0.269,0.161
+R-0373,S-0105,2025-Q3,4,Brgy K,P6,81,80+,Female,3,With spouse only,1,0,Mid,0,3,0,Claimed,None,,,,0,0.459,0.475
+R-0374,S-0106,2025-Q3,4,Brgy F,P4,81,80+,Female,3,With spouse only,0,1,Mid,0,11,0,Claimed,None,,,,0,0.373,0.224
+R-0375,S-0107,2025-Q3,4,Brgy E,P1,72,70-74,Male,5,Alone,0,1,Far,0,7,0,Unclaimed,None,,,,0,0.463,0.278
+R-0376,S-0108,2025-Q3,4,Brgy D,P1,81,80+,Male,3,With children or relatives,1,1,Near,0,6,0,Claimed by representative,None,,,,0,0.49,0.494
+R-0377,S-0109,2025-Q3,4,Brgy C,P6,79,75-79,Female,4,With children or relatives,1,1,Near,0,10,0,Claimed,None,,,,0,0.567,0.54
+R-0378,S-0110,2025-Q3,4,Brgy F,P2,79,75-79,Male,4,With spouse only,0,0,Near,0,8,0,Claimed,None,,,,0,0.388,0.233
+R-0379,S-0111,2025-Q3,4,Brgy F,P4,92,80+,Female,3,With children or relatives,1,0,Mid,0,8,0,Claimed,None,,,,0,0.402,0.441
+R-0380,S-0112,2025-Q3,4,Brgy J,P1,86,80+,Male,4,With spouse only,1,1,Mid,0,8,0,Claimed,None,,,,0,0.488,0.493
+R-0381,S-0113,2025-Q3,4,Brgy H,P4,72,70-74,Female,4,Alone,0,0,Near,1,9,0,Claimed,None,,,,0,0.582,0.349
+R-0382,S-0114,2025-Q3,4,Brgy C,P5,79,75-79,Male,5,With children or relatives,0,0,Mid,0,3,0,Claimed,None,,,,0,0.238,0.143
+R-0383,S-0115,2025-Q3,4,Brgy H,P2,71,70-74,Female,3,Alone,0,0,Near,0,12,0,Claimed,None,,,,0,0.646,0.388
+R-0384,S-0116,2025-Q3,4,Brgy I,P3,85,80+,Female,5,With spouse only,1,1,Far,0,11,0,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2025-08-11,2025-11-08,0,0.5,0.5
+R-0385,S-0117,2025-Q3,4,Brgy I,P4,76,75-79,Female,3,Alone,0,0,Mid,0,4,0,Not applicable,Eligibility-related,Regular income or family support,2025-09-18,2025-10-12,0,0.439,0.263
+R-0386,S-0118,2025-Q3,4,Brgy G,P5,85,80+,Male,3,With children or relatives,1,0,Near,0,4,0,Claimed,None,,,,0,0.434,0.46
+R-0387,S-0119,2025-Q3,4,Brgy C,P2,79,75-79,Male,5,With children or relatives,0,0,Near,0,5,0,Claimed,None,,,,0,0.296,0.178
+R-0388,S-0120,2025-Q3,4,Brgy D,P5,65,65-69,Male,5,With children or relatives,0,0,Mid,0,5,0,Claimed,None,,,,0,0.358,0.215
+R-0389,S-0121,2025-Q3,4,Brgy C,P2,86,80+,Male,5,With spouse only,0,0,Near,0,8,0,Not applicable,Death,Death,2025-07-31,2025-11-09,0,0.333,0.2
+R-0390,S-0122,2025-Q3,4,Brgy K,P1,76,75-79,Male,5,With children or relatives,1,1,Mid,0,5,0,Claimed,None,,,,0,0.466,0.48
+R-0391,S-0123,2025-Q3,4,Brgy D,P3,73,70-74,Female,5,Alone,0,0,Mid,0,6,0,Claimed,None,,,,0,0.489,0.293
+R-0392,S-0124,2025-Q3,4,Brgy D,P5,81,80+,Female,4,Alone,1,1,Mid,0,7,0,Claimed by representative,None,,,,0,0.641,0.585
+R-0393,S-0125,2025-Q3,4,Brgy E,P1,85,80+,Female,3,With children or relatives,0,1,Mid,0,11,0,Claimed,None,,,,0,0.299,0.179
+R-0394,S-0126,2025-Q3,4,Brgy H,P4,80,80+,Male,3,Alone,1,0,Near,0,0,0,Claimed,None,,,,0,0.592,0.555
+R-0395,S-0127,2025-Q3,4,Brgy I,P4,75,75-79,Female,3,With spouse only,0,0,Mid,0,3,0,Claimed,None,,,,0,0.308,0.185
+R-0396,S-0128,2025-Q3,4,Brgy J,P6,67,65-69,Female,3,With children or relatives,0,0,Mid,0,3,0,Claimed,None,,,,0,0.319,0.191
+R-0397,S-0129,2025-Q3,4,Brgy A,P1,69,65-69,Male,4,With spouse only,0,0,Mid,0,3,0,Claimed,None,,,,0,0.348,0.209
+R-0398,S-0130,2025-Q3,4,Brgy J,P2,68,65-69,Male,1,Alone,0,1,Far,0,5,0,Claimed,None,,,,0,0.473,0.284
+R-0399,S-0131,2025-Q3,4,Brgy C,P3,82,80+,Female,1,With spouse only,1,1,Mid,0,5,0,Claimed by representative,None,,,,0,0.48,0.488
+R-0400,S-0132,2025-Q3,4,Brgy K,P5,83,80+,Female,0,With spouse only,0,1,Mid,0,7,0,Claimed,None,,,,0,0.308,0.185
+R-0401,S-0133,2025-Q3,4,Brgy A,P5,72,70-74,Male,0,Alone,1,0,Near,0,1,0,Claimed,None,,,,0,0.674,0.604
+R-0402,S-0134,2025-Q3,4,Brgy J,P5,75,75-79,Male,0,With children or relatives,0,0,Near,0,4,0,Claimed,None,,,,0,0.322,0.193
+R-0403,S-0135,2025-Q3,4,Brgy G,P5,72,70-74,Male,2,With children or relatives,1,1,Mid,0,0,0,Claimed,None,,,,0,0.426,0.456
+R-0404,S-0136,2025-Q3,4,Brgy D,P1,70,70-74,Female,2,With children or relatives,1,0,Far,0,9,0,Claimed,None,,,,0,0.554,0.532
+R-0405,S-0137,2025-Q3,4,Brgy G,P5,72,70-74,Male,1,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.417,0.25
+R-0406,S-0138,2025-Q3,4,Brgy G,P3,74,70-74,Female,1,With spouse only,1,1,Far,0,8,0,Claimed by representative,None,,,,0,0.55,0.53
+R-0407,S-0139,2025-Q3,4,Brgy I,P5,73,70-74,Male,0,With children or relatives,0,0,Mid,0,7,0,Claimed,None,,,,0,0.342,0.205
+R-0408,S-0140,2025-Q3,4,Brgy D,P5,72,70-74,Male,2,With spouse only,0,0,Mid,0,9,0,Claimed,None,,,,0,0.423,0.254
+R-0409,S-0141,2025-Q3,4,Brgy C,P3,71,70-74,Female,0,With children or relatives,0,0,Mid,0,9,0,Claimed,None,,,,0,0.387,0.232
+R-0410,S-0142,2025-Q3,4,Brgy I,P5,89,80+,Female,2,With children or relatives,0,0,Near,0,4,0,Claimed,None,,,,0,0.228,0.137
+R-0411,S-0001,2025-Q4,5,Brgy F,P6,75,75-79,Female,100,With children or relatives,1,1,Near,0,18,1,Claimed by representative,None,,,,0,0.462,0.677
+R-0412,S-0002,2025-Q4,5,Brgy F,P3,85,80+,Female,26,With children or relatives,0,1,Near,0,3,0,Claimed by representative,None,,,,0,0.189,0.113
+R-0413,S-0003,2025-Q4,5,Brgy G,P1,92,80+,Female,85,With spouse only,0,0,Mid,0,29,1,Claimed,None,,,,0,0.358,0.415
+R-0414,S-0004,2025-Q4,5,Brgy B,P2,86,80+,Male,80,Alone,0,1,Mid,1,21,1,Claimed,None,,,,0,0.403,0.442
+R-0415,S-0005,2025-Q4,5,Brgy C,P1,78,75-79,Female,23,With spouse only,0,1,Mid,0,27,1,Claimed,None,,,,1,0.597,0.558
+R-0416,S-0006,2025-Q4,5,Brgy C,P2,77,75-79,Male,84,With children or relatives,0,0,Mid,1,36,1,Not applicable,Administrative,Cannot be located at last known address,2025-10-13,2026-01-23,0,0.532,0.519
+R-0417,S-0007,2025-Q4,5,Brgy I,P3,91,80+,Male,20,With children or relatives,1,0,Near,0,32,1,Claimed,None,,,,1,0.763,0.858
+R-0418,S-0008,2025-Q4,5,Brgy G,P3,80,80+,Female,84,With children or relatives,1,0,Near,0,21,1,Claimed,None,,,,0,0.524,0.714
+R-0419,S-0009,2025-Q4,5,Brgy K,P6,74,70-74,Male,78,With children or relatives,0,1,Mid,0,9,0,Claimed,None,,,,0,0.188,0.113
+R-0420,S-0010,2025-Q4,5,Brgy E,P3,74,70-74,Female,82,Alone,1,1,Near,1,20,1,Not applicable,Administrative,Cannot be located at last known address,2025-10-28,2026-01-13,0,0.713,0.828
+R-0421,S-0011,2025-Q4,5,Brgy I,P2,81,80+,Female,31,With children or relatives,1,0,Near,0,19,1,Claimed,None,,,,0,0.628,0.777
+R-0422,S-0013,2025-Q4,5,Brgy J,P1,86,80+,Female,37,With children or relatives,0,0,Near,0,32,1,Claimed,None,,,,1,0.576,0.546
+R-0423,S-0014,2025-Q4,5,Brgy F,P3,82,80+,Female,79,With spouse only,0,1,Mid,0,32,1,Unclaimed,None,,,,0,0.491,0.495
+R-0424,S-0015,2025-Q4,5,Brgy J,P2,67,65-69,Female,77,With children or relatives,0,1,Near,0,12,0,Not applicable,Administrative,Transfer of residence,2025-10-10,2026-01-08,0,0.296,0.178
+R-0425,S-0016,2025-Q4,5,Brgy F,P1,73,70-74,Female,26,With spouse only,0,1,Mid,0,36,1,Claimed,None,,,,0,0.751,0.651
+R-0426,S-0017,2025-Q4,5,Brgy F,P4,73,70-74,Female,69,With children or relatives,0,0,Near,0,0,0,Claimed,None,,,,0,0.153,0.092
+R-0427,S-0018,2025-Q4,5,Brgy B,P6,76,75-79,Female,18,With children or relatives,0,1,Near,0,36,1,Claimed,None,,,,0,0.743,0.646
+R-0428,S-0019,2025-Q4,5,Brgy K,P6,69,65-69,Female,84,With children or relatives,0,0,Near,0,27,1,Claimed,None,,,,0,0.5,0.5
+R-0429,S-0020,2025-Q4,5,Brgy H,P1,83,80+,Male,96,Alone,0,1,Near,0,24,1,Claimed,None,,,,0,0.48,0.488
+R-0430,S-0021,2025-Q4,5,Brgy H,P2,78,75-79,Female,45,With children or relatives,0,0,Near,0,36,1,Claimed,None,,,,0,0.675,0.605
+R-0431,S-0022,2025-Q4,5,Brgy H,P6,77,75-79,Female,42,Alone,0,0,Near,0,21,1,Unclaimed,None,,,,1,0.636,0.582
+R-0432,S-0023,2025-Q4,5,Brgy F,P3,72,70-74,Male,64,Alone,0,0,Mid,0,6,0,Claimed,None,,,,0,0.339,0.203
+R-0433,S-0024,2025-Q4,5,Brgy I,P3,89,80+,Female,86,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.138,0.083
+R-0434,S-0025,2025-Q4,5,Brgy K,P6,83,80+,Male,38,With children or relatives,0,1,Mid,0,34,1,Claimed,None,,,,0,0.578,0.547
+R-0435,S-0026,2025-Q4,5,Brgy H,P1,80,80+,Female,47,Alone,1,0,Near,1,0,0,Claimed,None,,,,0,0.462,0.477
+R-0436,S-0027,2025-Q4,5,Brgy K,P4,75,75-79,Male,92,Alone,0,0,Near,0,23,1,Claimed,None,,,,0,0.548,0.529
+R-0437,S-0028,2025-Q4,5,Brgy E,P5,79,75-79,Male,28,Alone,0,0,Mid,0,3,0,Claimed,None,,,,0,0.335,0.201
+R-0438,S-0029,2025-Q4,5,Brgy I,P1,71,70-74,Male,29,With spouse only,1,0,Mid,0,20,1,Not applicable,Death,Death,2025-11-08,,0,0.725,0.835
+R-0439,S-0030,2025-Q4,5,Brgy A,P4,77,75-79,Male,46,With spouse only,0,0,Near,0,34,1,Claimed,None,,,,0,0.696,0.618
+R-0440,S-0031,2025-Q4,5,Brgy I,P6,75,75-79,Female,88,With children or relatives,1,1,Mid,0,31,1,Claimed,None,,,,1,0.658,0.795
+R-0441,S-0033,2025-Q4,5,Brgy I,P1,72,70-74,Female,102,Alone,0,0,Near,0,30,1,Claimed,None,,,,0,0.653,0.592
+R-0442,S-0034,2025-Q4,5,Brgy C,P4,80,80+,Male,57,Alone,1,1,Far,0,29,1,Claimed,None,,,,0,0.782,0.869
+R-0443,S-0035,2025-Q4,5,Brgy A,P1,73,70-74,Female,93,With children or relatives,0,1,Far,0,9,0,Claimed,None,,,,0,0.146,0.088
+R-0444,S-0037,2025-Q4,5,Brgy I,P1,78,75-79,Male,56,With spouse only,0,1,Near,0,6,0,Claimed,None,,,,0,0.237,0.142
+R-0445,S-0038,2025-Q4,5,Brgy B,P4,80,80+,Male,42,With spouse only,0,0,Far,0,18,1,Claimed,None,,,,0,0.354,0.412
+R-0446,S-0039,2025-Q4,5,Brgy H,P5,82,80+,Male,55,With children or relatives,1,1,Mid,0,36,1,Claimed,None,,,,0,0.755,0.853
+R-0447,S-0040,2025-Q4,5,Brgy I,P1,92,80+,Female,54,Alone,0,0,Mid,0,29,1,Unclaimed,None,,,,0,0.573,0.544
+R-0448,S-0041,2025-Q4,5,Brgy E,P6,81,80+,Male,101,With children or relatives,1,1,Mid,0,36,1,Claimed,None,,,,0,0.655,0.793
+R-0449,S-0042,2025-Q4,5,Brgy J,P4,77,75-79,Female,24,With children or relatives,0,0,Mid,0,36,1,Claimed,None,,,,0,0.696,0.618
+R-0450,S-0043,2025-Q4,5,Brgy G,P4,64,60-64,Female,64,With spouse only,0,1,Near,0,33,1,Claimed,None,,,,0,0.72,0.632
+R-0451,S-0045,2025-Q4,5,Brgy A,P5,78,75-79,Male,35,With spouse only,0,0,Far,0,27,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2025-11-25,,0,0.531,0.519
+R-0452,S-0046,2025-Q4,5,Brgy I,P3,78,75-79,Male,47,With children or relatives,1,1,Mid,0,20,1,Claimed,None,,,,0,0.575,0.745
+R-0453,S-0047,2025-Q4,5,Brgy H,P2,83,80+,Male,27,With children or relatives,0,1,Near,0,30,1,Claimed,None,,,,0,0.586,0.552
+R-0454,S-0048,2025-Q4,5,Brgy C,P3,68,65-69,Male,61,With spouse only,0,1,Near,0,6,0,Claimed,None,,,,0,0.288,0.173
+R-0455,S-0049,2025-Q4,5,Brgy K,P3,78,75-79,Female,101,With children or relatives,0,1,Far,0,36,1,Claimed,None,,,,0,0.434,0.46
+R-0456,S-0050,2025-Q4,5,Brgy K,P6,75,75-79,Female,89,With children or relatives,0,0,Near,1,36,1,Unclaimed,None,,,,1,0.575,0.545
+R-0457,S-0051,2025-Q4,5,Brgy E,P5,76,75-79,Female,73,With spouse only,0,0,Mid,0,30,1,Claimed,None,,,,0,0.532,0.519
+R-0458,S-0052,2025-Q4,5,Brgy B,P3,67,65-69,Male,35,With spouse only,0,0,Far,0,35,1,Claimed,None,,,,0,0.731,0.639
+R-0459,S-0053,2025-Q4,5,Brgy F,P5,75,75-79,Female,55,With spouse only,0,0,Mid,0,23,1,Claimed,None,,,,0,0.477,0.486
+R-0460,S-0054,2025-Q4,5,Brgy I,P1,79,75-79,Male,26,Alone,0,0,Mid,0,6,0,Claimed,None,,,,1,0.385,0.231
+R-0461,S-0055,2025-Q4,5,Brgy F,P5,84,80+,Male,76,With children or relatives,0,1,Near,0,24,1,Claimed,None,,,,0,0.349,0.409
+R-0462,S-0057,2025-Q4,5,Brgy B,P4,87,80+,Male,9,With spouse only,0,1,Mid,0,6,0,Claimed,None,,,,0,0.249,0.149
+R-0463,S-0058,2025-Q4,5,Brgy H,P4,79,75-79,Male,9,With spouse only,1,1,Mid,1,18,1,Claimed,None,,,,0,0.676,0.806
+R-0464,S-0059,2025-Q4,5,Brgy A,P1,85,80+,Female,9,Alone,1,0,Near,0,13,0,Claimed,None,,,,0,0.729,0.637
+R-0465,S-0060,2025-Q4,5,Brgy G,P5,76,75-79,Female,10,With children or relatives,1,0,Near,0,11,0,Claimed,None,,,,0,0.599,0.559
+R-0466,S-0061,2025-Q4,5,Brgy A,P5,76,75-79,Male,11,With children or relatives,0,0,Near,0,18,1,Claimed,None,,,,0,0.502,0.501
+R-0467,S-0062,2025-Q4,5,Brgy I,P6,77,75-79,Female,11,With children or relatives,0,1,Far,0,3,0,Claimed,None,,,,0,0.202,0.121
+R-0468,S-0063,2025-Q4,5,Brgy J,P1,73,70-74,Male,11,Alone,0,1,Mid,0,10,0,Claimed,None,,,,0,0.529,0.317
+R-0469,S-0064,2025-Q4,5,Brgy H,P4,72,70-74,Male,11,With children or relatives,0,0,Near,0,15,0,Claimed,None,,,,0,0.485,0.291
+R-0470,S-0065,2025-Q4,5,Brgy F,P4,76,75-79,Female,9,With children or relatives,1,0,Mid,0,10,0,Claimed,None,,,,0,0.545,0.527
+R-0471,S-0066,2025-Q4,5,Brgy I,P3,67,65-69,Male,9,With spouse only,1,1,Far,1,12,0,Claimed by representative,None,,,,0,0.637,0.582
+R-0472,S-0067,2025-Q4,5,Brgy A,P1,80,80+,Male,10,With spouse only,0,0,Near,0,14,0,Claimed,None,,,,0,0.459,0.275
+R-0473,S-0068,2025-Q4,5,Brgy G,P2,92,80+,Male,11,With children or relatives,1,1,Mid,0,9,0,Claimed by representative,None,,,,0,0.387,0.432
+R-0474,S-0069,2025-Q4,5,Brgy I,P6,81,80+,Female,9,With children or relatives,0,1,Far,0,14,0,Claimed,None,,,,0,0.318,0.191
+R-0475,S-0070,2025-Q4,5,Brgy J,P2,80,80+,Male,10,Alone,0,0,Far,1,9,0,Claimed,None,,,,0,0.418,0.251
+R-0476,S-0071,2025-Q4,5,Brgy G,P2,65,65-69,Female,9,With children or relatives,0,0,Near,0,13,0,Claimed,None,,,,0,0.515,0.309
+R-0477,S-0072,2025-Q4,5,Brgy H,P5,87,80+,Male,9,With children or relatives,0,1,Near,1,9,0,Claimed,None,,,,0,0.273,0.164
+R-0478,S-0073,2025-Q4,5,Brgy J,P1,83,80+,Male,9,With spouse only,1,1,Near,0,9,0,Claimed,None,,,,0,0.556,0.534
+R-0479,S-0074,2025-Q4,5,Brgy K,P4,83,80+,Female,11,Alone,1,1,Mid,0,6,0,Not applicable,Death,Death,2025-10-08,2026-03-05,0,0.592,0.555
+R-0480,S-0075,2025-Q4,5,Brgy I,P2,75,75-79,Female,10,With spouse only,1,1,Near,0,3,0,Claimed,None,,,,0,0.521,0.513
+R-0481,S-0076,2025-Q4,5,Brgy I,P4,69,65-69,Female,11,With children or relatives,1,1,Far,0,0,0,Claimed by representative,None,,,,0,0.384,0.43
+R-0482,S-0077,2025-Q4,5,Brgy C,P3,79,75-79,Female,11,With children or relatives,0,0,Mid,0,15,0,Claimed,None,,,,0,0.389,0.233
+R-0483,S-0078,2025-Q4,5,Brgy C,P5,68,65-69,Female,11,With children or relatives,0,0,Near,0,3,0,Claimed,None,,,,0,0.33,0.198
+R-0484,S-0079,2025-Q4,5,Brgy B,P3,71,70-74,Male,9,With children or relatives,1,1,Far,0,18,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2025-10-06,2026-03-14,0,0.658,0.795
+R-0485,S-0080,2025-Q4,5,Brgy K,P4,69,65-69,Male,10,With children or relatives,0,0,Near,0,11,0,Claimed,None,,,,0,0.448,0.269
+R-0486,S-0081,2025-Q4,5,Brgy C,P6,78,75-79,Male,10,With spouse only,0,0,Near,0,6,0,Claimed,None,,,,0,0.35,0.21
+R-0487,S-0082,2025-Q4,5,Brgy H,P3,84,80+,Male,11,Alone,0,1,Mid,0,9,0,Claimed,None,,,,0,0.424,0.254
+R-0488,S-0083,2025-Q4,5,Brgy C,P1,84,80+,Female,11,Alone,1,0,Near,0,18,1,Claimed,None,,,,1,0.79,0.874
+R-0489,S-0084,2025-Q4,5,Brgy F,P4,69,65-69,Male,9,With spouse only,0,0,Near,0,16,0,Claimed,None,,,,0,0.582,0.349
+R-0490,S-0085,2025-Q4,5,Brgy D,P6,81,80+,Male,9,With spouse only,1,1,Mid,0,12,0,Claimed by representative,None,,,,1,0.578,0.547
+R-0491,S-0086,2025-Q4,5,Brgy H,P3,85,80+,Female,10,With spouse only,0,0,Near,0,10,0,Unclaimed,None,,,,0,0.357,0.214
+R-0492,S-0087,2025-Q4,5,Brgy D,P3,70,70-74,Female,11,With spouse only,0,0,Far,0,6,0,Claimed,None,,,,0,0.329,0.197
+R-0493,S-0088,2025-Q4,5,Brgy A,P6,80,80+,Female,10,With children or relatives,0,0,Far,0,14,0,Claimed,None,,,,0,0.33,0.198
+R-0494,S-0090,2025-Q4,5,Brgy F,P6,76,75-79,Male,9,Alone,0,0,Near,0,14,0,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2025-10-07,,0,0.624,0.374
+R-0495,S-0092,2025-Q4,5,Brgy J,P1,79,75-79,Male,9,With children or relatives,0,0,Near,0,12,0,Claimed,None,,,,0,0.388,0.233
+R-0496,S-0093,2025-Q4,5,Brgy C,P2,84,80+,Male,10,Alone,0,0,Mid,1,12,0,Claimed,None,,,,1,0.476,0.286
+R-0497,S-0094,2025-Q4,5,Brgy K,P4,79,75-79,Female,11,With spouse only,0,1,Near,0,17,0,Claimed,None,,,,1,0.504,0.302
+R-0498,S-0095,2025-Q4,5,Brgy G,P1,88,80+,Female,6,With children or relatives,1,1,Mid,0,15,0,Claimed,None,,,,0,0.529,0.517
+R-0499,S-0096,2025-Q4,5,Brgy H,P5,84,80+,Male,8,Alone,0,1,Near,0,12,0,Claimed,None,,,,0,0.523,0.314
+R-0500,S-0097,2025-Q4,5,Brgy B,P5,77,75-79,Female,7,With spouse only,0,0,Mid,0,10,0,Claimed,None,,,,0,0.386,0.232
+R-0501,S-0098,2025-Q4,5,Brgy J,P1,86,80+,Male,7,Alone,0,1,Mid,0,13,0,Claimed,None,,,,0,0.484,0.29
+R-0502,S-0099,2025-Q4,5,Brgy K,P4,84,80+,Male,7,With spouse only,1,0,Near,0,13,0,Claimed,None,,,,1,0.625,0.575
+R-0503,S-0100,2025-Q4,5,Brgy E,P5,88,80+,Male,7,With children or relatives,0,1,Mid,0,3,0,Claimed,None,,,,0,0.181,0.109
+R-0504,S-0101,2025-Q4,5,Brgy K,P3,78,75-79,Female,8,With children or relatives,0,0,Near,1,0,0,Claimed,None,,,,0,0.227,0.136
+R-0505,S-0103,2025-Q4,5,Brgy J,P4,80,80+,Female,7,With children or relatives,1,1,Near,1,13,0,Claimed,None,,,,0,0.591,0.555
+R-0506,S-0104,2025-Q4,5,Brgy F,P5,71,70-74,Female,7,With children or relatives,0,0,Far,0,7,0,Claimed,None,,,,0,0.302,0.181
+R-0507,S-0105,2025-Q4,5,Brgy K,P6,81,80+,Female,6,With spouse only,1,0,Mid,0,6,0,Claimed,None,,,,0,0.499,0.499
+R-0508,S-0106,2025-Q4,5,Brgy F,P4,82,80+,Female,6,With spouse only,0,1,Mid,0,14,0,Claimed,None,,,,0,0.404,0.242
+R-0509,S-0107,2025-Q4,5,Brgy E,P1,72,70-74,Male,8,Alone,0,1,Far,1,10,0,Claimed,None,,,,0,0.494,0.296
+R-0510,S-0108,2025-Q4,5,Brgy D,P1,81,80+,Male,6,With children or relatives,1,1,Near,0,9,0,Claimed,None,,,,0,0.53,0.518
+R-0511,S-0109,2025-Q4,5,Brgy C,P6,79,75-79,Female,7,With children or relatives,1,1,Near,0,13,0,Claimed by representative,None,,,,0,0.607,0.564
+R-0512,S-0110,2025-Q4,5,Brgy F,P2,80,80+,Male,7,With spouse only,0,0,Near,0,11,0,Claimed,None,,,,0,0.419,0.251
+R-0513,S-0111,2025-Q4,5,Brgy F,P4,92,80+,Female,6,With children or relatives,1,0,Mid,0,0,0,Claimed,None,,,,0,0.279,0.367
+R-0514,S-0112,2025-Q4,5,Brgy J,P1,86,80+,Male,7,With spouse only,1,1,Mid,0,11,0,Claimed,None,,,,0,0.528,0.517
+R-0515,S-0113,2025-Q4,5,Brgy H,P4,73,70-74,Female,7,Alone,0,0,Near,1,12,0,Claimed,None,,,,0,0.613,0.368
+R-0516,S-0114,2025-Q4,5,Brgy C,P5,79,75-79,Male,8,With children or relatives,0,0,Mid,0,6,0,Claimed,None,,,,0,0.268,0.161
+R-0517,S-0115,2025-Q4,5,Brgy H,P2,71,70-74,Female,6,Alone,0,0,Near,0,15,0,Claimed,None,,,,0,0.682,0.409
+R-0518,S-0118,2025-Q4,5,Brgy G,P5,86,80+,Male,6,With children or relatives,1,0,Near,0,7,0,Claimed,None,,,,0,0.466,0.48
+R-0519,S-0119,2025-Q4,5,Brgy C,P2,80,80+,Male,8,With children or relatives,0,0,Near,0,8,0,Claimed,None,,,,0,0.324,0.194
+R-0520,S-0120,2025-Q4,5,Brgy D,P5,65,65-69,Male,8,With children or relatives,0,0,Mid,0,8,0,Claimed,None,,,,1,0.396,0.238
+R-0521,S-0122,2025-Q4,5,Brgy K,P1,76,75-79,Male,8,With children or relatives,1,1,Mid,0,8,0,Claimed by representative,None,,,,0,0.506,0.504
+R-0522,S-0123,2025-Q4,5,Brgy D,P3,73,70-74,Female,8,Alone,0,0,Mid,0,9,0,Claimed,None,,,,0,0.53,0.318
+R-0523,S-0124,2025-Q4,5,Brgy D,P5,81,80+,Female,7,Alone,1,1,Mid,0,10,0,Claimed,None,,,,0,0.677,0.606
+R-0524,S-0125,2025-Q4,5,Brgy E,P1,85,80+,Female,6,With children or relatives,0,1,Mid,0,0,0,Claimed,None,,,,0,0.168,0.101
+R-0525,S-0126,2025-Q4,5,Brgy H,P4,80,80+,Male,6,Alone,1,0,Near,0,3,0,Claimed,None,,,,0,0.63,0.578
+R-0526,S-0127,2025-Q4,5,Brgy I,P4,75,75-79,Female,6,With spouse only,0,0,Mid,0,6,0,Not applicable,Death,Death,2025-12-03,,0,0.343,0.206
+R-0527,S-0128,2025-Q4,5,Brgy J,P6,67,65-69,Female,6,With children or relatives,0,0,Mid,0,6,0,Claimed,None,,,,0,0.356,0.214
+R-0528,S-0129,2025-Q4,5,Brgy A,P1,69,65-69,Male,7,With spouse only,0,0,Mid,0,6,0,Claimed,None,,,,0,0.385,0.231
+R-0529,S-0130,2025-Q4,5,Brgy J,P2,68,65-69,Male,4,Alone,0,1,Far,0,8,0,Claimed,None,,,,0,0.514,0.308
+R-0530,S-0131,2025-Q4,5,Brgy C,P3,82,80+,Female,4,With spouse only,1,1,Mid,0,8,0,Claimed by representative,None,,,,0,0.52,0.512
+R-0531,S-0132,2025-Q4,5,Brgy K,P5,83,80+,Female,3,With spouse only,0,1,Mid,0,10,0,Claimed,None,,,,0,0.343,0.206
+R-0532,S-0133,2025-Q4,5,Brgy A,P5,72,70-74,Male,3,Alone,1,0,Near,0,4,0,Claimed,None,,,,0,0.709,0.625
+R-0533,S-0134,2025-Q4,5,Brgy J,P5,75,75-79,Male,3,With children or relatives,0,0,Near,0,7,0,Claimed,None,,,,0,0.358,0.215
+R-0534,S-0135,2025-Q4,5,Brgy G,P5,73,70-74,Male,5,With children or relatives,1,1,Mid,0,3,0,Claimed by representative,None,,,,0,0.458,0.475
+R-0535,S-0136,2025-Q4,5,Brgy D,P1,71,70-74,Female,5,With children or relatives,1,0,Far,0,12,0,Claimed,None,,,,0,0.586,0.552
+R-0536,S-0137,2025-Q4,5,Brgy G,P5,73,70-74,Male,4,With children or relatives,0,0,Near,0,12,0,Claimed,None,,,,1,0.448,0.269
+R-0537,S-0138,2025-Q4,5,Brgy G,P3,74,70-74,Female,4,With spouse only,1,1,Far,0,11,0,Unclaimed,None,,,,0,0.59,0.554
+R-0538,S-0139,2025-Q4,5,Brgy I,P5,73,70-74,Male,3,With children or relatives,0,0,Mid,0,10,0,Claimed,None,,,,0,0.379,0.227
+R-0539,S-0140,2025-Q4,5,Brgy D,P5,72,70-74,Male,5,With spouse only,0,0,Mid,0,12,0,Claimed,None,,,,0,0.462,0.277
+R-0540,S-0141,2025-Q4,5,Brgy C,P3,72,70-74,Female,3,With children or relatives,0,0,Mid,0,12,0,Claimed,None,,,,0,0.418,0.251
+R-0541,S-0142,2025-Q4,5,Brgy I,P5,89,80+,Female,5,With children or relatives,0,0,Near,0,7,0,Claimed,None,,,,1,0.258,0.155
+R-0542,S-0143,2025-Q4,5,Brgy C,P2,69,65-69,Female,0,With children or relatives,0,1,Mid,0,4,0,Claimed,None,,,,0,0.319,0.191
+R-0543,S-0144,2025-Q4,5,Brgy E,P2,90,80+,Female,0,Alone,0,1,Near,0,3,0,Claimed by representative,None,,,,0,0.355,0.213
+R-0544,S-0145,2025-Q4,5,Brgy C,P5,79,75-79,Female,1,With children or relatives,0,1,Near,0,1,0,Claimed,None,,,,0,0.247,0.148
+R-0545,S-0146,2025-Q4,5,Brgy G,P3,82,80+,Female,2,With children or relatives,1,0,Near,0,3,0,Claimed,None,,,,0,0.445,0.467
+R-0546,S-0147,2025-Q4,5,Brgy J,P1,69,65-69,Female,2,With children or relatives,0,1,Mid,0,1,0,Claimed,None,,,,0,0.274,0.164
+R-0547,S-0148,2025-Q4,5,Brgy C,P2,79,75-79,Female,0,With children or relatives,0,1,Near,0,0,0,Claimed,None,,,,0,0.237,0.142
+R-0548,S-0149,2025-Q4,5,Brgy C,P5,67,65-69,Male,2,Alone,0,0,Mid,0,8,0,Not applicable,Administrative,Cannot be located at last known address,2025-10-03,,0,0.578,0.347
+R-0549,S-0150,2025-Q4,5,Brgy G,P6,61,60-64,Female,0,With children or relatives,0,0,Near,0,8,0,Claimed,None,,,,0,0.491,0.295
+R-0550,S-0151,2025-Q4,5,Brgy D,P2,79,75-79,Male,0,Alone,0,0,Near,0,1,0,Claimed,None,,,,0,0.417,0.25
+R-0551,S-0152,2025-Q4,5,Brgy E,P3,92,80+,Male,0,With children or relatives,0,0,Mid,0,4,0,Claimed,None,,,,0,0.188,0.113
+R-0552,S-0153,2025-Q4,5,Brgy C,P4,84,80+,Male,0,With children or relatives,1,0,Near,0,7,0,Claimed,None,,,,1,0.499,0.499
+R-0553,S-0154,2025-Q4,5,Brgy D,P1,77,75-79,Female,1,With spouse only,0,0,Far,0,3,0,Claimed,None,,,,0,0.265,0.159
+R-0554,S-0155,2025-Q4,5,Brgy H,P2,62,60-64,Male,1,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.496,0.298
+R-0555,S-0156,2025-Q4,5,Brgy G,P5,78,75-79,Male,2,With children or relatives,0,1,Far,0,7,0,Claimed,None,,,,0,0.26,0.156
+R-0556,S-0157,2025-Q4,5,Brgy C,P1,78,75-79,Female,1,Alone,0,0,Near,0,7,0,Claimed,None,,,,0,0.519,0.311
+R-0557,S-0158,2025-Q4,5,Brgy A,P1,73,70-74,Male,0,With spouse only,0,0,Mid,0,8,0,Claimed,None,,,,0,0.404,0.242
+R-0558,S-0159,2025-Q4,5,Brgy B,P1,77,75-79,Female,2,With spouse only,0,0,Near,0,9,0,Claimed,None,,,,0,0.424,0.254
+R-0559,S-0001,2026-Q1,6,Brgy F,P6,75,75-79,Female,103,With children or relatives,1,1,Near,0,21,1,Claimed,None,,,,0,0.502,0.701
+R-0560,S-0002,2026-Q1,6,Brgy F,P3,86,80+,Female,29,With children or relatives,0,1,Near,0,6,0,Claimed,None,,,,0,0.209,0.125
+R-0561,S-0003,2026-Q1,6,Brgy G,P1,92,80+,Female,88,With spouse only,0,0,Mid,0,32,1,Claimed,None,,,,0,0.396,0.438
+R-0562,S-0004,2026-Q1,6,Brgy B,P2,87,80+,Male,83,Alone,0,1,Mid,1,24,1,Claimed,None,,,,0,0.434,0.46
+R-0563,S-0005,2026-Q1,6,Brgy C,P1,79,75-79,Female,26,With spouse only,0,1,Mid,0,30,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-03-16,,0,0.628,0.577
+R-0564,S-0007,2026-Q1,6,Brgy I,P3,91,80+,Male,23,With children or relatives,1,0,Near,0,35,1,Claimed,None,,,,1,0.791,0.875
+R-0565,S-0008,2026-Q1,6,Brgy G,P3,80,80+,Female,87,With children or relatives,1,0,Near,0,24,1,Claimed,None,,,,0,0.564,0.738
+R-0566,S-0009,2026-Q1,6,Brgy K,P6,74,70-74,Male,81,With children or relatives,0,1,Mid,0,12,0,Claimed,None,,,,0,0.213,0.128
+R-0567,S-0011,2026-Q1,6,Brgy I,P2,81,80+,Female,34,With children or relatives,1,0,Near,0,22,1,Claimed,None,,,,0,0.665,0.799
+R-0568,S-0013,2026-Q1,6,Brgy J,P1,87,80+,Female,40,With children or relatives,0,0,Near,0,35,1,Claimed,None,,,,1,0.607,0.564
+R-0569,S-0014,2026-Q1,6,Brgy F,P3,83,80+,Female,82,With spouse only,0,1,Mid,1,35,1,Unclaimed,None,,,,0,0.515,0.509
+R-0570,S-0016,2026-Q1,6,Brgy F,P1,73,70-74,Female,29,With spouse only,0,1,Mid,0,36,1,Claimed,None,,,,0,0.745,0.647
+R-0571,S-0017,2026-Q1,6,Brgy F,P4,73,70-74,Female,72,With children or relatives,0,0,Near,0,3,0,Claimed,None,,,,0,0.175,0.105
+R-0572,S-0018,2026-Q1,6,Brgy B,P6,76,75-79,Female,21,With children or relatives,0,1,Near,0,36,1,Claimed,None,,,,0,0.737,0.642
+R-0573,S-0019,2026-Q1,6,Brgy K,P6,69,65-69,Female,87,With children or relatives,0,0,Near,0,30,1,Claimed,None,,,,0,0.541,0.525
+R-0574,S-0020,2026-Q1,6,Brgy H,P1,83,80+,Male,99,Alone,0,1,Near,0,27,1,Claimed,None,,,,1,0.52,0.512
+R-0575,S-0021,2026-Q1,6,Brgy H,P2,79,75-79,Female,48,With children or relatives,0,0,Near,0,36,1,Claimed,None,,,,0,0.661,0.597
+R-0576,S-0022,2026-Q1,6,Brgy H,P6,77,75-79,Female,45,Alone,0,0,Near,1,24,1,Claimed,None,,,,1,0.665,0.599
+R-0577,S-0023,2026-Q1,6,Brgy F,P3,73,70-74,Male,67,Alone,0,0,Mid,0,0,0,Claimed,None,,,,0,0.245,0.147
+R-0578,S-0024,2026-Q1,6,Brgy I,P3,89,80+,Female,89,With children or relatives,0,0,Near,0,12,0,Claimed,None,,,,0,0.158,0.095
+R-0579,S-0025,2026-Q1,6,Brgy K,P6,84,80+,Male,41,With children or relatives,0,1,Mid,0,36,1,Claimed,None,,,,1,0.594,0.556
+R-0580,S-0026,2026-Q1,6,Brgy H,P1,80,80+,Female,50,Alone,1,0,Near,1,3,0,Claimed,None,,,,0,0.502,0.501
+R-0581,S-0027,2026-Q1,6,Brgy K,P4,75,75-79,Male,95,Alone,0,0,Near,0,26,1,Claimed,None,,,,0,0.588,0.553
+R-0582,S-0028,2026-Q1,6,Brgy E,P5,79,75-79,Male,31,Alone,0,0,Mid,0,6,0,Claimed,None,,,,0,0.371,0.223
+R-0583,S-0030,2026-Q1,6,Brgy A,P4,77,75-79,Male,49,With spouse only,0,0,Near,0,36,1,Claimed,None,,,,0,0.716,0.63
+R-0584,S-0031,2026-Q1,6,Brgy I,P6,75,75-79,Female,91,With children or relatives,1,1,Mid,0,34,1,Claimed by representative,None,,,,1,0.694,0.816
+R-0585,S-0033,2026-Q1,6,Brgy I,P1,72,70-74,Female,105,Alone,0,0,Near,0,33,1,Claimed,None,,,,0,0.689,0.613
+R-0586,S-0034,2026-Q1,6,Brgy C,P4,81,80+,Male,60,Alone,1,1,Far,0,32,1,Not applicable,Death,Death,2026-02-07,2026-04-15,0,0.803,0.882
+R-0587,S-0035,2026-Q1,6,Brgy A,P1,73,70-74,Female,96,With children or relatives,0,1,Far,0,12,0,Claimed,None,,,,0,0.167,0.1
+R-0588,S-0037,2026-Q1,6,Brgy I,P1,79,75-79,Male,59,With spouse only,0,1,Near,0,9,0,Claimed,None,,,,0,0.261,0.157
+R-0589,S-0038,2026-Q1,6,Brgy B,P4,80,80+,Male,45,With spouse only,0,0,Far,0,21,1,Claimed,None,,,,1,0.392,0.435
+R-0590,S-0039,2026-Q1,6,Brgy H,P5,83,80+,Male,58,With children or relatives,1,1,Mid,0,36,1,Claimed,None,,,,0,0.742,0.845
+R-0591,S-0040,2026-Q1,6,Brgy I,P1,92,80+,Female,57,Alone,0,0,Mid,1,32,1,Unclaimed,None,,,,0,0.603,0.562
+R-0592,S-0041,2026-Q1,6,Brgy E,P6,81,80+,Male,104,With children or relatives,1,1,Mid,0,36,1,Claimed by representative,None,,,,0,0.648,0.789
+R-0593,S-0042,2026-Q1,6,Brgy J,P4,77,75-79,Female,27,With children or relatives,0,0,Mid,0,36,1,Claimed,None,,,,0,0.689,0.613
+R-0594,S-0043,2026-Q1,6,Brgy G,P4,64,60-64,Female,67,With spouse only,0,1,Near,0,36,1,Claimed,None,,,,0,0.751,0.651
+R-0595,S-0046,2026-Q1,6,Brgy I,P3,78,75-79,Male,50,With children or relatives,1,1,Mid,0,23,1,Claimed by representative,None,,,,0,0.614,0.768
+R-0596,S-0047,2026-Q1,6,Brgy H,P2,83,80+,Male,30,With children or relatives,0,1,Near,0,33,1,Claimed,None,,,,0,0.624,0.574
+R-0597,S-0048,2026-Q1,6,Brgy C,P3,68,65-69,Male,64,With spouse only,0,1,Near,0,9,0,Claimed,None,,,,0,0.322,0.193
+R-0598,S-0049,2026-Q1,6,Brgy K,P3,78,75-79,Female,104,With children or relatives,0,1,Far,0,36,1,Claimed,None,,,,0,0.425,0.455
+R-0599,S-0050,2026-Q1,6,Brgy K,P6,75,75-79,Female,92,With children or relatives,0,0,Near,2,36,1,Unclaimed,None,,,,1,0.559,0.535
+R-0600,S-0051,2026-Q1,6,Brgy E,P5,76,75-79,Female,76,With spouse only,0,0,Mid,0,33,1,Claimed,None,,,,0,0.572,0.543
+R-0601,S-0052,2026-Q1,6,Brgy B,P3,67,65-69,Male,38,With spouse only,0,0,Far,0,36,1,Claimed,None,,,,1,0.737,0.642
+R-0602,S-0053,2026-Q1,6,Brgy F,P5,75,75-79,Female,58,With spouse only,0,0,Mid,0,26,1,Claimed,None,,,,0,0.517,0.51
+R-0603,S-0054,2026-Q1,6,Brgy I,P1,79,75-79,Male,29,Alone,0,0,Mid,0,9,0,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-01-02,,0,0.423,0.254
+R-0604,S-0055,2026-Q1,6,Brgy F,P5,84,80+,Male,79,With children or relatives,0,1,Near,0,27,1,Claimed,None,,,,0,0.387,0.432
+R-0605,S-0057,2026-Q1,6,Brgy B,P4,87,80+,Male,12,With spouse only,0,1,Mid,0,9,0,Claimed,None,,,,0,0.28,0.168
+R-0606,S-0058,2026-Q1,6,Brgy H,P4,79,75-79,Male,12,With spouse only,1,1,Mid,1,21,1,Claimed by representative,None,,,,0,0.711,0.827
+R-0607,S-0059,2026-Q1,6,Brgy A,P1,85,80+,Female,12,Alone,1,0,Near,0,16,0,Claimed,None,,,,0,0.759,0.655
+R-0608,S-0060,2026-Q1,6,Brgy G,P5,76,75-79,Female,13,With children or relatives,1,0,Near,0,14,0,Not applicable,Death,Death,2026-03-10,,0,0.637,0.582
+R-0609,S-0061,2026-Q1,6,Brgy A,P5,76,75-79,Male,14,With children or relatives,0,0,Near,0,21,1,Claimed,None,,,,0,0.542,0.525
+R-0610,S-0062,2026-Q1,6,Brgy I,P6,78,75-79,Female,14,With children or relatives,0,1,Far,0,6,0,Claimed,None,,,,0,0.224,0.134
+R-0611,S-0063,2026-Q1,6,Brgy J,P1,73,70-74,Male,14,Alone,0,1,Mid,0,13,0,Claimed,None,,,,0,0.569,0.341
+R-0612,S-0064,2026-Q1,6,Brgy H,P4,72,70-74,Male,14,With children or relatives,0,0,Near,0,18,1,Claimed,None,,,,0,0.526,0.516
+R-0613,S-0065,2026-Q1,6,Brgy F,P4,77,75-79,Female,12,With children or relatives,1,0,Mid,0,13,0,Claimed,None,,,,0,0.576,0.546
+R-0614,S-0066,2026-Q1,6,Brgy I,P3,67,65-69,Male,12,With spouse only,1,1,Far,1,15,0,Unclaimed,None,,,,0,0.674,0.604
+R-0615,S-0067,2026-Q1,6,Brgy A,P1,80,80+,Male,13,With spouse only,0,0,Near,0,17,0,Claimed,None,,,,0,0.499,0.299
+R-0616,S-0068,2026-Q1,6,Brgy G,P2,92,80+,Male,14,With children or relatives,1,1,Mid,0,12,0,Claimed,None,,,,0,0.426,0.456
+R-0617,S-0069,2026-Q1,6,Brgy I,P6,81,80+,Female,12,With children or relatives,0,1,Far,0,17,0,Claimed,None,,,,0,0.354,0.212
+R-0618,S-0070,2026-Q1,6,Brgy J,P2,80,80+,Male,13,Alone,0,0,Far,1,0,0,Claimed,None,,,,0,0.279,0.167
+R-0619,S-0071,2026-Q1,6,Brgy G,P2,65,65-69,Female,12,With children or relatives,0,0,Near,0,16,0,Claimed,None,,,,0,0.555,0.333
+R-0620,S-0072,2026-Q1,6,Brgy H,P5,88,80+,Male,12,With children or relatives,0,1,Near,1,12,0,Claimed,None,,,,0,0.3,0.18
+R-0621,S-0073,2026-Q1,6,Brgy J,P1,83,80+,Male,12,With spouse only,1,1,Near,0,12,0,Claimed,None,,,,0,0.596,0.558
+R-0622,S-0075,2026-Q1,6,Brgy I,P2,76,75-79,Female,13,With spouse only,1,1,Near,0,6,0,Claimed,None,,,,0,0.553,0.532
+R-0623,S-0076,2026-Q1,6,Brgy I,P4,69,65-69,Female,14,With children or relatives,1,1,Far,0,3,0,Claimed,None,,,,0,0.423,0.454
+R-0624,S-0077,2026-Q1,6,Brgy C,P3,79,75-79,Female,14,With children or relatives,0,0,Mid,0,0,0,Claimed,None,,,,0,0.188,0.113
+R-0625,S-0078,2026-Q1,6,Brgy C,P5,68,65-69,Female,14,With children or relatives,0,0,Near,0,6,0,Claimed,None,,,,0,0.366,0.22
+R-0626,S-0080,2026-Q1,6,Brgy K,P4,69,65-69,Male,13,With children or relatives,0,0,Near,0,14,0,Claimed,None,,,,0,0.488,0.293
+R-0627,S-0081,2026-Q1,6,Brgy C,P6,78,75-79,Male,13,With spouse only,0,0,Near,0,9,0,Claimed,None,,,,0,0.387,0.232
+R-0628,S-0082,2026-Q1,6,Brgy H,P3,85,80+,Male,14,Alone,0,1,Mid,0,12,0,Claimed,None,,,,0,0.456,0.274
+R-0629,S-0083,2026-Q1,6,Brgy C,P1,84,80+,Female,14,Alone,1,0,Near,0,21,1,Not applicable,Administrative,Transfer of residence,2026-02-13,2026-04-09,0,0.815,0.889
+R-0630,S-0084,2026-Q1,6,Brgy F,P4,69,65-69,Male,12,With spouse only,0,0,Near,0,19,1,Claimed,None,,,,0,0.62,0.572
+R-0631,S-0085,2026-Q1,6,Brgy D,P6,81,80+,Male,12,With spouse only,1,1,Mid,0,15,0,Claimed,None,,,,1,0.617,0.57
+R-0632,S-0086,2026-Q1,6,Brgy H,P3,85,80+,Female,13,With spouse only,0,0,Near,1,13,0,Claimed,None,,,,0,0.387,0.232
+R-0633,S-0087,2026-Q1,6,Brgy D,P3,70,70-74,Female,14,With spouse only,0,0,Far,0,9,0,Claimed,None,,,,0,0.366,0.22
+R-0634,S-0088,2026-Q1,6,Brgy A,P6,80,80+,Female,13,With children or relatives,0,0,Far,0,17,0,Claimed,None,,,,0,0.367,0.22
+R-0635,S-0092,2026-Q1,6,Brgy J,P1,79,75-79,Male,12,With children or relatives,0,0,Near,0,0,0,Claimed,None,,,,0,0.219,0.131
+R-0636,S-0093,2026-Q1,6,Brgy C,P2,85,80+,Male,13,Alone,0,0,Mid,1,15,0,Claimed,None,,,,1,0.508,0.305
+R-0637,S-0094,2026-Q1,6,Brgy K,P4,79,75-79,Female,14,With spouse only,0,1,Near,0,20,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-03-30,,0,0.544,0.526
+R-0638,S-0095,2026-Q1,6,Brgy G,P1,88,80+,Female,9,With children or relatives,1,1,Mid,0,18,1,Claimed,None,,,,0,0.569,0.741
+R-0639,S-0096,2026-Q1,6,Brgy H,P5,84,80+,Male,11,Alone,0,1,Near,0,15,0,Claimed,None,,,,0,0.563,0.338
+R-0640,S-0097,2026-Q1,6,Brgy B,P5,77,75-79,Female,10,With spouse only,0,0,Mid,0,13,0,Unclaimed,None,,,,0,0.425,0.255
+R-0641,S-0098,2026-Q1,6,Brgy J,P1,86,80+,Male,10,Alone,0,1,Mid,0,16,0,Claimed by representative,None,,,,0,0.524,0.314
+R-0642,S-0099,2026-Q1,6,Brgy K,P4,84,80+,Male,10,With spouse only,1,0,Near,0,16,0,Claimed,None,,,,1,0.662,0.597
+R-0643,S-0100,2026-Q1,6,Brgy E,P5,89,80+,Male,10,With children or relatives,0,1,Mid,0,6,0,Claimed,None,,,,0,0.2,0.12
+R-0644,S-0101,2026-Q1,6,Brgy K,P3,78,75-79,Female,11,With children or relatives,0,0,Near,1,3,0,Claimed,None,,,,0,0.257,0.154
+R-0645,S-0103,2026-Q1,6,Brgy J,P4,80,80+,Female,10,With children or relatives,1,1,Near,1,16,0,Claimed,None,,,,0,0.629,0.577
+R-0646,S-0104,2026-Q1,6,Brgy F,P5,72,70-74,Female,10,With children or relatives,0,0,Far,0,10,0,Claimed,None,,,,1,0.33,0.198
+R-0647,S-0105,2026-Q1,6,Brgy K,P6,81,80+,Female,9,With spouse only,1,0,Mid,0,9,0,Claimed,None,,,,0,0.539,0.523
+R-0648,S-0106,2026-Q1,6,Brgy F,P4,82,80+,Female,9,With spouse only,0,1,Mid,0,17,0,Claimed,None,,,,0,0.443,0.266
+R-0649,S-0107,2026-Q1,6,Brgy E,P1,72,70-74,Male,11,Alone,0,1,Far,1,13,0,Claimed,None,,,,0,0.535,0.321
+R-0650,S-0108,2026-Q1,6,Brgy D,P1,81,80+,Male,9,With children or relatives,1,1,Near,0,12,0,Claimed,None,,,,1,0.57,0.542
+R-0651,S-0109,2026-Q1,6,Brgy C,P6,79,75-79,Female,10,With children or relatives,1,1,Near,0,16,0,Claimed,None,,,,0,0.644,0.586
+R-0652,S-0110,2026-Q1,6,Brgy F,P2,80,80+,Male,10,With spouse only,0,0,Near,0,14,0,Claimed,None,,,,0,0.459,0.275
+R-0653,S-0111,2026-Q1,6,Brgy F,P4,92,80+,Female,9,With children or relatives,1,0,Mid,0,3,0,Claimed,None,,,,1,0.312,0.387
+R-0654,S-0112,2026-Q1,6,Brgy J,P1,86,80+,Male,10,With spouse only,1,1,Mid,0,14,0,Claimed,None,,,,0,0.568,0.541
+R-0655,S-0113,2026-Q1,6,Brgy H,P4,73,70-74,Female,10,Alone,0,0,Near,1,15,0,Claimed,None,,,,0,0.651,0.391
+R-0656,S-0114,2026-Q1,6,Brgy C,P5,79,75-79,Male,11,With children or relatives,0,0,Mid,0,9,0,Claimed,None,,,,0,0.301,0.181
+R-0657,S-0115,2026-Q1,6,Brgy H,P2,72,70-74,Female,9,Alone,0,0,Near,0,18,1,Claimed,None,,,,0,0.71,0.626
+R-0658,S-0118,2026-Q1,6,Brgy G,P5,86,80+,Male,9,With children or relatives,1,0,Near,0,10,0,Unclaimed,None,,,,0,0.507,0.504
+R-0659,S-0119,2026-Q1,6,Brgy C,P2,80,80+,Male,11,With children or relatives,0,0,Near,0,11,0,Unclaimed,None,,,,0,0.36,0.216
+R-0660,S-0120,2026-Q1,6,Brgy D,P5,66,65-69,Male,11,With children or relatives,0,0,Mid,0,11,0,Claimed,None,,,,1,0.427,0.256
+R-0661,S-0122,2026-Q1,6,Brgy K,P1,76,75-79,Male,11,With children or relatives,1,1,Mid,0,11,0,Claimed,None,,,,0,0.546,0.528
+R-0662,S-0123,2026-Q1,6,Brgy D,P3,73,70-74,Female,11,Alone,0,0,Mid,0,12,0,Claimed,None,,,,0,0.57,0.342
+R-0663,S-0124,2026-Q1,6,Brgy D,P5,81,80+,Female,10,Alone,1,1,Mid,0,13,0,Claimed,None,,,,0,0.711,0.627
+R-0664,S-0125,2026-Q1,6,Brgy E,P1,85,80+,Female,9,With children or relatives,0,1,Mid,0,3,0,Claimed,None,,,,0,0.192,0.115
+R-0665,S-0126,2026-Q1,6,Brgy H,P4,80,80+,Male,9,Alone,1,0,Near,0,6,0,Claimed,None,,,,0,0.667,0.6
+R-0666,S-0128,2026-Q1,6,Brgy J,P6,67,65-69,Female,9,With children or relatives,0,0,Mid,0,9,0,Claimed,None,,,,0,0.393,0.236
+R-0667,S-0129,2026-Q1,6,Brgy A,P1,69,65-69,Male,10,With spouse only,0,0,Mid,0,0,0,Claimed,None,,,,0,0.291,0.175
+R-0668,S-0130,2026-Q1,6,Brgy J,P2,68,65-69,Male,7,Alone,0,1,Far,0,11,0,Claimed,None,,,,0,0.554,0.332
+R-0669,S-0131,2026-Q1,6,Brgy C,P3,82,80+,Female,7,With spouse only,1,1,Mid,0,11,0,Claimed,None,,,,0,0.56,0.536
+R-0670,S-0132,2026-Q1,6,Brgy K,P5,84,80+,Female,6,With spouse only,0,1,Mid,0,13,0,Claimed,None,,,,0,0.373,0.224
+R-0671,S-0133,2026-Q1,6,Brgy A,P5,72,70-74,Male,6,Alone,1,0,Near,0,7,0,Claimed,None,,,,0,0.741,0.645
+R-0672,S-0134,2026-Q1,6,Brgy J,P5,76,75-79,Male,6,With children or relatives,0,0,Near,0,10,0,Claimed,None,,,,0,0.388,0.233
+R-0673,S-0135,2026-Q1,6,Brgy G,P5,73,70-74,Male,8,With children or relatives,1,1,Mid,0,6,0,Claimed by representative,None,,,,0,0.498,0.499
+R-0674,S-0136,2026-Q1,6,Brgy D,P1,71,70-74,Female,8,With children or relatives,1,0,Far,0,15,0,Claimed,None,,,,0,0.624,0.574
+R-0675,S-0137,2026-Q1,6,Brgy G,P5,73,70-74,Male,7,With children or relatives,0,0,Near,0,15,0,Claimed,None,,,,1,0.489,0.293
+R-0676,S-0138,2026-Q1,6,Brgy G,P3,74,70-74,Female,7,With spouse only,1,1,Far,1,14,0,Claimed by representative,None,,,,0,0.62,0.572
+R-0677,S-0139,2026-Q1,6,Brgy I,P5,73,70-74,Male,6,With children or relatives,0,0,Mid,0,13,0,Claimed,None,,,,0,0.417,0.25
+R-0678,S-0140,2026-Q1,6,Brgy D,P5,72,70-74,Male,8,With spouse only,0,0,Mid,0,15,0,Claimed,None,,,,0,0.503,0.302
+R-0679,S-0141,2026-Q1,6,Brgy C,P3,72,70-74,Female,6,With children or relatives,0,0,Mid,0,15,0,Claimed,None,,,,0,0.457,0.274
+R-0680,S-0142,2026-Q1,6,Brgy I,P5,89,80+,Female,8,With children or relatives,0,0,Near,0,10,0,Claimed,None,,,,1,0.29,0.174
+R-0681,S-0143,2026-Q1,6,Brgy C,P2,70,70-74,Female,3,With children or relatives,0,1,Mid,0,7,0,Claimed,None,,,,0,0.348,0.209
+R-0682,S-0144,2026-Q1,6,Brgy E,P2,90,80+,Female,3,Alone,0,1,Near,0,6,0,Claimed,None,,,,0,0.393,0.236
+R-0683,S-0145,2026-Q1,6,Brgy C,P5,79,75-79,Female,4,With children or relatives,0,1,Near,0,0,0,Claimed,None,,,,0,0.229,0.137
+R-0684,S-0146,2026-Q1,6,Brgy G,P3,82,80+,Female,5,With children or relatives,1,0,Near,0,6,0,Claimed,None,,,,0,0.485,0.491
+R-0685,S-0147,2026-Q1,6,Brgy J,P1,70,70-74,Female,5,With children or relatives,0,1,Mid,0,4,0,Claimed,None,,,,0,0.3,0.18
+R-0686,S-0148,2026-Q1,6,Brgy C,P2,80,80+,Female,3,With children or relatives,0,1,Near,0,0,0,Claimed,None,,,,0,0.225,0.135
+R-0687,S-0150,2026-Q1,6,Brgy G,P6,61,60-64,Female,3,With children or relatives,0,0,Near,0,11,0,Claimed,None,,,,0,0.531,0.319
+R-0688,S-0151,2026-Q1,6,Brgy D,P2,79,75-79,Male,3,Alone,0,0,Near,0,4,0,Claimed,None,,,,0,0.457,0.274
+R-0689,S-0152,2026-Q1,6,Brgy E,P3,92,80+,Male,3,With children or relatives,0,0,Mid,0,0,0,Claimed,None,,,,0,0.147,0.088
+R-0690,S-0153,2026-Q1,6,Brgy C,P4,84,80+,Male,3,With children or relatives,1,0,Near,0,0,0,Claimed,None,,,,1,0.38,0.428
+R-0691,S-0154,2026-Q1,6,Brgy D,P1,77,75-79,Female,4,With spouse only,0,0,Far,0,6,0,Unclaimed,None,,,,1,0.298,0.179
+R-0692,S-0155,2026-Q1,6,Brgy H,P2,63,60-64,Male,4,With children or relatives,0,0,Near,0,12,0,Claimed,None,,,,0,0.529,0.317
+R-0693,S-0156,2026-Q1,6,Brgy G,P5,78,75-79,Male,5,With children or relatives,0,1,Far,0,10,0,Claimed,None,,,,0,0.293,0.176
+R-0694,S-0157,2026-Q1,6,Brgy C,P1,78,75-79,Female,4,Alone,0,0,Near,0,10,0,Claimed,None,,,,0,0.559,0.335
+R-0695,S-0158,2026-Q1,6,Brgy A,P1,73,70-74,Male,3,With spouse only,0,0,Mid,0,11,0,Claimed,None,,,,1,0.444,0.266
+R-0696,S-0159,2026-Q1,6,Brgy B,P1,77,75-79,Female,5,With spouse only,0,0,Near,0,12,0,Claimed,None,,,,0,0.464,0.278
+R-0697,S-0160,2026-Q1,6,Brgy J,P6,82,80+,Female,1,With children or relatives,0,0,Far,0,5,0,Claimed,None,,,,0,0.222,0.133
+R-0698,S-0161,2026-Q1,6,Brgy D,P2,76,75-79,Male,0,With children or relatives,0,0,Near,0,6,0,Claimed,None,,,,0,0.343,0.206
+R-0699,S-0162,2026-Q1,6,Brgy F,P6,82,80+,Female,1,With children or relatives,1,1,Mid,0,3,0,Unclaimed,None,,,,0,0.398,0.439
+R-0700,S-0163,2026-Q1,6,Brgy F,P5,80,80+,Female,0,With children or relatives,0,0,Near,0,3,0,Claimed,None,,,,0,0.274,0.164
+R-0701,S-0164,2026-Q1,6,Brgy H,P1,86,80+,Female,0,With children or relatives,1,1,Mid,0,6,0,Claimed,None,,,,0,0.416,0.45
+R-0702,S-0165,2026-Q1,6,Brgy D,P2,78,75-79,Female,2,With spouse only,1,0,Far,0,9,0,Not applicable,Death,Death,2026-02-05,,0,0.541,0.525
+R-0703,S-0166,2026-Q1,6,Brgy G,P1,84,80+,Female,1,With children or relatives,0,1,Near,0,6,0,Claimed,None,,,,0,0.278,0.167
+R-0704,S-0167,2026-Q1,6,Brgy K,P1,67,65-69,Female,0,With children or relatives,1,1,Mid,0,2,0,Claimed,None,,,,0,0.504,0.502
+R-0705,S-0168,2026-Q1,6,Brgy G,P3,69,65-69,Female,2,With children or relatives,0,0,Near,0,6,0,Claimed,None,,,,0,0.39,0.234
+R-0706,S-0169,2026-Q1,6,Brgy A,P1,72,70-74,Female,2,Alone,0,0,Near,0,6,0,Not applicable,Administrative,Transfer of residence,2026-01-02,,0,0.548,0.329
+R-0707,S-0170,2026-Q1,6,Brgy I,P2,72,70-74,Male,1,Alone,0,0,Far,0,5,0,Claimed,None,,,,0,0.45,0.27
+R-0708,S-0171,2026-Q1,6,Brgy F,P5,83,80+,Male,2,Alone,1,1,Near,0,4,0,Claimed by representative,None,,,,1,0.625,0.575
+R-0709,S-0172,2026-Q1,6,Brgy D,P2,72,70-74,Female,0,With spouse only,0,0,Near,0,4,0,Claimed,None,,,,0,0.39,0.234
+R-0710,S-0173,2026-Q1,6,Brgy D,P2,72,70-74,Male,1,With children or relatives,1,1,Far,0,1,0,Claimed,None,,,,0,0.403,0.442
+R-0711,S-0174,2026-Q1,6,Brgy K,P1,70,70-74,Female,2,With children or relatives,0,0,Far,0,9,0,Claimed,None,,,,0,0.35,0.21
+R-0712,S-0175,2026-Q1,6,Brgy A,P3,68,65-69,Female,0,With children or relatives,0,0,Mid,0,2,0,Claimed,None,,,,0,0.306,0.184
+R-0713,S-0176,2026-Q1,6,Brgy A,P2,77,75-79,Male,2,With children or relatives,0,0,Near,0,1,0,Claimed,None,,,,0,0.264,0.158
+R-0714,S-0177,2026-Q1,6,Brgy H,P3,75,75-79,Female,1,Alone,1,0,Far,0,3,0,Claimed,None,,,,0,0.602,0.561
+R-0715,S-0178,2026-Q1,6,Brgy I,P2,70,70-74,Male,1,With spouse only,1,1,Mid,0,8,0,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-01-31,,0,0.622,0.573
+R-0716,S-0179,2026-Q1,6,Brgy C,P6,84,80+,Female,1,With spouse only,0,0,Far,0,1,0,Claimed,None,,,,0,0.202,0.121
+R-0717,S-0180,2026-Q1,6,Brgy C,P3,89,80+,Male,2,With children or relatives,1,1,Mid,0,1,0,Claimed by representative,None,,,,0,0.314,0.388
+R-0718,S-0001,2026-Q2,7,Brgy F,P6,75,75-79,Female,106,With children or relatives,1,1,Near,0,24,1,Claimed by representative,None,,,,0,0.542,0.725
+R-0719,S-0002,2026-Q2,7,Brgy F,P3,86,80+,Female,32,With children or relatives,0,1,Near,0,9,0,Claimed,None,,,,0,0.237,0.142
+R-0720,S-0003,2026-Q2,7,Brgy G,P1,92,80+,Female,91,With spouse only,0,0,Mid,0,35,1,Unclaimed,None,,,,0,0.435,0.461
+R-0721,S-0004,2026-Q2,7,Brgy B,P2,87,80+,Male,86,Alone,0,1,Mid,0,27,1,Claimed,None,,,,0,0.482,0.489
+R-0722,S-0007,2026-Q2,7,Brgy I,P3,91,80+,Male,26,With children or relatives,1,0,Near,0,36,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-05-22,2026-08-25,0,0.796,0.878
+R-0723,S-0008,2026-Q2,7,Brgy G,P3,80,80+,Female,90,With children or relatives,1,0,Near,0,27,1,Claimed,None,,,,0,0.603,0.762
+R-0724,S-0009,2026-Q2,7,Brgy K,P6,75,75-79,Male,84,With children or relatives,0,1,Mid,0,15,0,Claimed,None,,,,0,0.236,0.142
+R-0725,S-0011,2026-Q2,7,Brgy I,P2,81,80+,Female,37,With children or relatives,1,0,Near,0,25,1,Claimed,None,,,,0,0.7,0.82
+R-0726,S-0013,2026-Q2,7,Brgy J,P1,87,80+,Female,43,With children or relatives,0,0,Near,0,36,1,Not applicable,Administrative,Cannot be located at last known address,2026-06-21,,0,0.614,0.568
+R-0727,S-0014,2026-Q2,7,Brgy F,P3,83,80+,Female,85,With spouse only,0,1,Mid,2,36,1,Claimed,None,,,,0,0.514,0.508
+R-0728,S-0016,2026-Q2,7,Brgy F,P1,74,70-74,Female,32,With spouse only,0,1,Mid,0,36,1,Claimed,None,,,,0,0.732,0.639
+R-0729,S-0017,2026-Q2,7,Brgy F,P4,73,70-74,Female,75,With children or relatives,0,0,Near,0,6,0,Claimed,None,,,,0,0.199,0.119
+R-0730,S-0018,2026-Q2,7,Brgy B,P6,76,75-79,Female,24,With children or relatives,0,1,Near,0,36,1,Claimed,None,,,,0,0.73,0.638
+R-0731,S-0019,2026-Q2,7,Brgy K,P6,70,70-74,Female,90,With children or relatives,0,0,Near,0,33,1,Claimed,None,,,,0,0.572,0.543
+R-0732,S-0020,2026-Q2,7,Brgy H,P1,83,80+,Male,102,Alone,0,1,Near,0,30,1,Claimed,None,,,,1,0.561,0.537
+R-0733,S-0021,2026-Q2,7,Brgy H,P2,79,75-79,Female,51,With children or relatives,0,0,Near,0,36,1,Claimed,None,,,,0,0.653,0.592
+R-0734,S-0022,2026-Q2,7,Brgy H,P6,78,75-79,Female,48,Alone,0,0,Near,1,27,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-04-14,,0,0.693,0.616
+R-0735,S-0023,2026-Q2,7,Brgy F,P3,73,70-74,Male,70,Alone,0,0,Mid,0,3,0,Claimed,None,,,,0,0.276,0.166
+R-0736,S-0024,2026-Q2,7,Brgy I,P3,89,80+,Female,92,With children or relatives,0,0,Near,0,15,0,Claimed,None,,,,0,0.181,0.109
+R-0737,S-0025,2026-Q2,7,Brgy K,P6,84,80+,Male,44,With children or relatives,0,1,Mid,0,36,1,Claimed,None,,,,1,0.586,0.552
+R-0738,S-0026,2026-Q2,7,Brgy H,P1,80,80+,Female,53,Alone,1,0,Near,1,6,0,Claimed,None,,,,0,0.542,0.525
+R-0739,S-0027,2026-Q2,7,Brgy K,P4,75,75-79,Male,98,Alone,0,0,Near,0,29,1,Claimed,None,,,,0,0.626,0.576
+R-0740,S-0028,2026-Q2,7,Brgy E,P5,79,75-79,Male,34,Alone,0,0,Mid,0,9,0,Claimed,None,,,,0,0.41,0.246
+R-0741,S-0030,2026-Q2,7,Brgy A,P4,77,75-79,Male,52,With spouse only,0,0,Near,0,36,1,Unclaimed,None,,,,0,0.709,0.625
+R-0742,S-0031,2026-Q2,7,Brgy I,P6,76,75-79,Female,94,With children or relatives,1,1,Mid,0,36,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-06-28,,0,0.707,0.824
+R-0743,S-0033,2026-Q2,7,Brgy I,P1,72,70-74,Female,108,Alone,0,0,Near,0,36,1,Claimed,None,,,,0,0.722,0.633
+R-0744,S-0035,2026-Q2,7,Brgy A,P1,73,70-74,Female,99,With children or relatives,0,1,Far,0,15,0,Claimed,None,,,,0,0.19,0.114
+R-0745,S-0037,2026-Q2,7,Brgy I,P1,79,75-79,Male,62,With spouse only,0,1,Near,0,12,0,Claimed,None,,,,0,0.293,0.176
+R-0746,S-0038,2026-Q2,7,Brgy B,P4,80,80+,Male,48,With spouse only,0,0,Far,0,24,1,Unclaimed,None,,,,1,0.431,0.459
+R-0747,S-0039,2026-Q2,7,Brgy H,P5,83,80+,Male,61,With children or relatives,1,1,Mid,0,36,1,Claimed,None,,,,0,0.736,0.842
+R-0748,S-0040,2026-Q2,7,Brgy I,P1,92,80+,Female,60,Alone,0,0,Mid,2,35,1,Claimed,None,,,,0,0.634,0.58
+R-0749,S-0041,2026-Q2,7,Brgy E,P6,82,80+,Male,107,With children or relatives,1,1,Mid,0,36,1,Claimed,None,,,,0,0.633,0.78
+R-0750,S-0042,2026-Q2,7,Brgy J,P4,77,75-79,Female,30,With children or relatives,0,0,Mid,0,36,1,Claimed,None,,,,0,0.682,0.609
+R-0751,S-0043,2026-Q2,7,Brgy G,P4,64,60-64,Female,70,With spouse only,0,1,Near,0,36,1,Claimed,None,,,,0,0.745,0.647
+R-0752,S-0046,2026-Q2,7,Brgy I,P3,79,75-79,Male,53,With children or relatives,1,1,Mid,0,26,1,Claimed,None,,,,0,0.644,0.786
+R-0753,S-0047,2026-Q2,7,Brgy H,P2,83,80+,Male,33,With children or relatives,0,1,Near,0,36,1,Claimed,None,,,,0,0.661,0.597
+R-0754,S-0048,2026-Q2,7,Brgy C,P3,68,65-69,Male,67,With spouse only,0,1,Near,0,12,0,Claimed,None,,,,0,0.358,0.215
+R-0755,S-0049,2026-Q2,7,Brgy K,P3,79,75-79,Female,107,With children or relatives,0,1,Far,0,36,1,Claimed,None,,,,0,0.409,0.445
+R-0756,S-0050,2026-Q2,7,Brgy K,P6,75,75-79,Female,95,With children or relatives,0,0,Near,3,36,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-05-03,2026-09-17,0,0.542,0.525
+R-0757,S-0051,2026-Q2,7,Brgy E,P5,76,75-79,Female,79,With spouse only,0,0,Mid,0,36,1,Claimed,None,,,,0,0.611,0.567
+R-0758,S-0052,2026-Q2,7,Brgy B,P3,68,65-69,Male,41,With spouse only,0,0,Far,0,36,1,Claimed,None,,,,1,0.724,0.634
+R-0759,S-0053,2026-Q2,7,Brgy F,P5,75,75-79,Female,61,With spouse only,0,0,Mid,0,29,1,Claimed,None,,,,0,0.557,0.534
+R-0760,S-0055,2026-Q2,7,Brgy F,P5,85,80+,Male,82,With children or relatives,0,1,Near,0,30,1,Claimed,None,,,,0,0.418,0.451
+R-0761,S-0057,2026-Q2,7,Brgy B,P4,87,80+,Male,15,With spouse only,0,1,Mid,0,12,0,Claimed,None,,,,0,0.314,0.188
+R-0762,S-0058,2026-Q2,7,Brgy H,P4,79,75-79,Male,15,With spouse only,1,1,Mid,0,24,1,Claimed,None,,,,0,0.749,0.849
+R-0763,S-0059,2026-Q2,7,Brgy A,P1,85,80+,Female,15,Alone,1,0,Near,0,19,1,Claimed,None,,,,0,0.788,0.873
+R-0764,S-0061,2026-Q2,7,Brgy A,P5,76,75-79,Male,17,With children or relatives,0,0,Near,0,24,1,Claimed,None,,,,0,0.582,0.549
+R-0765,S-0062,2026-Q2,7,Brgy I,P6,78,75-79,Female,17,With children or relatives,0,1,Far,0,9,0,Claimed,None,,,,0,0.253,0.152
+R-0766,S-0063,2026-Q2,7,Brgy J,P1,74,70-74,Male,17,Alone,0,1,Mid,0,16,0,Claimed,None,,,,0,0.6,0.36
+R-0767,S-0064,2026-Q2,7,Brgy H,P4,72,70-74,Male,17,With children or relatives,0,0,Near,0,21,1,Claimed,None,,,,0,0.566,0.54
+R-0768,S-0065,2026-Q2,7,Brgy F,P4,77,75-79,Female,15,With children or relatives,1,0,Mid,0,0,0,Claimed,None,,,,0,0.361,0.417
+R-0769,S-0066,2026-Q2,7,Brgy I,P3,67,65-69,Male,15,With spouse only,1,1,Far,1,18,1,Claimed,None,,,,0,0.708,0.825
+R-0770,S-0067,2026-Q2,7,Brgy A,P1,81,80+,Male,16,With spouse only,0,0,Near,0,20,1,Claimed,None,,,,0,0.531,0.519
+R-0771,S-0068,2026-Q2,7,Brgy G,P2,92,80+,Male,17,With children or relatives,1,1,Mid,0,15,0,Unclaimed,None,,,,0,0.466,0.48
+R-0772,S-0069,2026-Q2,7,Brgy I,P6,81,80+,Female,15,With children or relatives,0,1,Far,0,20,1,Claimed,None,,,,0,0.391,0.435
+R-0773,S-0070,2026-Q2,7,Brgy J,P2,80,80+,Male,16,Alone,0,0,Far,0,3,0,Claimed,None,,,,0,0.32,0.192
+R-0774,S-0071,2026-Q2,7,Brgy G,P2,65,65-69,Female,15,With children or relatives,0,0,Near,0,19,1,Claimed,None,,,,0,0.594,0.556
+R-0775,S-0072,2026-Q2,7,Brgy H,P5,88,80+,Male,15,With children or relatives,0,1,Near,1,0,0,Claimed,None,,,,0,0.16,0.096
+R-0776,S-0073,2026-Q2,7,Brgy J,P1,83,80+,Male,15,With spouse only,1,1,Near,0,15,0,Claimed,None,,,,0,0.634,0.58
+R-0777,S-0075,2026-Q2,7,Brgy I,P2,76,75-79,Female,16,With spouse only,1,1,Near,0,9,0,Claimed,None,,,,0,0.592,0.555
+R-0778,S-0076,2026-Q2,7,Brgy I,P4,69,65-69,Female,17,With children or relatives,1,1,Far,0,6,0,Claimed,None,,,,0,0.463,0.478
+R-0779,S-0077,2026-Q2,7,Brgy C,P3,80,80+,Female,17,With children or relatives,0,0,Mid,0,3,0,Claimed,None,,,,0,0.209,0.125
+R-0780,S-0078,2026-Q2,7,Brgy C,P5,68,65-69,Female,17,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.405,0.243
+R-0781,S-0080,2026-Q2,7,Brgy K,P4,69,65-69,Male,16,With children or relatives,0,0,Near,0,17,0,Claimed,None,,,,0,0.528,0.317
+R-0782,S-0081,2026-Q2,7,Brgy C,P6,79,75-79,Male,16,With spouse only,0,0,Near,0,12,0,Claimed,None,,,,0,0.418,0.251
+R-0783,S-0082,2026-Q2,7,Brgy H,P3,85,80+,Male,17,Alone,0,1,Mid,0,15,0,Claimed,None,,,,0,0.496,0.298
+R-0784,S-0084,2026-Q2,7,Brgy F,P4,70,70-74,Male,15,With spouse only,0,0,Near,0,22,1,Claimed,None,,,,0,0.65,0.59
+R-0785,S-0085,2026-Q2,7,Brgy D,P6,81,80+,Male,15,With spouse only,1,1,Mid,0,18,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-04-09,2026-09-04,0,0.654,0.792
+R-0786,S-0086,2026-Q2,7,Brgy H,P3,85,80+,Female,16,With spouse only,0,0,Near,1,16,0,Claimed,None,,,,0,0.426,0.256
+R-0787,S-0087,2026-Q2,7,Brgy D,P3,70,70-74,Female,17,With spouse only,0,0,Far,0,12,0,Claimed,None,,,,0,0.404,0.242
+R-0788,S-0088,2026-Q2,7,Brgy A,P6,81,80+,Female,16,With children or relatives,0,0,Far,0,20,1,Claimed,None,,,,0,0.397,0.438
+R-0789,S-0092,2026-Q2,7,Brgy J,P1,79,75-79,Male,15,With children or relatives,0,0,Near,0,3,0,Claimed,None,,,,0,0.248,0.149
+R-0790,S-0093,2026-Q2,7,Brgy C,P2,85,80+,Male,16,Alone,0,0,Mid,1,18,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-06-14,2026-07-06,0,0.548,0.529
+R-0791,S-0095,2026-Q2,7,Brgy G,P1,88,80+,Female,12,With children or relatives,1,1,Mid,0,21,1,Claimed by representative,None,,,,0,0.608,0.765
+R-0792,S-0096,2026-Q2,7,Brgy H,P5,84,80+,Male,14,Alone,0,1,Near,0,18,1,Claimed,None,,,,0,0.602,0.561
+R-0793,S-0097,2026-Q2,7,Brgy B,P5,78,75-79,Female,13,With spouse only,0,0,Mid,1,16,0,Claimed,None,,,,0,0.448,0.269
+R-0794,S-0098,2026-Q2,7,Brgy J,P1,87,80+,Male,13,Alone,0,1,Mid,0,19,1,Claimed,None,,,,0,0.556,0.534
+R-0795,S-0099,2026-Q2,7,Brgy K,P4,84,80+,Male,13,With spouse only,1,0,Near,0,19,1,Not applicable,Administrative,Cannot be located at last known address,2026-04-25,,0,0.697,0.818
+R-0796,S-0100,2026-Q2,7,Brgy E,P5,89,80+,Male,13,With children or relatives,0,1,Mid,0,9,0,Claimed,None,,,,0,0.228,0.137
+R-0797,S-0101,2026-Q2,7,Brgy K,P3,78,75-79,Female,14,With children or relatives,0,0,Near,1,0,0,Claimed,None,,,,0,0.215,0.129
+R-0798,S-0103,2026-Q2,7,Brgy J,P4,80,80+,Female,13,With children or relatives,1,1,Near,1,19,1,Claimed by representative,None,,,,0,0.666,0.8
+R-0799,S-0104,2026-Q2,7,Brgy F,P5,72,70-74,Female,13,With children or relatives,0,0,Far,0,13,0,Claimed,None,,,,1,0.366,0.22
+R-0800,S-0105,2026-Q2,7,Brgy K,P6,81,80+,Female,12,With spouse only,1,0,Mid,0,12,0,Claimed,None,,,,0,0.579,0.547
+R-0801,S-0106,2026-Q2,7,Brgy F,P4,82,80+,Female,12,With spouse only,0,1,Mid,0,20,1,Claimed,None,,,,0,0.483,0.49
+R-0802,S-0107,2026-Q2,7,Brgy E,P1,72,70-74,Male,14,Alone,0,1,Far,1,16,0,Claimed,None,,,,0,0.575,0.345
+R-0803,S-0108,2026-Q2,7,Brgy D,P1,82,80+,Male,12,With children or relatives,1,1,Near,0,15,0,Unclaimed,None,,,,1,0.601,0.561
+R-0804,S-0109,2026-Q2,7,Brgy C,P6,80,80+,Female,13,With children or relatives,1,1,Near,0,19,1,Claimed,None,,,,0,0.673,0.804
+R-0805,S-0110,2026-Q2,7,Brgy F,P2,80,80+,Male,13,With spouse only,0,0,Near,0,17,0,Claimed,None,,,,0,0.499,0.299
+R-0806,S-0111,2026-Q2,7,Brgy F,P4,93,80+,Female,12,With children or relatives,1,0,Mid,0,6,0,Claimed,None,,,,1,0.341,0.405
+R-0807,S-0112,2026-Q2,7,Brgy J,P1,87,80+,Male,13,With spouse only,1,1,Mid,0,17,0,Claimed by representative,None,,,,0,0.599,0.559
+R-0808,S-0113,2026-Q2,7,Brgy H,P4,73,70-74,Female,13,Alone,0,0,Near,1,18,1,Claimed,None,,,,0,0.686,0.612
+R-0809,S-0114,2026-Q2,7,Brgy C,P5,79,75-79,Male,14,With children or relatives,0,0,Mid,0,12,0,Unclaimed,None,,,,0,0.336,0.202
+R-0810,S-0115,2026-Q2,7,Brgy H,P2,72,70-74,Female,12,Alone,0,0,Near,0,21,1,Claimed,None,,,,0,0.742,0.645
+R-0811,S-0118,2026-Q2,7,Brgy G,P5,86,80+,Male,12,With children or relatives,1,0,Near,1,13,0,Unclaimed,None,,,,0,0.538,0.523
+R-0812,S-0119,2026-Q2,7,Brgy C,P2,80,80+,Male,14,With children or relatives,0,0,Near,1,14,0,Claimed,None,,,,0,0.39,0.234
+R-0813,S-0120,2026-Q2,7,Brgy D,P5,66,65-69,Male,14,With children or relatives,0,0,Mid,0,0,0,Not applicable,Administrative,Cannot be located at last known address,2026-06-18,2026-08-18,0,0.261,0.157
+R-0814,S-0122,2026-Q2,7,Brgy K,P1,77,75-79,Male,14,With children or relatives,1,1,Mid,0,14,0,Claimed,None,,,,0,0.578,0.547
+R-0815,S-0123,2026-Q2,7,Brgy D,P3,73,70-74,Female,14,Alone,0,0,Mid,0,15,0,Not applicable,Eligibility-related,Regular income or family support,2026-04-29,,0,0.609,0.365
+R-0816,S-0124,2026-Q2,7,Brgy D,P5,82,80+,Female,13,Alone,1,1,Mid,0,16,0,Claimed by representative,None,,,,0,0.737,0.642
+R-0817,S-0125,2026-Q2,7,Brgy E,P1,85,80+,Female,12,With children or relatives,0,1,Mid,0,6,0,Claimed,None,,,,0,0.218,0.131
+R-0818,S-0126,2026-Q2,7,Brgy H,P4,81,80+,Male,12,Alone,1,0,Near,0,9,0,Claimed,None,,,,0,0.695,0.617
+R-0819,S-0128,2026-Q2,7,Brgy J,P6,67,65-69,Female,12,With children or relatives,0,0,Mid,0,12,0,Claimed,None,,,,0,0.432,0.259
+R-0820,S-0129,2026-Q2,7,Brgy A,P1,69,65-69,Male,13,With spouse only,0,0,Mid,0,3,0,Claimed,None,,,,0,0.326,0.196
+R-0821,S-0130,2026-Q2,7,Brgy J,P2,69,65-69,Male,10,Alone,0,1,Far,0,14,0,Claimed,None,,,,0,0.585,0.351
+R-0822,S-0131,2026-Q2,7,Brgy C,P3,83,80+,Female,10,With spouse only,1,1,Mid,0,14,0,Unclaimed,None,,,,0,0.592,0.555
+R-0823,S-0132,2026-Q2,7,Brgy K,P5,84,80+,Female,9,With spouse only,0,1,Mid,0,0,0,Claimed,None,,,,0,0.198,0.119
+R-0824,S-0133,2026-Q2,7,Brgy A,P5,72,70-74,Male,9,Alone,1,0,Near,0,10,0,Claimed,None,,,,0,0.77,0.662
+R-0825,S-0134,2026-Q2,7,Brgy J,P5,76,75-79,Male,9,With children or relatives,0,0,Near,0,13,0,Claimed,None,,,,0,0.427,0.256
+R-0826,S-0135,2026-Q2,7,Brgy G,P5,73,70-74,Male,11,With children or relatives,1,1,Mid,0,9,0,Claimed,None,,,,0,0.538,0.523
+R-0827,S-0136,2026-Q2,7,Brgy D,P1,71,70-74,Female,11,With children or relatives,1,0,Far,0,18,1,Claimed,None,,,,0,0.661,0.797
+R-0828,S-0137,2026-Q2,7,Brgy G,P5,73,70-74,Male,10,With children or relatives,0,0,Near,0,18,1,Not applicable,Administrative,Cannot be located at last known address,2026-04-02,,0,0.529,0.517
+R-0829,S-0138,2026-Q2,7,Brgy G,P3,74,70-74,Female,10,With spouse only,1,1,Far,1,17,0,Claimed,None,,,,0,0.658,0.595
+R-0830,S-0139,2026-Q2,7,Brgy I,P5,73,70-74,Male,9,With children or relatives,0,0,Mid,0,16,0,Claimed,None,,,,0,0.457,0.274
+R-0831,S-0140,2026-Q2,7,Brgy D,P5,72,70-74,Male,11,With spouse only,0,0,Mid,0,18,1,Claimed,None,,,,0,0.543,0.526
+R-0832,S-0141,2026-Q2,7,Brgy C,P3,72,70-74,Female,9,With children or relatives,0,0,Mid,0,18,1,Claimed,None,,,,0,0.498,0.499
+R-0833,S-0142,2026-Q2,7,Brgy I,P5,90,80+,Female,11,With children or relatives,0,0,Near,0,13,0,Not applicable,Administrative,Cannot be located at last known address,2026-04-23,,0,0.317,0.19
+R-0834,S-0143,2026-Q2,7,Brgy C,P2,70,70-74,Female,6,With children or relatives,0,1,Mid,0,10,0,Claimed,None,,,,0,0.385,0.231
+R-0835,S-0144,2026-Q2,7,Brgy E,P2,91,80+,Female,6,Alone,0,1,Near,0,9,0,Claimed,None,,,,0,0.424,0.254
+R-0836,S-0145,2026-Q2,7,Brgy C,P5,79,75-79,Female,7,With children or relatives,0,1,Near,0,3,0,Claimed,None,,,,0,0.258,0.155
+R-0837,S-0146,2026-Q2,7,Brgy G,P3,83,80+,Female,8,With children or relatives,1,0,Near,0,9,0,Claimed,None,,,,0,0.517,0.51
+R-0838,S-0147,2026-Q2,7,Brgy J,P1,70,70-74,Female,8,With children or relatives,0,1,Mid,0,7,0,Claimed,None,,,,0,0.335,0.201
+R-0839,S-0148,2026-Q2,7,Brgy C,P2,80,80+,Female,6,With children or relatives,0,1,Near,0,3,0,Claimed,None,,,,0,0.254,0.152
+R-0840,S-0150,2026-Q2,7,Brgy G,P6,61,60-64,Female,6,With children or relatives,0,0,Near,0,14,0,Claimed,None,,,,0,0.571,0.343
+R-0841,S-0151,2026-Q2,7,Brgy D,P2,79,75-79,Male,6,Alone,0,0,Near,0,7,0,Claimed,None,,,,0,0.497,0.298
+R-0842,S-0152,2026-Q2,7,Brgy E,P3,92,80+,Male,6,With children or relatives,0,0,Mid,0,3,0,Claimed,None,,,,0,0.169,0.101
+R-0843,S-0153,2026-Q2,7,Brgy C,P4,84,80+,Male,6,With children or relatives,1,0,Near,0,3,0,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-06-01,2026-08-27,0,0.418,0.451
+R-0844,S-0154,2026-Q2,7,Brgy D,P1,77,75-79,Female,7,With spouse only,0,0,Far,1,9,0,Unclaimed,None,,,,1,0.325,0.195
+R-0845,S-0155,2026-Q2,7,Brgy H,P2,63,60-64,Male,7,With children or relatives,0,0,Near,0,15,0,Claimed,None,,,,0,0.569,0.341
+R-0846,S-0156,2026-Q2,7,Brgy G,P5,79,75-79,Male,8,With children or relatives,0,1,Far,0,13,0,Claimed,None,,,,0,0.32,0.192
+R-0847,S-0157,2026-Q2,7,Brgy C,P1,79,75-79,Female,7,Alone,0,0,Near,0,13,0,Claimed,None,,,,0,0.59,0.354
+R-0848,S-0158,2026-Q2,7,Brgy A,P1,74,70-74,Male,6,With spouse only,0,0,Mid,0,14,0,Claimed,None,,,,1,0.476,0.286
+R-0849,S-0159,2026-Q2,7,Brgy B,P1,77,75-79,Female,8,With spouse only,0,0,Near,0,15,0,Claimed,None,,,,0,0.505,0.303
+R-0850,S-0160,2026-Q2,7,Brgy J,P6,83,80+,Female,4,With children or relatives,0,0,Far,0,8,0,Claimed,None,,,,0,0.245,0.147
+R-0851,S-0161,2026-Q2,7,Brgy D,P2,76,75-79,Male,3,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.381,0.229
+R-0852,S-0162,2026-Q2,7,Brgy F,P6,83,80+,Female,4,With children or relatives,1,1,Mid,1,6,0,Claimed by representative,None,,,,0,0.421,0.453
+R-0853,S-0163,2026-Q2,7,Brgy F,P5,80,80+,Female,3,With children or relatives,0,0,Near,0,6,0,Claimed,None,,,,0,0.308,0.185
+R-0854,S-0164,2026-Q2,7,Brgy H,P1,86,80+,Female,3,With children or relatives,1,1,Mid,0,9,0,Claimed,None,,,,0,0.456,0.474
+R-0855,S-0166,2026-Q2,7,Brgy G,P1,85,80+,Female,4,With children or relatives,0,1,Near,0,9,0,Claimed,None,,,,0,0.305,0.183
+R-0856,S-0167,2026-Q2,7,Brgy K,P1,67,65-69,Female,3,With children or relatives,1,1,Mid,0,5,0,Claimed by representative,None,,,,0,0.544,0.526
+R-0857,S-0168,2026-Q2,7,Brgy G,P3,70,70-74,Female,5,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.422,0.253
+R-0858,S-0170,2026-Q2,7,Brgy I,P2,72,70-74,Male,4,Alone,0,0,Far,0,8,0,Claimed,None,,,,0,0.491,0.295
+R-0859,S-0171,2026-Q2,7,Brgy F,P5,83,80+,Male,5,Alone,1,1,Near,0,7,0,Claimed by representative,None,,,,1,0.662,0.597
+R-0860,S-0172,2026-Q2,7,Brgy D,P2,73,70-74,Female,3,With spouse only,0,0,Near,0,7,0,Claimed,None,,,,0,0.421,0.253
+R-0861,S-0173,2026-Q2,7,Brgy D,P2,73,70-74,Male,4,With children or relatives,1,1,Far,0,4,0,Claimed,None,,,,0,0.435,0.461
+R-0862,S-0174,2026-Q2,7,Brgy K,P1,70,70-74,Female,5,With children or relatives,0,0,Far,0,12,0,Not applicable,Death,Death,2026-04-21,,0,0.387,0.232
+R-0863,S-0175,2026-Q2,7,Brgy A,P3,68,65-69,Female,3,With children or relatives,0,0,Mid,0,5,0,Claimed,None,,,,0,0.341,0.205
+R-0864,S-0176,2026-Q2,7,Brgy A,P2,77,75-79,Male,5,With children or relatives,0,0,Near,0,4,0,Claimed,None,,,,0,0.296,0.178
+R-0865,S-0177,2026-Q2,7,Brgy H,P3,75,75-79,Female,4,Alone,1,0,Far,0,6,0,Claimed,None,,,,0,0.639,0.583
+R-0866,S-0179,2026-Q2,7,Brgy C,P6,84,80+,Female,4,With spouse only,0,0,Far,0,4,0,Claimed,None,,,,0,0.229,0.137
+R-0867,S-0180,2026-Q2,7,Brgy C,P3,89,80+,Male,5,With children or relatives,1,1,Mid,0,0,0,Claimed,None,,,,0,0.293,0.376
+R-0868,S-0181,2026-Q2,7,Brgy H,P3,74,70-74,Male,0,With children or relatives,0,1,Far,0,0,0,Claimed,None,,,,0,0.206,0.124
+R-0869,S-0182,2026-Q2,7,Brgy G,P4,78,75-79,Male,2,With children or relatives,0,1,Mid,0,5,0,Claimed,None,,,,0,0.268,0.161
+R-0870,S-0183,2026-Q2,7,Brgy C,P3,88,80+,Male,2,Alone,1,0,Mid,0,4,0,Claimed,None,,,,1,0.554,0.532
+R-0871,S-0184,2026-Q2,7,Brgy A,P6,76,75-79,Female,0,With spouse only,1,1,Near,0,5,0,Claimed,None,,,,0,0.572,0.543
+R-0872,S-0185,2026-Q2,7,Brgy E,P2,81,80+,Male,0,With children or relatives,0,0,Mid,0,2,0,Claimed,None,,,,0,0.225,0.135
+R-0873,S-0186,2026-Q2,7,Brgy K,P6,80,80+,Male,1,Alone,0,0,Mid,0,4,0,Claimed,None,,,,0,0.413,0.248
+R-0874,S-0187,2026-Q2,7,Brgy C,P3,79,75-79,Male,0,With children or relatives,0,0,Mid,0,8,0,Claimed,None,,,,0,0.313,0.188
+R-0875,S-0188,2026-Q2,7,Brgy H,P5,82,80+,Male,1,With spouse only,1,1,Far,0,4,0,Claimed by representative,None,,,,0,0.422,0.453
+R-0876,S-0189,2026-Q2,7,Brgy B,P6,68,65-69,Female,1,With children or relatives,0,0,Mid,0,9,0,Claimed,None,,,,0,0.407,0.244
+R-0877,S-0190,2026-Q2,7,Brgy I,P4,70,70-74,Female,0,With children or relatives,0,0,Near,0,8,0,Claimed,None,,,,0,0.419,0.251
+R-0878,S-0191,2026-Q2,7,Brgy F,P2,74,70-74,Female,1,With children or relatives,1,0,Far,0,7,0,Claimed,None,,,,0,0.492,0.495
+R-0879,S-0192,2026-Q2,7,Brgy D,P5,73,70-74,Male,1,With children or relatives,0,1,Mid,0,0,0,Claimed,None,,,,0,0.239,0.143
+R-0880,S-0193,2026-Q2,7,Brgy C,P6,85,80+,Male,0,With spouse only,0,0,Near,0,0,0,Claimed,None,,,,0,0.245,0.147
+R-0881,S-0194,2026-Q2,7,Brgy D,P4,82,80+,Female,1,With children or relatives,0,0,Near,0,4,0,Claimed,None,,,,0,0.272,0.163
+R-0882,S-0195,2026-Q2,7,Brgy I,P4,76,75-79,Male,0,Alone,0,0,Mid,0,0,0,Claimed,None,,,,0,0.384,0.23
+R-0883,S-0001,2026-Q3,8,Brgy F,P6,76,75-79,Female,109,With children or relatives,1,1,Near,0,27,1,Claimed,None,,,,0,0.574,0.744
+R-0884,S-0002,2026-Q3,8,Brgy F,P3,86,80+,Female,35,With children or relatives,0,1,Near,0,12,0,Claimed,None,,,,0,0.267,0.16
+R-0885,S-0003,2026-Q3,8,Brgy G,P1,93,80+,Female,94,With spouse only,0,0,Mid,1,36,1,Unclaimed,None,,,,0,0.426,0.456
+R-0886,S-0004,2026-Q3,8,Brgy B,P2,87,80+,Male,89,Alone,0,1,Mid,0,30,1,Claimed,None,,,,0,0.523,0.514
+R-0887,S-0008,2026-Q3,8,Brgy G,P3,80,80+,Female,93,With children or relatives,1,0,Near,0,30,1,Claimed,None,,,,0,0.641,0.785
+R-0888,S-0009,2026-Q3,8,Brgy K,P6,75,75-79,Male,87,With children or relatives,0,1,Mid,0,18,1,Claimed,None,,,,0,0.266,0.36
+R-0889,S-0011,2026-Q3,8,Brgy I,P2,82,80+,Female,40,With children or relatives,1,0,Near,0,28,1,Claimed,None,,,,0,0.727,0.836
+R-0890,S-0014,2026-Q3,8,Brgy F,P3,83,80+,Female,88,With spouse only,0,1,Mid,2,36,1,Claimed,None,,,,0,0.506,0.504
+R-0891,S-0016,2026-Q3,8,Brgy F,P1,74,70-74,Female,35,With spouse only,0,1,Mid,0,36,1,Claimed,None,,,,0,0.726,0.636
+R-0892,S-0017,2026-Q3,8,Brgy F,P4,74,70-74,Female,78,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.221,0.133
+R-0893,S-0018,2026-Q3,8,Brgy B,P6,76,75-79,Female,27,With children or relatives,0,1,Near,0,0,0,Claimed,None,,,,0,0.202,0.121
+R-0894,S-0019,2026-Q3,8,Brgy K,P6,70,70-74,Female,93,With children or relatives,0,0,Near,0,36,1,Claimed,None,,,,0,0.611,0.567
+R-0895,S-0020,2026-Q3,8,Brgy H,P1,84,80+,Male,105,Alone,0,1,Near,0,33,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-07-16,,0,0.592,0.555
+R-0896,S-0021,2026-Q3,8,Brgy H,P2,79,75-79,Female,54,With children or relatives,0,0,Near,0,36,1,Claimed,None,,,,0,0.646,0.588
+R-0897,S-0023,2026-Q3,8,Brgy F,P3,73,70-74,Male,73,Alone,0,0,Mid,0,6,0,Claimed,None,,,,0,0.31,0.186
+R-0898,S-0024,2026-Q3,8,Brgy I,P3,90,80+,Female,95,With children or relatives,0,0,Near,0,18,1,Not applicable,Death,Death,2026-08-02,,0,0.201,0.321
+R-0899,S-0025,2026-Q3,8,Brgy K,P6,84,80+,Male,47,With children or relatives,0,1,Mid,0,36,1,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-09-30,,0,0.577,0.546
+R-0900,S-0026,2026-Q3,8,Brgy H,P1,80,80+,Female,56,Alone,1,0,Near,1,9,0,Claimed,None,,,,0,0.582,0.549
+R-0901,S-0027,2026-Q3,8,Brgy K,P4,76,75-79,Male,101,Alone,0,0,Near,0,32,1,Claimed,None,,,,0,0.656,0.594
+R-0902,S-0028,2026-Q3,8,Brgy E,P5,79,75-79,Male,37,Alone,0,0,Mid,0,12,0,Unclaimed,None,,,,0,0.449,0.269
+R-0903,S-0030,2026-Q3,8,Brgy A,P4,77,75-79,Male,55,With spouse only,0,0,Near,1,36,1,Claimed,None,,,,0,0.695,0.617
+R-0904,S-0033,2026-Q3,8,Brgy I,P1,73,70-74,Female,111,Alone,0,0,Near,0,36,1,Claimed,None,,,,0,0.709,0.625
+R-0905,S-0035,2026-Q3,8,Brgy A,P1,74,70-74,Female,102,With children or relatives,0,1,Far,0,18,1,Claimed,None,,,,0,0.211,0.327
+R-0906,S-0037,2026-Q3,8,Brgy I,P1,79,75-79,Male,65,With spouse only,0,1,Near,0,15,0,Claimed,None,,,,0,0.328,0.197
+R-0907,S-0038,2026-Q3,8,Brgy B,P4,81,80+,Male,51,With spouse only,0,0,Far,1,27,1,Not applicable,Administrative,Cannot be located at last known address,2026-09-30,,0,0.454,0.472
+R-0908,S-0039,2026-Q3,8,Brgy H,P5,83,80+,Male,64,With children or relatives,1,1,Mid,0,36,1,Claimed,None,,,,0,0.729,0.837
+R-0909,S-0040,2026-Q3,8,Brgy I,P1,92,80+,Female,63,Alone,0,0,Mid,2,36,1,Claimed,None,,,,0,0.641,0.585
+R-0910,S-0041,2026-Q3,8,Brgy E,P6,82,80+,Male,110,With children or relatives,1,1,Mid,0,36,1,Claimed by representative,None,,,,0,0.625,0.775
+R-0911,S-0042,2026-Q3,8,Brgy J,P4,78,75-79,Female,33,With children or relatives,0,0,Mid,0,0,0,Unclaimed,None,,,,0,0.162,0.097
+R-0912,S-0043,2026-Q3,8,Brgy G,P4,65,65-69,Female,73,With spouse only,0,1,Near,0,36,1,Claimed,None,,,,0,0.732,0.639
+R-0913,S-0046,2026-Q3,8,Brgy I,P3,79,75-79,Male,56,With children or relatives,1,1,Mid,0,29,1,Claimed by representative,None,,,,0,0.68,0.808
+R-0914,S-0047,2026-Q3,8,Brgy H,P2,84,80+,Male,36,With children or relatives,0,1,Near,0,0,0,Claimed,None,,,,0,0.15,0.09
+R-0915,S-0048,2026-Q3,8,Brgy C,P3,69,65-69,Male,70,With spouse only,0,1,Near,0,15,0,Unclaimed,None,,,,0,0.389,0.233
+R-0916,S-0049,2026-Q3,8,Brgy K,P3,79,75-79,Female,110,With children or relatives,0,1,Far,0,36,1,Claimed,None,,,,0,0.401,0.441
+R-0917,S-0051,2026-Q3,8,Brgy E,P5,76,75-79,Female,82,With spouse only,0,0,Mid,0,36,1,Claimed,None,,,,0,0.603,0.562
+R-0918,S-0052,2026-Q3,8,Brgy B,P3,68,65-69,Male,44,With spouse only,0,0,Far,0,36,1,Not applicable,Administrative,Cannot be located at last known address,2026-08-12,,0,0.717,0.63
+R-0919,S-0053,2026-Q3,8,Brgy F,P5,76,75-79,Female,64,With spouse only,0,0,Mid,0,32,1,Claimed,None,,,,0,0.589,0.553
+R-0920,S-0055,2026-Q3,8,Brgy F,P5,85,80+,Male,85,With children or relatives,0,1,Near,0,0,0,Claimed,None,,,,0,0.09,0.054
+R-0921,S-0057,2026-Q3,8,Brgy B,P4,88,80+,Male,18,With spouse only,0,1,Mid,0,15,0,Claimed,None,,,,0,0.342,0.205
+R-0922,S-0058,2026-Q3,8,Brgy H,P4,80,80+,Male,18,With spouse only,1,1,Mid,0,27,1,Claimed,None,,,,0,0.772,0.863
+R-0923,S-0059,2026-Q3,8,Brgy A,P1,85,80+,Female,18,Alone,1,0,Near,0,22,1,Claimed,None,,,,0,0.813,0.888
+R-0924,S-0061,2026-Q3,8,Brgy A,P5,76,75-79,Male,20,With children or relatives,0,0,Near,0,27,1,Claimed,None,,,,0,0.62,0.572
+R-0925,S-0062,2026-Q3,8,Brgy I,P6,78,75-79,Female,20,With children or relatives,0,1,Far,0,12,0,Claimed,None,,,,0,0.285,0.171
+R-0926,S-0063,2026-Q3,8,Brgy J,P1,74,70-74,Male,20,Alone,0,1,Mid,0,19,1,Claimed by representative,None,,,,0,0.638,0.583
+R-0927,S-0064,2026-Q3,8,Brgy H,P4,73,70-74,Male,20,With children or relatives,0,0,Near,0,0,0,Claimed,None,,,,0,0.238,0.143
+R-0928,S-0065,2026-Q3,8,Brgy F,P4,77,75-79,Female,18,With children or relatives,1,0,Mid,0,3,0,Claimed,None,,,,0,0.399,0.439
+R-0929,S-0066,2026-Q3,8,Brgy I,P3,67,65-69,Male,18,With spouse only,1,1,Far,1,21,1,Unclaimed,None,,,,0,0.74,0.844
+R-0930,S-0067,2026-Q3,8,Brgy A,P1,81,80+,Male,19,With spouse only,0,0,Near,0,23,1,Claimed,None,,,,0,0.571,0.543
+R-0931,S-0068,2026-Q3,8,Brgy G,P2,92,80+,Male,20,With children or relatives,1,1,Mid,1,18,1,Claimed,None,,,,0,0.498,0.699
+R-0932,S-0069,2026-Q3,8,Brgy I,P6,81,80+,Female,18,With children or relatives,0,1,Far,0,23,1,Claimed,None,,,,0,0.43,0.458
+R-0933,S-0070,2026-Q3,8,Brgy J,P2,81,80+,Male,19,Alone,0,0,Far,0,6,0,Claimed,None,,,,0,0.349,0.209
+R-0934,S-0071,2026-Q3,8,Brgy G,P2,66,65-69,Female,18,With children or relatives,0,0,Near,0,22,1,Claimed,None,,,,0,0.625,0.575
+R-0935,S-0072,2026-Q3,8,Brgy H,P5,88,80+,Male,18,With children or relatives,0,1,Near,0,3,0,Claimed,None,,,,0,0.187,0.112
+R-0936,S-0073,2026-Q3,8,Brgy J,P1,83,80+,Male,18,With spouse only,1,1,Near,0,18,1,Claimed,None,,,,0,0.67,0.802
+R-0937,S-0075,2026-Q3,8,Brgy I,P2,76,75-79,Female,19,With spouse only,1,1,Near,0,12,0,Claimed by representative,None,,,,0,0.63,0.578
+R-0938,S-0076,2026-Q3,8,Brgy I,P4,69,65-69,Female,20,With children or relatives,1,1,Far,0,9,0,Claimed,None,,,,0,0.503,0.502
+R-0939,S-0077,2026-Q3,8,Brgy C,P3,80,80+,Female,20,With children or relatives,0,0,Mid,0,6,0,Claimed,None,,,,0,0.237,0.142
+R-0940,S-0078,2026-Q3,8,Brgy C,P5,69,65-69,Female,20,With children or relatives,0,0,Near,0,12,0,Claimed,None,,,,0,0.436,0.262
+R-0941,S-0080,2026-Q3,8,Brgy K,P4,69,65-69,Male,19,With children or relatives,0,0,Near,0,20,1,Claimed,None,,,,0,0.568,0.541
+R-0942,S-0081,2026-Q3,8,Brgy C,P6,79,75-79,Male,19,With spouse only,0,0,Near,0,15,0,Claimed,None,,,,0,0.458,0.275
+R-0943,S-0082,2026-Q3,8,Brgy H,P3,85,80+,Male,20,Alone,0,1,Mid,0,18,1,Claimed,None,,,,0,0.537,0.522
+R-0944,S-0084,2026-Q3,8,Brgy F,P4,70,70-74,Male,18,With spouse only,0,0,Near,0,25,1,Claimed,None,,,,0,0.686,0.612
+R-0945,S-0086,2026-Q3,8,Brgy H,P3,85,80+,Female,19,With spouse only,0,0,Near,1,19,1,Claimed,None,,,,0,0.466,0.48
+R-0946,S-0087,2026-Q3,8,Brgy D,P3,70,70-74,Female,20,With spouse only,0,0,Far,0,15,0,Claimed,None,,,,0,0.443,0.266
+R-0947,S-0088,2026-Q3,8,Brgy A,P6,81,80+,Female,19,With children or relatives,0,0,Far,0,23,1,Claimed,None,,,,0,0.436,0.462
+R-0948,S-0092,2026-Q3,8,Brgy J,P1,80,80+,Male,18,With children or relatives,0,0,Near,0,6,0,Claimed,None,,,,0,0.273,0.164
+R-0949,S-0095,2026-Q3,8,Brgy G,P1,89,80+,Female,15,With children or relatives,1,1,Mid,0,24,1,Claimed,None,,,,0,0.638,0.783
+R-0950,S-0096,2026-Q3,8,Brgy H,P5,85,80+,Male,17,Alone,0,1,Near,0,21,1,Claimed,None,,,,0,0.633,0.58
+R-0951,S-0097,2026-Q3,8,Brgy B,P5,78,75-79,Female,16,With spouse only,0,0,Mid,1,0,0,Claimed,None,,,,0,0.218,0.131
+R-0952,S-0098,2026-Q3,8,Brgy J,P1,87,80+,Male,16,Alone,0,1,Mid,0,22,1,Claimed,None,,,,0,0.596,0.558
+R-0953,S-0100,2026-Q3,8,Brgy E,P5,89,80+,Male,16,With children or relatives,0,1,Mid,0,12,0,Claimed,None,,,,0,0.257,0.154
+R-0954,S-0101,2026-Q3,8,Brgy K,P3,78,75-79,Female,17,With children or relatives,0,0,Near,1,3,0,Claimed,None,,,,0,0.244,0.146
+R-0955,S-0103,2026-Q3,8,Brgy J,P4,81,80+,Female,16,With children or relatives,1,1,Near,0,22,1,Claimed,None,,,,0,0.701,0.821
+R-0956,S-0104,2026-Q3,8,Brgy F,P5,72,70-74,Female,16,With children or relatives,0,0,Far,0,16,0,Not applicable,Administrative,Cannot be located at last known address,2026-07-19,,0,0.404,0.242
+R-0957,S-0105,2026-Q3,8,Brgy K,P6,82,80+,Female,15,With spouse only,1,0,Mid,0,15,0,Claimed,None,,,,0,0.61,0.566
+R-0958,S-0106,2026-Q3,8,Brgy F,P4,82,80+,Female,15,With spouse only,0,1,Mid,0,23,1,Claimed,None,,,,0,0.523,0.514
+R-0959,S-0107,2026-Q3,8,Brgy E,P1,73,70-74,Male,17,Alone,0,1,Far,1,19,1,Claimed,None,,,,0,0.606,0.564
+R-0960,S-0108,2026-Q3,8,Brgy D,P1,82,80+,Male,15,With children or relatives,1,1,Near,1,18,1,Not applicable,Administrative,Cannot be located at last known address,2026-08-23,,0,0.631,0.779
+R-0961,S-0109,2026-Q3,8,Brgy C,P6,80,80+,Female,16,With children or relatives,1,1,Near,0,22,1,Claimed by representative,None,,,,0,0.708,0.825
+R-0962,S-0110,2026-Q3,8,Brgy F,P2,80,80+,Male,16,With spouse only,0,0,Near,0,20,1,Claimed,None,,,,0,0.539,0.523
+R-0963,S-0111,2026-Q3,8,Brgy F,P4,93,80+,Female,15,With children or relatives,1,0,Mid,0,9,0,Not applicable,Administrative,Cannot be located at last known address,2026-07-13,,0,0.378,0.427
+R-0964,S-0112,2026-Q3,8,Brgy J,P1,87,80+,Male,16,With spouse only,1,1,Mid,0,20,1,Claimed,None,,,,0,0.637,0.782
+R-0965,S-0113,2026-Q3,8,Brgy H,P4,73,70-74,Female,16,Alone,0,0,Near,0,21,1,Claimed,None,,,,0,0.727,0.636
+R-0966,S-0114,2026-Q3,8,Brgy C,P5,80,80+,Male,17,With children or relatives,0,0,Mid,1,15,0,Claimed,None,,,,0,0.358,0.215
+R-0967,S-0115,2026-Q3,8,Brgy H,P2,72,70-74,Female,15,Alone,0,0,Near,0,24,1,Claimed,None,,,,0,0.771,0.663
+R-0968,S-0118,2026-Q3,8,Brgy G,P5,86,80+,Male,15,With children or relatives,1,0,Near,2,0,0,Unclaimed,None,,,,0,0.319,0.391
+R-0969,S-0119,2026-Q3,8,Brgy C,P2,80,80+,Male,17,With children or relatives,0,0,Near,1,17,0,Claimed,None,,,,0,0.429,0.257
+R-0970,S-0122,2026-Q3,8,Brgy K,P1,77,75-79,Male,17,With children or relatives,1,1,Mid,0,17,0,Unclaimed,None,,,,0,0.617,0.57
+R-0971,S-0124,2026-Q3,8,Brgy D,P5,82,80+,Female,16,Alone,1,1,Mid,0,19,1,Claimed,None,,,,0,0.767,0.86
+R-0972,S-0125,2026-Q3,8,Brgy E,P1,86,80+,Female,15,With children or relatives,0,1,Mid,0,9,0,Claimed,None,,,,0,0.241,0.145
+R-0973,S-0126,2026-Q3,8,Brgy H,P4,81,80+,Male,15,Alone,1,0,Near,0,12,0,Claimed,None,,,,0,0.728,0.637
+R-0974,S-0128,2026-Q3,8,Brgy J,P6,68,65-69,Female,15,With children or relatives,0,0,Mid,0,15,0,Claimed,None,,,,0,0.464,0.278
+R-0975,S-0129,2026-Q3,8,Brgy A,P1,70,70-74,Male,16,With spouse only,0,0,Mid,0,6,0,Claimed,None,,,,0,0.355,0.213
+R-0976,S-0130,2026-Q3,8,Brgy J,P2,69,65-69,Male,13,Alone,0,1,Far,0,17,0,Claimed,None,,,,0,0.624,0.374
+R-0977,S-0131,2026-Q3,8,Brgy C,P3,83,80+,Female,13,With spouse only,1,1,Mid,1,17,0,Claimed,None,,,,0,0.622,0.573
+R-0978,S-0132,2026-Q3,8,Brgy K,P5,84,80+,Female,12,With spouse only,0,1,Mid,0,3,0,Claimed,None,,,,0,0.225,0.135
+R-0979,S-0133,2026-Q3,8,Brgy A,P5,73,70-74,Male,12,Alone,1,0,Near,0,13,0,Claimed,None,,,,0,0.793,0.676
+R-0980,S-0134,2026-Q3,8,Brgy J,P5,76,75-79,Male,12,With children or relatives,0,0,Near,0,16,0,Claimed,None,,,,0,0.467,0.28
+R-0981,S-0135,2026-Q3,8,Brgy G,P5,73,70-74,Male,14,With children or relatives,1,1,Mid,0,12,0,Claimed,None,,,,0,0.578,0.547
+R-0982,S-0136,2026-Q3,8,Brgy D,P1,71,70-74,Female,14,With children or relatives,1,0,Far,0,21,1,Claimed,None,,,,0,0.696,0.818
+R-0983,S-0138,2026-Q3,8,Brgy G,P3,75,75-79,Female,13,With spouse only,1,1,Far,1,20,1,Claimed,None,,,,0,0.686,0.812
+R-0984,S-0139,2026-Q3,8,Brgy I,P5,74,70-74,Male,12,With children or relatives,0,0,Mid,0,19,1,Claimed,None,,,,0,0.489,0.493
+R-0985,S-0140,2026-Q3,8,Brgy D,P5,73,70-74,Male,14,With spouse only,0,0,Mid,0,21,1,Claimed,None,,,,0,0.575,0.545
+R-0986,S-0141,2026-Q3,8,Brgy C,P3,72,70-74,Female,12,With children or relatives,0,0,Mid,0,21,1,Claimed,None,,,,0,0.538,0.523
+R-0987,S-0143,2026-Q3,8,Brgy C,P2,70,70-74,Female,9,With children or relatives,0,1,Mid,0,13,0,Claimed,None,,,,0,0.424,0.254
+R-0988,S-0144,2026-Q3,8,Brgy E,P2,91,80+,Female,9,Alone,0,1,Near,0,12,0,Claimed,None,,,,0,0.464,0.278
+R-0989,S-0145,2026-Q3,8,Brgy C,P5,80,80+,Female,10,With children or relatives,0,1,Near,0,6,0,Claimed,None,,,,0,0.284,0.17
+R-0990,S-0146,2026-Q3,8,Brgy G,P3,83,80+,Female,11,With children or relatives,1,0,Near,0,0,0,Claimed,None,,,,0,0.366,0.42
+R-0991,S-0147,2026-Q3,8,Brgy J,P1,70,70-74,Female,11,With children or relatives,0,1,Mid,0,10,0,Claimed,None,,,,0,0.372,0.223
+R-0992,S-0148,2026-Q3,8,Brgy C,P2,80,80+,Female,9,With children or relatives,0,1,Near,0,0,0,Claimed,None,,,,0,0.214,0.128
+R-0993,S-0150,2026-Q3,8,Brgy G,P6,62,60-64,Female,9,With children or relatives,0,0,Near,0,17,0,Claimed,None,,,,0,0.602,0.361
+R-0994,S-0151,2026-Q3,8,Brgy D,P2,79,75-79,Male,9,Alone,0,0,Near,0,10,0,Claimed,None,,,,0,0.537,0.322
+R-0995,S-0152,2026-Q3,8,Brgy E,P3,92,80+,Male,9,With children or relatives,0,0,Mid,0,6,0,Claimed,None,,,,0,0.193,0.116
+R-0996,S-0154,2026-Q3,8,Brgy D,P1,78,75-79,Female,10,With spouse only,0,0,Far,2,12,0,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-08-14,,0,0.346,0.208
+R-0997,S-0155,2026-Q3,8,Brgy H,P2,63,60-64,Male,10,With children or relatives,0,0,Near,0,18,1,Claimed,None,,,,0,0.608,0.565
+R-0998,S-0156,2026-Q3,8,Brgy G,P5,79,75-79,Male,11,With children or relatives,0,1,Far,0,16,0,Claimed,None,,,,0,0.356,0.214
+R-0999,S-0157,2026-Q3,8,Brgy C,P1,79,75-79,Female,10,Alone,0,0,Near,0,16,0,Claimed,None,,,,0,0.629,0.377
+R-1000,S-0158,2026-Q3,8,Brgy A,P1,74,70-74,Male,9,With spouse only,0,0,Mid,0,17,0,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-09-28,,0,0.516,0.31
+R-1001,S-0159,2026-Q3,8,Brgy B,P1,78,75-79,Female,11,With spouse only,0,0,Near,0,18,1,Claimed,None,,,,0,0.537,0.522
+R-1002,S-0160,2026-Q3,8,Brgy J,P6,83,80+,Female,7,With children or relatives,0,0,Far,0,11,0,Claimed,None,,,,0,0.276,0.166
+R-1003,S-0161,2026-Q3,8,Brgy D,P2,76,75-79,Male,6,With children or relatives,0,0,Near,0,12,0,Claimed,None,,,,0,0.419,0.251
+R-1004,S-0162,2026-Q3,8,Brgy F,P6,83,80+,Female,7,With children or relatives,1,1,Mid,1,9,0,Claimed,None,,,,0,0.461,0.477
+R-1005,S-0163,2026-Q3,8,Brgy F,P5,81,80+,Female,6,With children or relatives,0,0,Near,0,9,0,Claimed,None,,,,0,0.336,0.202
+R-1006,S-0164,2026-Q3,8,Brgy H,P1,86,80+,Female,6,With children or relatives,1,1,Mid,0,12,0,Claimed,None,,,,0,0.496,0.498
+R-1007,S-0166,2026-Q3,8,Brgy G,P1,85,80+,Female,7,With children or relatives,0,1,Near,0,12,0,Claimed,None,,,,0,0.34,0.204
+R-1008,S-0167,2026-Q3,8,Brgy K,P1,67,65-69,Female,6,With children or relatives,1,1,Mid,0,8,0,Claimed by representative,None,,,,0,0.583,0.55
+R-1009,S-0168,2026-Q3,8,Brgy G,P3,70,70-74,Female,8,With children or relatives,0,0,Near,0,0,0,Claimed,None,,,,0,0.282,0.169
+R-1010,S-0170,2026-Q3,8,Brgy I,P2,73,70-74,Male,7,Alone,0,0,Far,0,0,0,Unclaimed,None,,,,0,0.349,0.209
+R-1011,S-0171,2026-Q3,8,Brgy F,P5,83,80+,Male,8,Alone,1,1,Near,0,10,0,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-09-19,,0,0.697,0.618
+R-1012,S-0172,2026-Q3,8,Brgy D,P2,73,70-74,Female,6,With spouse only,0,0,Near,0,10,0,Claimed,None,,,,0,0.461,0.277
+R-1013,S-0173,2026-Q3,8,Brgy D,P2,73,70-74,Male,7,With children or relatives,1,1,Far,0,7,0,Unclaimed,None,,,,0,0.475,0.485
+R-1014,S-0175,2026-Q3,8,Brgy A,P3,69,65-69,Female,6,With children or relatives,0,0,Mid,0,8,0,Claimed,None,,,,0,0.371,0.223
+R-1015,S-0176,2026-Q3,8,Brgy A,P2,77,75-79,Male,8,With children or relatives,0,0,Near,0,7,0,Claimed,None,,,,0,0.331,0.199
+R-1016,S-0177,2026-Q3,8,Brgy H,P3,75,75-79,Female,7,Alone,1,0,Far,0,9,0,Claimed,None,,,,0,0.676,0.606
+R-1017,S-0179,2026-Q3,8,Brgy C,P6,85,80+,Female,7,With spouse only,0,0,Far,0,7,0,Claimed,None,,,,0,0.253,0.152
+R-1018,S-0180,2026-Q3,8,Brgy C,P3,90,80+,Male,8,With children or relatives,1,1,Mid,0,3,0,Unclaimed,None,,,,0,0.321,0.393
+R-1019,S-0181,2026-Q3,8,Brgy H,P3,74,70-74,Male,3,With children or relatives,0,1,Far,0,3,0,Claimed,None,,,,0,0.234,0.14
+R-1020,S-0182,2026-Q3,8,Brgy G,P4,79,75-79,Male,5,With children or relatives,0,1,Mid,0,8,0,Claimed,None,,,,0,0.294,0.176
+R-1021,S-0183,2026-Q3,8,Brgy C,P3,88,80+,Male,5,Alone,1,0,Mid,0,7,0,Not applicable,Administrative,Unclaimed for two consecutive pay-outs,2026-09-10,,0,0.593,0.556
+R-1022,S-0184,2026-Q3,8,Brgy A,P6,77,75-79,Female,3,With spouse only,1,1,Near,0,0,0,Claimed by representative,None,,,,0,0.475,0.485
+R-1023,S-0185,2026-Q3,8,Brgy E,P2,81,80+,Male,3,With children or relatives,0,0,Mid,0,0,0,Claimed,None,,,,0,0.198,0.119
+R-1024,S-0186,2026-Q3,8,Brgy K,P6,81,80+,Male,4,Alone,0,0,Mid,0,7,0,Claimed,None,,,,0,0.444,0.266
+R-1025,S-0187,2026-Q3,8,Brgy C,P3,79,75-79,Male,3,With children or relatives,0,0,Mid,0,11,0,Claimed,None,,,,0,0.349,0.209
+R-1026,S-0188,2026-Q3,8,Brgy H,P5,82,80+,Male,4,With spouse only,1,1,Far,0,7,0,Claimed,None,,,,0,0.462,0.477
+R-1027,S-0189,2026-Q3,8,Brgy B,P6,68,65-69,Female,4,With children or relatives,0,0,Mid,0,0,0,Claimed,None,,,,0,0.27,0.162
+R-1028,S-0190,2026-Q3,8,Brgy I,P4,71,70-74,Female,3,With children or relatives,0,0,Near,0,11,0,Claimed,None,,,,0,0.451,0.271
+R-1029,S-0191,2026-Q3,8,Brgy F,P2,75,75-79,Female,4,With children or relatives,1,0,Far,0,10,0,Unclaimed,None,,,,0,0.525,0.515
+R-1030,S-0192,2026-Q3,8,Brgy D,P5,73,70-74,Male,4,With children or relatives,0,1,Mid,0,3,0,Claimed,None,,,,0,0.27,0.162
+R-1031,S-0193,2026-Q3,8,Brgy C,P6,85,80+,Male,3,With spouse only,0,0,Near,0,3,0,Unclaimed,None,,,,0,0.276,0.166
+R-1032,S-0194,2026-Q3,8,Brgy D,P4,82,80+,Female,4,With children or relatives,0,0,Near,0,7,0,Claimed,None,,,,0,0.305,0.183
+R-1033,S-0195,2026-Q3,8,Brgy I,P4,76,75-79,Male,3,Alone,0,0,Mid,0,3,0,Claimed,None,,,,0,0.423,0.254
+R-1034,S-0196,2026-Q3,8,Brgy C,P3,75,75-79,Male,0,With children or relatives,1,1,Far,0,3,0,Claimed by representative,None,,,,0,0.414,0.448
+R-1035,S-0197,2026-Q3,8,Brgy H,P6,73,70-74,Female,1,With children or relatives,1,1,Far,0,2,0,Claimed by representative,None,,,,0,0.411,0.447
+R-1036,S-0198,2026-Q3,8,Brgy D,P1,80,80+,Female,0,With children or relatives,0,0,Mid,0,8,0,Claimed,None,,,,0,0.307,0.184
+R-1037,S-0199,2026-Q3,8,Brgy C,P3,85,80+,Male,1,With children or relatives,1,1,Near,0,7,0,Claimed,None,,,,0,0.479,0.487
+R-1038,S-0200,2026-Q3,8,Brgy F,P5,87,80+,Male,2,With children or relatives,0,0,Near,0,7,0,Claimed,None,,,,0,0.277,0.166
+R-1039,S-0201,2026-Q3,8,Brgy E,P3,77,75-79,Female,2,With spouse only,0,0,Near,0,6,0,Claimed,None,,,,0,0.378,0.227
+R-1040,S-0202,2026-Q3,8,Brgy J,P3,79,75-79,Female,0,Alone,0,0,Near,0,2,0,Claimed,None,,,,0,0.433,0.26
+R-1041,S-0203,2026-Q3,8,Brgy B,P6,70,70-74,Female,2,Alone,0,1,Near,0,9,0,Claimed,None,,,,0,0.602,0.361
+R-1042,S-0204,2026-Q3,8,Brgy J,P3,81,80+,Female,0,With children or relatives,0,0,Mid,0,1,0,Claimed,None,,,,0,0.214,0.128
+R-1043,S-0205,2026-Q3,8,Brgy K,P6,85,80+,Male,2,With spouse only,1,1,Far,0,8,0,Claimed by representative,None,,,,0,0.459,0.475
+R-1044,S-0206,2026-Q3,8,Brgy F,P3,66,65-69,Male,2,With children or relatives,0,1,Near,0,2,0,Claimed,None,,,,0,0.344,0.206
+R-1045,S-0207,2026-Q3,8,Brgy I,P4,79,75-79,Female,1,With children or relatives,1,0,Mid,0,9,0,Claimed,None,,,,0,0.527,0.516
+R-1046,S-0208,2026-Q3,8,Brgy G,P3,79,75-79,Male,0,Alone,1,0,Near,0,2,0,Claimed,None,,,,0,0.638,0.583
+R-1047,S-0209,2026-Q3,8,Brgy H,P4,78,75-79,Female,2,Alone,1,1,Far,0,6,0,Claimed,None,,,,0,0.614,0.568
+R-1048,S-0210,2026-Q3,8,Brgy H,P3,77,75-79,Male,2,With spouse only,0,0,Mid,0,1,0,Claimed,None,,,,0,0.27,0.162
+R-1049,S-0211,2026-Q3,8,Brgy I,P4,74,70-74,Male,1,Alone,1,1,Near,0,0,0,Claimed,None,,,,0,0.634,0.58
+R-1050,S-0212,2026-Q3,8,Brgy C,P3,87,80+,Female,1,Alone,1,1,Near,0,7,0,Claimed,None,,,,0,0.643,0.586
